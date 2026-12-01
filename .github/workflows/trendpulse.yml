@@ -1,0 +1,91 @@
+# TrendPulse in the cloud: makes + posts trending Shorts (YouTube, Instagram, TikTok) with the laptop OFF.
+# Runs 5x a day (Berlin 09:23, 12:23, 15:23, 18:23, 21:23): each run scans trends (every few hours), makes a video
+# and posts one -> 5 videos a day on YouTube + Instagram + TikTok. On demand from the phone app (workflow_dispatch).
+name: TrendPulse
+
+on:
+  schedule:
+    - cron: "23 8,11,14,17,20 * * *"   # UTC (Berlin winter time = UTC+1)
+  workflow_dispatch:
+    inputs:
+      op:
+        description: "cycle | run | scan | tune | growth | make | post | skip"
+        default: "cycle"
+        required: false
+      id:
+        description: "video id for post / skip"
+        default: ""
+        required: false
+
+concurrency:
+  group: trendpulse
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TZ: Europe/Berlin
+      TRENDPULSE_CLOUD: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg + fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+
+      - name: Install Python packages
+        run: |
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium > /dev/null
+
+      - name: Secrets to files (never committed)
+        env:
+          ENV_LOCAL: ${{ secrets.ENV_LOCAL }}
+          YT_TOKEN: ${{ secrets.YOUTUBE_TRENDS_TOKEN }}
+        run: |
+          printf '%s\n' "$ENV_LOCAL" > .env.local
+          mkdir -p clipping/.tokens clipping/logs
+          printf '%s' "$YT_TOKEN" > clipping/.tokens/youtube_trends.json
+
+      - name: Run TrendPulse
+        run: |
+          OP="${{ github.event.inputs.op || 'cycle' }}"
+          case "$OP" in
+            cycle) python tools/trends/trends.py cycle ;;
+            run)   python tools/trends/trends.py cycle --force ;;
+            scan)  python tools/trends/trends.py scan ;;
+            tune)  python tools/trends/trends.py tune ;;
+            growth) python tools/trends/trends.py growth ;;
+            make)  python tools/trends/trends.py make 1 && python tools/trends/trends.py previews ;;
+            post)  python tools/trends/trends.py post "${{ github.event.inputs.id }}" ;;
+            skip)  python tools/trends/trends.py skip "${{ github.event.inputs.id }}" ;;
+            *)     echo "unknown op $OP"; exit 1 ;;
+          esac
+
+      - name: Save state + log
+        if: always()
+        run: |
+          touch clipping/trends/cloud-log.txt
+          cat clipping/logs/trends.log >> clipping/trends/cloud-log.txt 2>/dev/null || true
+          tail -n 300 clipping/trends/cloud-log.txt > /tmp/l && mv /tmp/l clipping/trends/cloud-log.txt
+          rm -f .env.local clipping/.tokens/youtube_trends.json
+          git config user.name "trendpulse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add clipping/trends/state.json clipping/trends/config.json clipping/trends/cloud-log.txt
+          if ! git diff --cached --quiet; then
+            git commit -q -m "TrendPulse state $(date '+%F %H:%M')"
+            for i in 1 2 3; do
+              git pull -q --rebase -X theirs && git push -q && break
+              sleep 5
+            done
+          fi

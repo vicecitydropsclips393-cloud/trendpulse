@@ -1,0 +1,17 @@
+[2026-12-01 23:15:38] fact-check returned too little text - topic skipped as too thin
+[2026-12-01 23:15:38] make FAILED for 'Star Wars: Starfighter Trailer Drops With Ryan Gosling': not enough verified facts for this topic
+[2026-12-01 23:17:58] fact-check removed: ['Claim that someone thought one simple jump would conquer the mountain', 'Claim of spending twenty painful minutes scaling blocks', 'Claim that an avatar tripped at ninety-nine percent']
+[2026-12-01 23:20:19] made 20261201-231539-roblox-climb-mountain-obby (34s): Roblox Mountain Climb Fails Are Taking Over YouTube
+[2026-12-01 23:20:21] preview upload failed 20261201-231539-roblox-climb-mountain-obby: [Errno 2] No such file or directory: '/home/runner/work/trendpulse/trendpulse/clipping/clips/../trends/videos/20261201-231539-roblox-climb-mountain-ob
+[2026-12-01 23:43:39] fact-check removed: ['Claim that fans thought Henry Cavill was done with sci-fi', 'Claim that Cavill is officially commanding another colossal sci-fi franchise']
+[2026-12-01 23:49:49] made 20261201-234238-voltron-live-action-trailer (78s): Henry Cavill Voltron trailer reveals unexpected sci-fi role
+[2026-12-01 23:53:17] skipped 20261201-234238-voltron-live-action-trailer (from the app)
+[2026-12-02 00:08:25] fact-check returned too little text - topic skipped as too thin
+[2026-12-02 00:08:25] make FAILED for 'Nintendo Announces Kirby and the World Beyond for Switch 2': not enough verified facts for this topic
+[2026-12-02 00:10:17] fact-check removed: ['Gamers thought frogs were friendly, until this happened.', 'Players jump across wild blocky traps while desperately escaping giant evil amphibians.', 'It seems like easy fun, until you lose your entire run and remember why gamers thought frogs were friendly...']
+[2026-12-02 00:12:05] made 20261202-000826-roblox-evil-frog-escape (22s): Why Roblox Players Escape Evil Frogs
+[2026-12-02 00:12:41] preview upload failed 20261202-000826-roblox-evil-frog-escape: WoopSocial upload part 1 failed: 502
+[2026-12-02 00:12:43] YouTube: https://youtube.com/shorts/Zxqniuu_Dpo
+[2026-12-02 00:14:27] Instagram: https://www.instagram.com/reel/DgbImM5MPmC/
+[2026-12-02 00:15:38] TikTok: https://www.tiktok.com/@trendpulse3767/video/7714478021788388647
+[2026-12-02 00:15:38] POSTED 20261202-000826-roblox-evil-frog-escape: https://youtube.com/shorts/Zxqniuu_Dpo

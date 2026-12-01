@@ -1,0 +1,84 @@
+# Kerala to Germany: five Malayalam Shorts a day (public 06:30, 08:30, 12:00, 15:00, 17:30 Berlin). Laptop not needed.
+# Ready-made Shorts in jj/03-videos go first; after that the AI makes a new one (tools/kerala/kerala_auto.py).
+name: Kerala to Germany
+
+on:
+  schedule:   # each run schedules the next free slot (~1.5 h ahead); UTC = Berlin - 1 h in winter
+    - cron: "15 4 * * *"    # 05:15 Berlin -> 06:30 slot
+    - cron: "15 6 * * *"    # 07:15 Berlin -> 08:30 slot
+    - cron: "45 9 * * *"    # 10:45 Berlin -> 12:00 slot
+    - cron: "45 12 * * *"   # 13:45 Berlin -> 15:00 slot
+    - cron: "15 15 * * *"   # 16:15 Berlin -> 17:30 slot
+  workflow_dispatch:
+    inputs:
+      op:
+        description: "run | make | status"
+        default: "run"
+        required: false
+
+concurrency:
+  group: kerala
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TZ: Europe/Berlin
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: ffmpeg + fonts (Inter, DejaVu)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-inter
+          if [ ! -f /usr/share/fonts/opentype/inter/InterDisplay-Black.otf ]; then
+            curl -sL -o /tmp/inter.zip https://github.com/rsms/inter/releases/download/v4.0/Inter-4.0.zip
+            sudo mkdir -p /usr/share/fonts/opentype/inter && sudo unzip -q -j -o /tmp/inter.zip "extras/otf/*" -d /usr/share/fonts/opentype/inter
+          fi
+          ls /usr/share/fonts/opentype/inter | head -3
+
+      - name: Python packages + Malayalam voice
+        run: |
+          pip install -q requests pillow numpy piper-tts edge-tts google-api-python-client google-auth google-auth-oauthlib
+          mkdir -p clipping/kerala
+          for f in ml_IN-arjun-medium.onnx ml_IN-arjun-medium.onnx.json; do
+            curl -sL -o clipping/kerala/$f https://huggingface.co/rhasspy/piper-voices/resolve/main/ml/ml_IN/arjun/medium/$f
+          done
+
+      - name: Secrets to files (never committed)
+        env:
+          ENV_LOCAL: ${{ secrets.ENV_LOCAL }}
+          KERALA_TOKEN: ${{ secrets.KERALA_YT_TOKEN }}
+        run: |
+          printf '%s\n' "$ENV_LOCAL" > .env.local
+          mkdir -p clipping/.tokens clipping/logs
+          printf '%s' "$KERALA_TOKEN" > clipping/.tokens/youtube_kerala.json
+
+      - name: Run Kerala to Germany
+        run: python tools/kerala/kerala_auto.py "${{ github.event.inputs.op || 'run' }}"
+
+      - name: Save state + log
+        if: always()
+        run: |
+          touch clipping/kerala/cloud-log.txt
+          cat clipping/logs/kerala.log >> clipping/kerala/cloud-log.txt 2>/dev/null || true
+          tail -n 300 clipping/kerala/cloud-log.txt > /tmp/l && mv /tmp/l clipping/kerala/cloud-log.txt
+          rm -f .env.local clipping/.tokens/youtube_kerala.json
+          git config user.name "kerala-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add clipping/kerala_state.json clipping/kerala/cloud-log.txt
+          git add clipping/kerala_auto.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Kerala state $(date '+%F %H:%M')"
+            for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+          fi

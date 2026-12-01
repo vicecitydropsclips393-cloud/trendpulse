@@ -1,0 +1,63 @@
+{
+  "enabled": true,
+  "channel_name": "TrendPulse Daily",
+  "posts_per_day": 5,
+  "post_hours": [
+    9,
+    23
+  ],
+  "min_gap_minutes": 150,
+  "regions": [
+    "US",
+    "GB",
+    "IN"
+  ],
+  "durations": [
+    22,
+    25,
+    30,
+    22
+  ],
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voice_rate": "+8%",
+  "privacy": "public",
+  "keep_ready": 2,
+  "scan_every_hours": 3,
+  "min_score": 6,
+  "niches": [
+    "tech",
+    "gaming",
+    "entertainment",
+    "movies & tv",
+    "music",
+    "sports",
+    "money & business",
+    "science",
+    "internet culture",
+    "cars",
+    "food",
+    "travel",
+    "roblox"
+  ],
+  "token_file": "youtube_trends.json",
+  "instagram": {
+    "key_env": "WOOPSOCIAL_API_KEY_TREND",
+    "project_id": "198156386503229440",
+    "enabled": true,
+    "account_id": "198216607263096832"
+  },
+  "tiktok": {
+    "enabled": true,
+    "key_env": "WOOPSOCIAL_API_KEY_TREND",
+    "project_id": "198156386503229440",
+    "account_id": "198213541025546240"
+  },
+  "category_id": "24",
+  "base_durations": [
+    22,
+    25,
+    30
+  ],
+  "roblox_every": 3,
+  "instagram_weight": 2.0
+}

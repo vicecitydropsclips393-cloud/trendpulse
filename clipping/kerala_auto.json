@@ -1,0 +1,225 @@
+{
+ "videos": [
+  {
+   "id": "20261202-001624",
+   "status": "failed",
+   "made_at": 1796166984.177807,
+   "topic": "Nursing in Germany for Kerala nurses",
+   "title": "Nurses-nu Germany-yil Free Aayi Povaam? 🏥 Nursing in Germany Malayalam #shorts",
+   "script": {
+    "topic": "Nursing in Germany for Kerala nurses",
+    "title": "Nurses-nu Germany-yil Free Aayi Povaam? 🏥 Nursing in Germany Malayalam #shorts",
+    "desc": "Kerala nurses-nu Germany-yil official vazhiyil povanulla details! German language, Triple Win programme, and high salary benefits. #shorts #nursing #germany",
+    "tags": [
+     "nursing in germany malayalam",
+     "kerala to germany",
+     "norka triple win",
+     "germany nurse salary",
+     "germany malayalam",
+     "learn german malayalam"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "shake": true,
+       "y": 500,
+       "lines": [
+        {
+         "t": "NURSES-NU GERMANY",
+         "size": 96
+        },
+        {
+         "t": "FREE AAYI POVAAM?",
+         "c": "YEL",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "നഴ്സുമാർക്ക് വലിയ ചിലവില്ലാതെ ജർമ്മനിയിൽ പോകാൻ പറ്റുമോ? തീർച്ചയായും പറ്റും!",
+      "cap": "Nurses-nu valiya chelavillathe Germany-yil povan pattumo? Theerchayaayum pattum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "MAIN REQUIREMENT",
+         "c": "MUT",
+         "size": 80
+        },
+        {
+         "t": "GERMAN B1 / B2",
+         "c": "YEL",
+         "size": 120
+        },
+        {
+         "t": "Language aanu main",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "ഏറ്റവും പ്രധാനം ജർമ്മൻ ഭാഷയാണ്. ബി വൺ അല്ലെങ്കിൽ ബി ടു ലെവൽ വേണം.",
+      "cap": "Ettavum pradhanam German bhasha aanu. B1 allenkil B2 level venam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "TRIPLE WIN",
+         "c": "YEL",
+         "size": 130
+        },
+        {
+         "t": "GOVT PROGRAMME",
+         "size": 90
+        },
+        {
+         "t": "Agent fee venda!",
+         "c": "MUT",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "നോർക്ക ട്രിപ്പിൾ വിൻ പോലുള്ള ഗവൺമെന്റ് പ്രോഗ്രാമുകൾ വഴി ഏജന്റില്ലാതെ ഫ്രീയായി പോകാം.",
+      "cap": "NORKA Triple Win poleyulla govt programmes vazhi agent-illathe free-aayi pokaam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "line1": "BIG BENEFITS",
+       "line1_y": 330,
+       "y": 560,
+       "items": [
+        "HIGH SALARY",
+        "PERMANENT JOB",
+        "FAMILY VISA",
+        "PR IN 3 YEARS"
+       ],
+       "footer": "German healthcare needs you"
+      },
+      "ml": "അവിടെ എത്തിയാൽ ഉയർന്ന സാലറിയും, ഫാമിലി വിസയും, പെർമനന്റ് റെസിഡൻസിയും ഉറപ്പാണ്.",
+      "cap": "Avide ethiyaal uyarndha salary-um, family visa-um, PR-um urappaanu."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE TO NURSES",
+         "c": "YEL",
+         "size": 110
+        },
+        {
+         "t": "Follow Kerala to Germany",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "നഴ്സിങ് കഴിഞ്ഞ കൂട്ടുകാർക്ക് ഷെയർ ചെയ്യൂ. കൂടുതൽ വിവരങ്ങൾക്ക് ഫോളോ ചെയ്യൂ!",
+      "cap": "Nursing kazhinja koottukaarkku share cheyyu. Kooduthal vivarangalkku follow cheyyu!"
+     }
+    ]
+   },
+   "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/trendpulse/trendpulse/jj/03-videos/make_short.py', '/home/runner/work/trendpulse/trendpulse/clipping/kerala/videos/20261202-001624/spec.json', '/home/runner/work/trendpulse/trendpulse/clipping/kerala/videos/20261202-0"
+  },
+  {
+   "id": "20261202-001932",
+   "status": "made",
+   "made_at": 1796167172.855271,
+   "topic": "Part-time job rules for students (140 days)",
+   "title": "Germany-yil Padikkumbol Part-time Joli? 💼 Student Rules Malayalam #shorts",
+   "script": {
+    "topic": "Part-time job rules for students (140 days)",
+    "title": "Germany-yil Padikkumbol Part-time Joli? 💼 Student Rules Malayalam #shorts",
+    "desc": "Know the part-time work rules for international students in Germany. Learn how many days you can work legally while studying.\n#Germany #Malayalam #Students",
+    "tags": [
+     "GermanyMalayalam",
+     "StudyInGermany",
+     "PartTimeJob",
+     "GermanyStudents",
+     "KeralaToGermany",
+     "StudentLife",
+     "MalayalamShorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "STUDENTS-NU",
+         "size": 100
+        },
+        {
+         "t": "PART-TIME JOLI?",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കുന്ന വിദ്യാർത്ഥികൾക്ക് പാർട്ട് ടൈം ജോലി ചെയ്യാൻ പറ്റുമോ?",
+      "cap": "Germany-yil padikkunna students-nu part-time joli cheyyan pattumo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "140 DAYS",
+         "size": 140
+        },
+        {
+         "t": "OR 280 HALF DAYS",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "തീർച്ചയായും! വർഷത്തിൽ 140 മുഴുവൻ ദിവസങ്ങളോ അല്ലെങ്കിൽ 280 അര ദിവസങ്ങളോ ജോലി ചെയ്യാം.",
+      "cap": "Theerchayayum! Varshathil 140 full days allengil 280 half days joli cheyyam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "MINIMUM WAGE KITTU",
+        "TAX LIMIT UNDU",
+        "UNIVERSITY PERMISS"
+       ],
+       "line1": "RULES",
+       "line1_y": 330,
+       "footer": "Legal aayi cheyyam"
+      },
+      "ml": "മിനിമം വേജ് കിട്ടും. നിയമപരമായി ഇത് ചെയ്യാൻ യൂണിവേഴ്സിറ്റിയുടെ അനുമതി വേണം.",
+      "cap": "Minimum wage kittum. Legal aayi ithu cheyyam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "FOLLOW CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Kerala to Germany updates",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "കൂടുതൽ അപ്ഡേറ്റുകൾക്ക് ചാനൽ ഫോളോ ചെയ്യൂ. കേരള ടു ജർമ്മനി!",
+      "cap": "Kooduthal updates-nu channel follow cheyyu. Kerala to Germany!"
+     }
+    ]
+   }
+  }
+ ]
+}

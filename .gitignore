@@ -1,0 +1,12 @@
+# secrets and media never go to GitHub
+.env*
+clipping/.tokens/
+clipping/logs/
+clipping/trends/videos/
+clipping/trends/cycle.lock
+clipping/trends/bot.json
+__pycache__/
+*.mp4
+*.mp3
+*.jpg
+*.png

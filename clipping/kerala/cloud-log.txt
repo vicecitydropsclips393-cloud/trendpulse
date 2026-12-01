@@ -1,0 +1,5 @@
+[2026-12-02 00:16:48] [auto] FAILED: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/trendpulse/trendpulse/jj/03-videos/make_short.py', '/home/runner/work/trendpulse/trendpulse/clipping/kerala/videos/20261202-001624/spec.json', '/home/runner/work/trendpulse/trendpulse/clipping/kerala/videos/20261202-0
+[2026-12-02 00:22:08] [auto] made 20261202-001932 (27.2s): Germany-yil Padikkumbol Part-time Joli? 💼 Student Rules Malayalam #shorts
+[2026-12-02 00:37:57] comment added on short-05-opportunity-card.mp4 (SyOkTQkgg0k)
+[2026-12-02 00:38:00] scheduled short-07-german-numbers.mp4 -> https://youtube.com/shorts/2XGyJbcuf_g goes public Wed 02 Dec 08:30 Berlin
+[2026-12-02 00:40:39] scheduled short-08-documents.mp4 -> https://youtube.com/shorts/Vg-GBu1Oiqo goes public Thu 03 Dec 08:30 Berlin
