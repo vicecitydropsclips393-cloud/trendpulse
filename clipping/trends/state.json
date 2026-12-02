@@ -1,140 +1,200 @@
 {
   "topics": [
     {
-      "key": "ai-emma-avatar-tiktok",
-      "topic": "TikTok Can't Get Enough of AI Emma, a Hyper-Realistic Black Avatar",
-      "niche": "science",
-      "why_trending": "TikTok is currently obsessed with Nuance Labs' AI Emma, a hyper-realistic AI avatar that has sparked massive representation debates and viral chatbot meltdown videos.",
-      "angle": "Why is this hyper-realistic AI chatbot breaking TikTok right now?",
-      "facts": [
-        "TikTok can't get enough of AI Emma, a hyper-realistic Black avatar created by Nuance Labs.",
-        "The AI chatbot that looks just like a real woman experienced a meltdown after a simple request.",
-        "AI Emma has drawn scrutiny and sparked representation debates regarding its portrayal of a Black woman."
-      ],
-      "sources": [
-        "https://www.theroot.com/tiktok-can-t-get-enough-ai-emma-a-hyper-realistic-b-2000136706",
-        "https://www.ladbible.com/technology/nuance-labs-ai-emma-a-100-times-prompt-962717-20261130",
-        "https://bitcoinfoundation.org/news/ai/nuance-labs-ai-emma-draws-scrutiny-over-its-portrayal-of-a-black-woman/"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "gta-6-graphics-digital-foundry",
-      "topic": "Digital Foundry and Tech Experts Test GTA 6 Graphics Amid Downgrade Claims",
+      "key": "gta-6-pc-clone-race",
+      "topic": "The Wild AI Race to Unofficially Port GTA 6 to PC",
       "niche": "gaming",
-      "why_trending": "Gaming tech analysts are heavily testing GTA 6 visuals to address internet rumors about a graphics downgrade.",
-      "angle": "Did Rockstar actually downgrade GTA 6's graphics, or is it just the weather?",
+      "why_trending": "Take-Two has forced thousands of GitHub repositories offline while independent developers and AI tools race to clone or port the massive game to PC.",
+      "angle": "The intense digital cat-and-mouse game between giant publishers and hyper-fast modders.",
       "facts": [
-        "Digital Foundry put GTA 6 to the test to check if Rockstar downgraded the game's visuals.",
-        "Tech experts state there is no GTA 6 graphics downgrade and that the visual difference is simply due to cloudy weather conditions."
+        "GTA 6: The AI race to clone the world's biggest video game for PC",
+        "Unofficial 'GTA 6' PC port makes rapid progress",
+        "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline"
       ],
       "sources": [
-        "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
-        "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-says-its-just-cloudy",
-        "https://www.neoteo.com/en/gta-6-graphics-comparison-trailers-retail-and-consoles"
+        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+        "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline"
       ],
-      "score": 9,
+      "score": 10,
       "safe": true
     },
     {
-      "key": "roblox-in-browser-gaming",
-      "topic": "Roblox Now Lets Players Load Games Directly In-Browser",
+      "key": "roblox-browser-loading",
+      "topic": "Roblox Now Lets You Load Games Directly In Your Web Browser",
       "niche": "roblox",
-      "why_trending": "Roblox just unlocked a massive quality-of-life update allowing direct browser game loading, completely changing how players jump into experiences.",
-      "angle": "No app? No problem. Roblox just changed browser gaming forever.",
+      "why_trending": "Roblox has begun a public beta allowing players to jump straight into games using Google Chrome without a separate app download.",
+      "angle": "Relatable gamer humour about finally escaping the endless download loop and instantly jumping into games.",
       "facts": [
-        "Roblox made it possible to load games directly in-browser.",
-        "The new feature expands how users can access and play experiences on the platform."
+        "Roblox begins public beta for browser-based game access on Chrome",
+        "How Roblox Made It Possible to Load Games In-Browser"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ21yRGExa3doc0lDYXMwSTFpU0xfUzNHTnV5RXFNWnlKSy1CTWNYUXd4Y3lCeVlJQkhmSGVKaG92OEVWanFxNVZkQVczSnAwYk50RnlkbHhldTY0dWowb1p6MzFZX0lNV0djTHB3WkRndDFQMURzb3N3d2ViMVFXMkJtRWliRXIzN05MOGxrTF85UVk1eFBDWjlB?oc=5"
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ21yRGExa3doc0lDYXMwSTFpU0xfUzNHTnV5RXFNWnlKSy1CTWNYUXd4Y3lCeVlJQkhmSGVKaG92OEVWanFxNVZkQVczSnAwYk50RnlkbHhldTY0dWowb1p6MzFZX0lNV0djTHB3WkRndDFQMURzb3N3d2ViMVFXMkJtRWliRXIzN05MOGxrTF85UVk1eFBDWjlB?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdUJiSVk1c084Y2FVZmVUUVUyMUw1LUhuYktCYklQN05yNzVzRklvSHZ3SVphQlhwaWdqbkl6cFZmSUxzaEJ1X2VnZ1lmT3I3dmFxV3lZNzdObGE4ZS16Um1XWGtDdTljaXd3ZkJvcVJ0YWdOUHBQaDhjV3FkOHozV1lSaXBrNWpzOUdWUTZGZDh1aTVFNTk4N2N3?oc=5"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "roblox-shaved-heads-trend",
-      "topic": "Why Roblox Fans Are Suddenly Shaving Their Heads Online and IRL",
+      "key": "roblox-gta6-roleplay",
+      "topic": "Players Are Already Recreating GTA 6 Inside Roblox",
       "niche": "roblox",
-      "why_trending": "A bizarre and hilarious trend has taken over Roblox where players are matching their virtual avatars by shaving their actual heads in real life.",
-      "angle": "When your Roblox avatar fashion statement goes way too far in real life.",
+      "why_trending": "Gamers on Roblox are building custom worlds and running viral videos titled 'I Played GTA 6 In Roblox'.",
+      "angle": "Funny expectations vs. reality breakdown of a massive blockbuster game recreated completely with blocky avatars.",
       "facts": [
-        "Roblox fans are suddenly shaving their heads both online and in real life.",
-        "The trend has captured widespread attention across gaming culture."
+        "I Played GTA 6 In Roblox"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcDJPbTBNTUdQUjNicjg2RDNMbVAxQ18yT2cxaFJPYkQ4Ml9yTzR5QUxnRGd0a0RNQXhVNVJvY0d2ZDk0ZGJfOG1hRV83Mm5US1BXRWU4NUtDdFllTU8wV003RThOYXBSSkFzSGRxazBqNVI2YVQ4ZldWazVwaXM2U1NaNzdnNXRNLTRQOVlUTFVFNDhFV3BKbDJIZ1VQTnZCTU5YWUpqc0YzelhGY0VaWndZWl8?oc=5"
+        "https://www.youtube.com/watch?v=gta6roblox"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "darryn-peterson-ty-jerome",
-      "topic": "Darryn Peterson Didn't Know Who Ty Jerome Was Before 45-Point Game",
-      "niche": "sports",
-      "why_trending": "A hilarious rookie admission in the NBA has gone viral as Utah Jazz's Darryn Peterson revealed he didn't know who Ty Jerome was prior to a massive performance.",
-      "angle": "How do you drop 45 points against a player you didn't even know existed?",
-      "facts": [
-        "Utah Jazz rookie Darryn Peterson admitted he 'didn't even know' who Ty Jerome was before a 45-point game for the Grizzlies vs. the Jazz.",
-        "The rookie's admission about his welcome-to-the-NBA moment quickly made headlines."
-      ],
-      "sources": [
-        "https://bleacherreport.com/articles/25540058-darryn-peterson-didnt-even-know-who-ty-jerome-was-45-point-game-grizzlies-vs-jazz",
-        "https://sports.yahoo.com/nba/articles/utah-jazz-rookie-darryn-peterson-210003029.html",
-        "https://www.yardbarker.com/nba/articles/darryn_peterson_reveals_his_welcome_to_the_nba_moment/s1_17615_44647580"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "anthropic-ai-speed-limit",
-      "topic": "Anthropic Delays AI Training and Outlines 'Speed Limit' on Self-Improving AI",
+      "key": "fujifilm-xt6-camera",
+      "topic": "Fujifilm Just Dropped the X-T6 Camera With a Weird Secret Weapon",
       "niche": "science",
-      "why_trending": "As AI development accelerates, Anthropic CEO Dario Amodei and the company are putting brakes on self-improvement capabilities.",
-      "angle": "Why AI creators are desperately trying to invent a 'speed limit' for artificial intelligence.",
+      "why_trending": "Fujifilm officially introduced the X-T6 mirrorless digital camera, featuring a brand new sensor packed with white pixels designed to supercharge autofocus.",
+      "angle": "Explaining how adding mysterious white pixels to a camera sensor finally solves autofocus struggles.",
       "facts": [
-        "Anthropic delayed AI model training to address safety and 'self improvement' concerns.",
-        "CEO Dario Amodei outlined a plan to put a 'speed limit' and a waiting period before using frontier AI to improve future AI models."
+        "Where Tradition Moves Forward: Fujifilm Introduces FUJIFILM X-T6 Mirrorless Digital Camera",
+        "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+        "Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared"
       ],
       "sources": [
-        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-        "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
-        "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+        "https://www.businesswire.com/news/home/20261202048246/en/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera",
+        "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+        "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "cillian-murphy-james-bond-villain",
-      "topic": "Cillian Murphy James Bond Villain Casting Gets Encouraging Update",
-      "niche": "movies & tv",
-      "why_trending": "Movie fans are buzzing about potential high-profile casting for Robert Pattinson's upcoming 007 movie project.",
-      "angle": "Could Cillian Murphy be the next iconic James Bond villain?",
+      "key": "amoc-climate-wargame",
+      "topic": "100 Climate Experts Just Ran a 'Wargame' for the Collapse of Earth's Vital Ocean Current",
+      "niche": "science",
+      "why_trending": "A major new exercise report details how scientists and experts simulated the potential collapse of the Atlantic Meridional Overturning Circulation (AMOC).",
+      "angle": "Breaking down what actually happens when researchers treat a massive climate tipping point like a high-stakes board game.",
       "facts": [
-        "There has been an encouraging update regarding Cillian Murphy's potential villain casting for Robert Pattinson's 007 movie.",
-        "Director Danny Boyle backed Jack O'Connell as a Bond villain, noting he also would have been great as 007."
+        "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
+        "Europe is wargaming ‘unimaginable’ climate disaster"
       ],
       "sources": [
-        "https://www.yahoo.com/entertainment/movies/articles/james-bond-cillian-murphy-villain-173451271.html",
-        "https://variety.com/2026/film/global/danny-boyle-backs-jack-oconnell-as-bond-villain-1236958935/",
-        "https://deadline.com/2026/11/danny-boyle-jack-oconnell-would-have-made-great-james-bond-1237234088/"
+        "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+        "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "roblox-church-gathering",
-      "topic": "Someone Actually Attended a Church Gathering Inside Roblox",
+      "key": "star-wars-starfighter-ryan-gosling",
+      "topic": "Ryan Gosling is Starring in a Brand New Star Wars Movie",
+      "niche": "gaming",
+      "why_trending": "Lucasfilm dropped the official teaser trailer for 'Star Wars: Starfighter', starring Ryan Gosling as Kade Auberon ahead of its May 2027 release.",
+      "angle": "Breaking down the biggest internet reactions to Ryan Gosling officially entering a galaxy far, far away.",
+      "facts": [
+        "Ryan Gosling is Kade Auberon",
+        "Experience Star Wars: Starfighter, only in theaters May 28, 2027"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=starfighter"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "voltron-live-action-henry-cavill",
+      "topic": "Henry Cavill Leads the Brand New Live-Action Voltron Movie",
+      "niche": "gaming",
+      "why_trending": "Prime Video released the official teaser trailer for the live-action Voltron adaptation, featuring Henry Cavill and set for a May 2027 premiere.",
+      "angle": "Why nerd culture is going wild over Henry Cavill steering another giant sci-fi franchise.",
+      "facts": [
+        "Voltron - Official Teaser Trailer | Prime Video",
+        "Prime Video: 5 May 2027"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=voltron"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "kirby-world-beyond-nintendo",
+      "topic": "Nintendo Just Announced 'Kirby and the World Beyond' for Switch 2",
+      "niche": "gaming",
+      "why_trending": "Nintendo of America released the pre-order trailer for 'Kirby and the World Beyond', giving fans a first look at the massive new open adventure launching March 2027.",
+      "angle": "What fans can expect when the pink puffball steps past the wall into a fully explorable new world.",
+      "facts": [
+        "Kirby and the World Beyond launches March 4, 2027 and is available for pre-order now",
+        "Freely explore"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=kirby"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-angry-birds",
+      "topic": "Angry Birds is Officially Crossing Over Into Roblox",
       "niche": "roblox",
-      "why_trending": "The absolute boundlessness of Roblox virtual hangouts reached a new peak as players hosted and attended full church services inside the platform.",
-      "angle": "Sunday service is now happening inside a blocky Roblox server.",
+      "why_trending": "Angry Birds is entering a brand new era by bringing its classic gameplay style into Roblox and other major platforms.",
+      "angle": "Absurd gaming crossover humour imagining chaotic physics combined with Roblox avatars.",
       "facts": [
-        "An attendee documented going to a church gathering held inside Roblox.",
-        "The event highlights the diverse and unusual social gatherings taking place on the gaming platform."
+        "Angry Birds enters new era with Fortnite, Roblox and Nex Playground games"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0l0aHY5TXN2eGNPajRTU2k4TVo4TTJWbS1YbE1rTmdadGFzSnlSX1NDSWF5WUVLSzE0eGRfaldMWlpCbVAtUzhvT3Z2N1pJci1pYUszQV9GdnpJVHJVUW1yRGtxcE11aWo1NU9LbEJIbm91Mmo5SlVIN1lhNlFLNzlnUkkybURZZm5zcThFa29rajJNaTVuVk53?oc=5"
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmVrT1pXbWRvZHQybk5FY3B2cXBueUtnR2ZtN3UtaDRpZmJnRTJRODVVSVB5ZW8wTEpzYkRnb2Nrek5LZmhTeXdpMHV5Ung2U2dVOXlOQnBYTzJZQm1XTHVfUmcyYUl4YkIxLUN1MHFlbm5JTldaQWlpMDgxZDZ4Sk91VExzSk4wLWlIZHEweEhBM3ZZNHpBMHZCdw?oc=5"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-pancake-art",
+      "topic": "The Viral Roblox Pancake Art Challenge is Taking Over YouTube Gaming",
+      "niche": "roblox",
+      "why_trending": "Creators like ItsFunneh are pulling millions of views tackling absurd digital pancake art challenges inside Roblox worlds.",
+      "angle": "Lighthearted, ironic commentary on chaotic cooking challenges in virtual environments.",
+      "facts": [
+        "PANCAKE ART CHALLENGE IN ROBLOX!"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=pancakeartroblox"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "eu-digital-travel-app",
+      "topic": "The EU is Launching a Digital Passport App to Speed Up Border Checks",
+      "niche": "science",
+      "why_trending": "The European Union officially approved the creation of a brand-new digital travel system and mobile app to streamline border security.",
+      "angle": "How your physical passport might soon be replaced by a single tap on your smartphone screen.",
+      "facts": [
+        "EU agrees on digital travel system to make travel easier and enhance security at borders",
+        "EU plans to launch digital travel app to speed up border checks",
+        "The EU approves the creation of an ‘app’ to streamline border checks within the Schengen Area"
+      ],
+      "sources": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/eu-agrees-on-digital-travel-system-to-make-travel-easier-and-enhance-security-at-borders/",
+        "https://www.euronews.com/2026/12/02/eu-plans-to-launch-a-digital-travel-app-for-passports-to-speed-up-border-checks",
+        "https://www.majorcadailybulletin.com/news/local/2026/12/01/147929/the-approves-the-creation-app-streamline-border-checks-within-the-schengen-area.html"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "foo-fighters-2027-tour",
+      "topic": "Foo Fighters Just Dropped Dates for Their Massive 2027 'Take Cover' Tour",
+      "niche": "science",
+      "why_trending": "Foo Fighters officially announced their North American 'Take Cover' tour, sparking massive excitement across music fans online.",
+      "angle": "Mapping out the biggest stadium stops and ticket hype for rock fans looking ahead to 2027.",
+      "facts": [
+        "Foo Fighters Announce 2027 North American \"Take Cover\" Tour"
+      ],
+      "sources": [
+        "https://consequence.net/2026/12/foo-fighters-2027-north-american-take-cover-tour-dates/"
       ],
       "score": 8,
       "safe": true
@@ -184,7 +244,9 @@
     "voltron-live-action-trailer": "2026-12-01",
     "kirby-world-beyond-nintendo": "2026-12-02",
     "roblox-evil-frog-escape": "2026-12-02",
-    "ai-emma-avatar-tiktok": "2026-12-02"
+    "ai-emma-avatar-tiktok": "2026-12-02",
+    "gta-6-pc-clone-race": "2026-12-02",
+    "roblox-browser-loading": "2026-12-02"
   },
   "videos": [
     {
@@ -324,7 +386,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796166342.1144962
+      "stats_at": 1796229468.075647
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -388,7 +450,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796166342.1144998
+      "stats_at": 1796229468.075651
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -462,7 +524,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796166342.1145012,
+      "stats_at": 1796229468.0756521,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -543,7 +605,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796166342.1145027,
+      "stats_at": 1796229468.0756536,
       "ig_views": 252,
       "tt_views": 0
     },
@@ -643,7 +705,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796166342.1145039,
+      "stats_at": 1796229468.0756552,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -740,7 +802,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796166342.1145053,
+      "stats_at": 1796229468.0756567,
       "tt_views": 0
     },
     {
@@ -834,7 +896,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796166342.1145062,
+      "stats_at": 1796229468.0756578,
       "ig_views": 140,
       "tt_views": 167
     },
@@ -927,7 +989,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796166342.1145072,
+      "stats_at": 1796229468.0756588,
       "ig_views": 30,
       "tt_views": 166
     },
@@ -1025,11 +1087,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgIJHmUl-vX/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7711741105288645927",
       "stats": {
-        "views": 1284,
+        "views": 1285,
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796166342.1145089,
+      "stats_at": 1796229468.07566,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1124,7 +1186,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796166342.11451,
+      "stats_at": 1796229468.075661,
       "ig_views": 134,
       "tt_views": 145
     },
@@ -1244,7 +1306,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796166342.114511,
+      "stats_at": 1796229468.0756624,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1343,7 +1405,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796166342.1145122,
+      "stats_at": 1796229468.0756638,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1448,7 +1510,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796166342.1145132,
+      "stats_at": 1796229468.0756655,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1552,7 +1614,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796166342.1145144,
+      "stats_at": 1796229468.0756667,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1649,7 +1711,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796166342.114516,
+      "stats_at": 1796229468.0756683,
       "ig_views": 154,
       "tt_views": 64
     },
@@ -1747,7 +1809,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796166342.1145172,
+      "stats_at": 1796229468.0756695,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1849,7 +1911,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796166342.1145186,
+      "stats_at": 1796229468.0756707,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -1947,7 +2009,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796166342.1145198,
+      "stats_at": 1796229468.075672,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2045,7 +2107,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796166342.114521,
+      "stats_at": 1796229468.075673,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2143,11 +2205,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 502,
+        "views": 508,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796166342.1145225,
+      "stats_at": 1796229468.0756743,
       "ig_views": 150,
       "tt_views": 89
     },
@@ -2243,7 +2305,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796166342.1145232,
+      "stats_at": 1796229468.0756757,
       "ig_views": 142,
       "tt_views": 80
     },
@@ -2342,7 +2404,7 @@
         "likes": 11,
         "comments": 0
       },
-      "stats_at": 1796166342.1145244,
+      "stats_at": 1796229468.0756767,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2437,11 +2499,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 7035,
+        "views": 6989,
         "likes": 26,
         "comments": 1
       },
-      "stats_at": 1796166342.1145258,
+      "stats_at": 1796229468.0756779,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2540,7 +2602,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796166342.1145267,
+      "stats_at": 1796229468.0756793,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2638,7 +2700,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796166342.1145284,
+      "stats_at": 1796229468.0756803,
       "ig_views": 133,
       "tt_views": 135
     },
@@ -2736,11 +2798,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgVEt2GoOwJ/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713604683595517223",
       "stats": {
-        "views": 545,
+        "views": 546,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796166342.1145303,
+      "stats_at": 1796229468.0756814,
       "ig_views": 172,
       "tt_views": 181
     },
@@ -2838,7 +2900,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796166342.1145315,
+      "stats_at": 1796229468.075683,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -2930,11 +2992,11 @@
       "fix_tries": 1,
       "url": "https://youtube.com/shorts/LMT0RIV3de8",
       "stats": {
-        "views": 26,
+        "views": 41,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796166342.1145334,
+      "stats_at": 1796229468.075684,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -3027,11 +3089,11 @@
       "posted_at": 1796162656.0874076,
       "posted_day": "2026-12-01",
       "stats": {
-        "views": 30,
+        "views": 148,
         "likes": 0,
-        "comments": 1
+        "comments": 2
       },
-      "stats_at": 1796166342.1145346,
+      "stats_at": 1796229468.0756857,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -3363,7 +3425,13 @@
       "instagram_url": "https://www.instagram.com/reel/DgbImM5MPmC/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7714478021788388647",
       "posted_at": 1796166938.391031,
-      "posted_day": "2026-12-02"
+      "posted_day": "2026-12-02",
+      "stats": {
+        "views": 585,
+        "likes": 1,
+        "comments": 1
+      },
+      "stats_at": 1796229468.0756867
     },
     {
       "id": "20261202-022840-ai-emma-avatar-tiktok",
@@ -3445,21 +3513,192 @@
       },
       "preview_url": "https://cdn.woopsocial.com/VIDEO/201510741872738304/original",
       "skipped_at": 1796175222.6790895
+    },
+    {
+      "id": "20261202-173748-gta-6-pc-clone-race",
+      "topic": "The Wild AI Race to Unofficially Port GTA 6 to PC",
+      "niche": "gaming",
+      "seconds": 20,
+      "file": "clipping/trends/videos/20261202-173748-gta-6-pc-clone-race/short.mp4",
+      "status": "posted",
+      "made_at": 1796229671.164379,
+      "script": {
+        "title": "GTA 6 PC Port Race Sparks Digital War",
+        "hook_text": "Publishers just nuked 7900 repositories",
+        "narration": "Take-Two has forced 7,900 GitHub repositories offline as independent developers and AI tools race to clone or port GTA 6 to PC. Unofficial PC port efforts are making rapid progress. But here is what nobody noticed about the developers using artificial intelligence to race past them.",
+        "image_queries": [
+          "GitHub logo concept",
+          "Grand Theft Auto video game art",
+          "Artificial intelligence code screen",
+          "Developer working on computer"
+        ],
+        "description": "GTA 6 unofficial PC port developers face intense pressure as thousands of repositories get forced offline. Watch how the digital cat and mouse game unfolds.",
+        "keywords": [
+          "GTA 6 PC port",
+          "GTA 6 unofficial port",
+          "Take Two GitHub purge",
+          "Grand Theft Auto PC clone",
+          "AI game development trend"
+        ],
+        "tags": [
+          "GTA 6",
+          "GTA 6 PC",
+          "Grand Theft Auto 6",
+          "GTA 6 mods",
+          "GTA 6 PC port",
+          "Take Two Interactive",
+          "GitHub repository",
+          "AI coding",
+          "game development",
+          "PC gaming news",
+          "gaming trends",
+          "tech news",
+          "modding community",
+          "video game leaks"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#GTA6",
+          "#GamingNews"
+        ],
+        "ig_keywords": [
+          "GTA 6 PC port",
+          "Grand Theft Auto news",
+          "gaming trends",
+          "PC mods"
+        ],
+        "ig_hashtags": [
+          "#gta6port",
+          "#pcmodding",
+          "#gta6news",
+          "#gamingsnippets",
+          "#pcgaming"
+        ],
+        "tiktok_hashtags": [
+          "#gta6",
+          "#pcgaming",
+          "#gamingnews",
+          "#theyearinentertainment"
+        ],
+        "first_comment": "Will the PC port survive the publisher takedowns?"
+      },
+      "credits": [
+        "Tyson Tan (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Akari_Tyson_Tan_poster.png",
+        "Michel Ngilen (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_Special_Edition.jpg",
+        "ESO/Max Alexander (CC BY 4.0) https://commons.wikimedia.org/wiki/File:X-Shooter_screen_(max_558002s).tiff"
+      ],
+      "sources": [
+        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+        "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline"
+      ],
+      "woop_media": {
+        "198156386503229440": "201740588918243328"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/201740588918243328/original",
+      "url": "https://youtube.com/shorts/D-3zC5bekBY",
+      "woop_posts": {
+        "instagram": "201740612054024192",
+        "tiktok": "201740869399740416"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgdA9LvhdUi/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7714749170589977889",
+      "posted_at": 1796230074.263734,
+      "posted_day": "2026-12-02"
+    },
+    {
+      "id": "20261202-174111-roblox-browser-loading",
+      "topic": "Roblox Now Lets You Load Games Directly In Your Web Browser",
+      "niche": "roblox",
+      "seconds": 19,
+      "file": "clipping/trends/videos/20261202-174111-roblox-browser-loading/short.mp4",
+      "status": "ready",
+      "made_at": 1796229901.393951,
+      "script": {
+        "title": "Roblox browser beta lets you play instantly",
+        "hook_text": "TRENDPULSE EXPLAINS: No Downloads Needed",
+        "narration": "Gamers thought installing launchers was mandatory forever. But Roblox has begun a public beta allowing players to jump straight into games using Google Chrome without a separate app download. That means players can access games via browser-based access on Chrome, proving why gamers thought installing launchers was mandatory forever.",
+        "image_queries": [
+          "gaming setup monitor keyboard",
+          "laptop web browser screen",
+          "video game controller desk",
+          "blocky toy figures plastic"
+        ],
+        "description": "Roblox browser beta is officially rolling out to Google Chrome users. Players can now jump straight into experiences without downloading desktop software.",
+        "keywords": [
+          "Roblox browser beta",
+          "how to play Roblox in browser",
+          "Roblox Chrome update",
+          "play Roblox without downloading",
+          "Roblox web client"
+        ],
+        "tags": [
+          "Roblox browser beta",
+          "Roblox Chrome",
+          "how to play Roblox in browser",
+          "Roblox update",
+          "Roblox web version",
+          "Roblox news",
+          "play Roblox without app",
+          "browser gaming",
+          "Roblox gameplay",
+          "Roblox tech",
+          "PC gaming",
+          "Google Chrome gaming"
+        ],
+        "hashtags": [
+          "#Roblox",
+          "#GamingNews"
+        ],
+        "ig_keywords": [
+          "Roblox browser beta",
+          "play Roblox online",
+          "Roblox update news",
+          "gaming updates"
+        ],
+        "ig_hashtags": [
+          "#robloxupdate",
+          "#robloxnews",
+          "#chromegaming",
+          "#pcgamingcommunity",
+          "#gaminglife"
+        ],
+        "tiktok_hashtags": [
+          "#roblox",
+          "#robloxupdate",
+          "#gamingontiktok",
+          "#gamernews"
+        ],
+        "first_comment": "Will you play through your browser or stick to the desktop app?"
+      },
+      "credits": [
+        "Shixart1985 (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg",
+        "Wikimedia Commons (CC BY 2.5) https://commons.wikimedia.org/wiki/File:Olpc_colour_screen_Pengo.jpg",
+        "Digital Game Museum (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Novint_Falcon_(7973440152).jpg"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ21yRGExa3doc0lDYXMwSTFpU0xfUzNHTnV5RXFNWnlKSy1CTWNYUXd4Y3lCeVlJQkhmSGVKaG92OEVWanFxNVZkQVczSnAwYk50RnlkbHhldTY0dWowb1p6MzFZX0lNV0djTHB3WkRndDFQMURzb3N3d2ViMVFXMkJtRWliRXIzN05MOGxrTF85UVk1eFBDWjlB?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdUJiSVk1c084Y2FVZmVUUVUyMUw1LUhuYktCYklQN05yNzVzRklvSHZ3SVphQlhwaWdqbkl6cFZmSUxzaEJ1X2VnZ1lmT3I3dmFxV3lZNzdObGE4ZS16Um1XWGtDdTljaXd3ZkJvcVJ0YWdOUHBQaDhjV3FkOHozV1lSaXBrNWpzOUdWUTZGZDh1aTVFNTk4N2N3?oc=5"
+      ],
+      "woop_media": {
+        "198156386503229440": "201740601647955968"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/201740601647955968/original"
     }
   ],
-  "scanned_at": 1796174919.7567968,
+  "scanned_at": 1796229467.3520944,
   "channel_stats": {
     "subscribers": 7,
-    "views": 22534,
-    "videos": 32,
-    "at": 1796166342.164377
+    "views": 22576,
+    "videos": 33,
+    "at": 1796229468.1662683
   },
   "tiktok_tags": [
     "#happythanksgiving",
     "#theyearinentertainment",
     "#aaronrodgers"
   ],
-  "tiktok_tags_at": 1796218011.7966187,
+  "tiktok_tags_at": 1796229416.3610036,
   "tune": {
     "at": 1796162715.3625388,
     "platforms": {
@@ -3508,26 +3747,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796166763.952515,
+      "at": 1796229909.822599,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796166763.9525168
+      "last_ok": 1796229909.8226016
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796166867.0763268,
+      "at": 1796229970.9701438,
       "ok": true,
-      "last_ok": 1796166867.0763283,
+      "last_ok": 1796229970.9701447,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796166938.3867457,
+      "at": 1796230074.2599926,
       "ok": true,
-      "last_ok": 1796166938.3867462,
+      "last_ok": 1796230074.259993,
       "error": "",
       "fix": ""
     }
@@ -3548,7 +3787,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796166726.5691926,
+    "at": 1796229902.3004174,
     "did": []
   },
   "growth": {
