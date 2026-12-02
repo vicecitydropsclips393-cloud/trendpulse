@@ -412,7 +412,7 @@ Return JSON: {{"narration": "...", "removed": ["claims you removed"]}}""")
 
 
 def write_script(t: dict, seconds: int) -> dict:
-    words = int(seconds * 2.6)
+    words = int(seconds * 2.4)  # edge-tts speaks ~2.5 words/s: keep videos at the length asked
     sc = ai_json(
         "You write viral, factual YouTube Shorts scripts for a faceless trend channel. " + SHORTS_RULES
         + (ROBLOX_TONE if t.get("niche") == "roblox" else "") + growth_rules(),
@@ -439,8 +439,11 @@ that truly match this video (never an unrelated trending tag)"],
 
 TODAY'S TIKTOK TRENDING TAGS (use only if they match): {state().get('tiktok_tags', [])[:25]}""")
     sc = fact_check(t, sc)
+    # the narration is SPOKEN: drop stage directions / on-screen notes the AI sometimes writes ([Visual: ...], (cut to ...))
+    sc["narration"] = re.sub(r"\s{2,}", " ", re.sub(r"\[[^\]]*\]|\((?:visual|cut|b-roll|on-screen|text)[^)]*\)", " ",
+                                                   str(sc.get("narration", "")), flags=re.I)).strip()
     # hard length cap: the AI often writes 2-3x too much (a 78 s video when 25 s was asked; >30 s videos flop)
-    limit = int(words * 1.15)
+    limit = words
     parts = re.split(r"(?<=[.!?])\s+", str(sc.get("narration", "")).strip())
     out = []
     for p_ in parts:
@@ -1073,7 +1076,9 @@ def growth_rules() -> str:
     """This week's rules from the weekly growth review (empty until the first review)."""
     g = state().get("growth") or {}
     rules = [r for r in g.get("rules", []) if isinstance(r, str)][:6]
-    return ("\nTHIS WEEK'S GROWTH RULES (from our own numbers - follow them):\n- " + "\n- ".join(rules)) if rules else ""
+    return ("\nTHIS WEEK'S GROWTH RULES (from our own numbers - follow them; they shape WHAT is said. The narration is"
+            " spoken words only: never write stage directions, [Visual: ...] notes or on-screen labels into it):\n- "
+            + "\n- ".join(rules)) if rules else ""
 
 
 def _followers(acc: dict) -> dict:
