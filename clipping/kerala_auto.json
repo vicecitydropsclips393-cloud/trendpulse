@@ -342,6 +342,134 @@
     ]
    },
    "youtube_id": "5jzClM3BYio"
+  },
+  {
+   "id": "20261202-125833",
+   "status": "scheduled",
+   "made_at": 1796212713.641265,
+   "topic": "blocked account living cost germany",
+   "title": "Blocked account il ethra paisa venam? 💶 Living Cost in Germany #shorts",
+   "script": {
+    "topic": "blocked account living cost germany",
+    "title": "Blocked account il ethra paisa venam? 💶 Living Cost in Germany #shorts",
+    "desc": "Germany padikkan pokunnavar arinjirikkanulla blocked account details. Share with your friends!\n#Germany #Malayalam #StudyInGermany",
+    "tags": [
+     "germany",
+     "malayalam",
+     "studyingermany",
+     "blockedaccount",
+     "germanyvisa",
+     "malayaliamingermany",
+     "shorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 92
+        },
+        {
+         "t": "ETHRA PAISA VENAM?",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കാൻ പോകുമ്പോൾ ബ്ലോക്ക്ഡ് അക്കൗണ്ടിൽ എത്ര പൈസ വേണം എന്ന് അറിയാമോ?",
+      "cap": "Blocked account-il ethra paisa venam ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "MAASAM",
+         "size": 100
+        },
+        {
+         "t": "LIVING COST",
+         "size": 130
+        },
+        {
+         "t": "Oru nishchitha thuka",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "മാസം നിങ്ങളുടെ ചെലവുകൾക്കായി സർക്കാരുമായി കണക്കാക്കിയ ഒരു തുകയുണ്ട്.",
+      "cap": "Maasam ningalude chelavukalkkayi government oru thuka vechittundu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "ORU VARSHATHEKKU",
+         "size": 90
+        },
+        {
+         "t": "LAKSHAKKAL",
+         "size": 140
+        },
+        {
+         "t": "Account-il idanam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഒരു വർഷത്തേക്ക് ആവശ്യമായ ലക്ഷക്കണക്കിന് രൂപ അക്കൗണ്ടിൽ ബ്ലോക്ക് ചെയ്യണം.",
+      "cap": "Oru varshathekku aavashyamaaya lakhs account-il block cheyyanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "MAASAM THORUM",
+         "size": 96
+        },
+        {
+         "t": "PISHA KITTUM",
+         "size": 120
+        },
+        {
+         "t": "Limit undu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഇതിൽ നിന്ന് മാസം തോറും ഒരു നിശ്ചിത തുക മാത്രമാണ് പിൻവലിക്കാൻ പറ്റുക.",
+      "cap": "Ithil ninnum maasam thorum oru nishchitha thuka mathram pinvalikkam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി പ്ലാൻ ചെയ്യുന്ന കൂട്ടുകാർക്ക് അയച്ചു കൊടുക്കൂ!",
+      "cap": "Save cheyyu - Germany plan ulla friend-nu!"
+     }
+    ]
+   },
+   "youtube_id": "_1AjVT-RvIQ"
   }
  ],
  "analysis": {
