@@ -470,6 +470,125 @@
     ]
    },
    "youtube_id": "_1AjVT-RvIQ"
+  },
+  {
+   "id": "20261202-155836",
+   "status": "scheduled",
+   "made_at": 1796223516.100226,
+   "topic": "Health insurance for students in Germany",
+   "title": "Germany-yil padikkan pokunno? 😱 Ee insurance mistake cheyyalle! #shorts",
+   "script": {
+    "topic": "Health insurance for students in Germany",
+    "title": "Germany-yil padikkan pokunno? 😱 Ee insurance mistake cheyyalle! #shorts",
+    "desc": "Important health insurance rules for Indian students in Germany. Public vs Private insurance explained in Malayalam. Save this for your Germany checklist!",
+    "tags": [
+     "GermanyMalayalam",
+     "StudyInGermany",
+     "HealthInsuranceGermany",
+     "KeralaToGermany",
+     "GermanyStudents",
+     "AOK",
+     "TK",
+     "GermanyTips"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "HEALTH INSURANCE",
+         "size": 90
+        },
+        {
+         "t": "BIG MISTAKE!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കാൻ പോകുമ്പോൾ ഈ ഹെൽത്ത് ഇൻഷുറൻസ് അബദ്ധം മാത്രം പറ്റരുതേ!",
+      "cap": "Germany-yil padikkan pokumbol ee health insurance mistake cheyyalle!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "PUBLIC vs PRIVATE",
+         "size": 100
+        },
+        {
+         "t": "Eathu edukkanam?",
+         "size": 84
+        }
+       ]
+      },
+      "ml": "പബ്ലിക് ഇൻഷുറൻസ് ആണോ പ്രൈവറ്റ് ആണോ നല്ലത്? വിദ്യാർത്ഥികൾക്ക് ഇത് അറിയണം.",
+      "cap": "Public insurance aano private aano nallathu? Students-nu ithu aariyanam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "BEST FOR STUDENTS",
+        "FULL COVERAGE",
+        "FREE DOCTOR VISITS"
+       ],
+       "line1": "PUBLIC (TK / AOK)",
+       "line1_y": 330,
+       "footer": "Monthly student rate undu"
+      },
+      "ml": "പബ്ലിക് ഇൻഷുറൻസ് ആണ് ബെസ്റ്റ്. TK അല്ലെങ്കിൽ AOK എടുക്കുക. സ്റ്റുഡന്റ്സിന് സ്പെഷ്യൽ റേറ്റ് ഉണ്ട്.",
+      "cap": "Public insurance aanu best. TK or AOK edukkuka. Special student rate undu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT",
+         "size": 96
+        },
+        {
+         "t": "PRIVATE VANGIYAL",
+         "size": 84
+        },
+        {
+         "t": "Maaraan paadannu!",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഏറ്റവും പ്രധാനപ്പെട്ട കാര്യം: ആദ്യം പ്രൈവറ്റ് എടുത്താൽ പിന്നെ പബ്ലിക് ആക്കാൻ വലിയ ബുദ്ധിമുട്ടാണ്!",
+      "cap": "Avasanathe point: Aadyam private eduthal pinne public aakkaan romba paadannu!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി പ്ലാൻ ചെയ്യുന്ന നിങ്ങളുടെ ഫ്രണ്ടിന് ഷെയർ ചെയ്യൂ.",
+      "cap": "Save cheyyu. Germany plan ulla friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "fzyxvuJyQ70"
   }
  ],
  "analysis": {
