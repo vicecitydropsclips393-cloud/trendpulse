@@ -3371,7 +3371,7 @@
       "niche": "science",
       "seconds": 36,
       "file": "clipping/trends/videos/20261202-022840-ai-emma-avatar-tiktok/short.mp4",
-      "status": "ready",
+      "status": "skipped",
       "made_at": 1796175101.0920784,
       "script": {
         "title": "AI Emma Avatar Broke TikTok After Simple Prompt",
@@ -3443,7 +3443,8 @@
       "woop_media": {
         "198156386503229440": "201510741872738304"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/201510741872738304/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/201510741872738304/original",
+      "skipped_at": 1796175222.6790895
     }
   ],
   "scanned_at": 1796174919.7567968,
