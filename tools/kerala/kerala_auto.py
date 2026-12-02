@@ -234,6 +234,10 @@ def upload(sc: dict, mp4: Path, vid: str) -> str:
     yt = kp.youtube()
     kp.add_comments(yt, state)
     when = kp.next_slot(state)
+    dup = kp.on_channel(yt, sc["title"])
+    if dup:
+        log(f"'{sc['title']}' is already on the channel ({dup}) - not uploading twice")
+        return dup
     body = {"snippet": {"title": sc["title"][:100], "description": sc.get("desc", "") + kp.FOOT,
                         "tags": (sc.get("tags") or [])[:10] + kp.BASE_TAGS, "categoryId": "27",
                         "defaultLanguage": "ml", "defaultAudioLanguage": "ml"},

@@ -102,6 +102,16 @@ def next_slot(state: dict) -> dt.datetime:
         day += dt.timedelta(days=1)
 
 
+def on_channel(yt, title: str) -> str | None:
+    """Video id if the channel's latest 25 uploads already have this title (two overlapping runs uploaded a Short twice)."""
+    up = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    items = yt.playlistItems().list(part="snippet", playlistId=up, maxResults=25).execute().get("items", [])
+    for it in items:
+        if it["snippet"]["title"].strip() == title[:100].strip():
+            return it["snippet"]["resourceId"]["videoId"]
+    return None
+
+
 def add_comments(yt, state: dict) -> None:
     now = dt.datetime.now(dt.timezone.utc)
     for f, v in state["uploaded"].items():
@@ -140,6 +150,12 @@ def run(dry: bool = False) -> None:
             "status": {"privacyStatus": "private", "publishAt": when.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z"),
                        "selfDeclaredMadeForKids": False},
         }
+        dup = on_channel(yt, s["title"])
+        if dup:  # already uploaded by an overlapping run: record it instead of uploading again
+            log(f"{s['file']} is already on the channel ({dup}) - not uploading twice")
+            state["uploaded"][s["file"]] = {"id": dup, "publish_at": when.isoformat(), "title": s["title"]}
+            save_state(state)
+            continue
         media = MediaFileUpload(str(VIDEOS / s["file"]), mimetype="video/mp4", resumable=True)
         try:
             res = yt.videos().insert(part="snippet,status", body=body, media_body=media).execute()
