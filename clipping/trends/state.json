@@ -1,201 +1,142 @@
 {
   "topics": [
     {
-      "key": "star-wars-starfighter-trailer",
-      "topic": "Star Wars: Starfighter Trailer Drops With Ryan Gosling",
-      "niche": "movies & tv",
-      "why_trending": "The official teaser trailer starring Ryan Gosling as Kade Auberon just pulled in millions of views on YouTube.",
-      "angle": "Break down the massive hype surrounding Ryan Gosling officially entering the Star Wars universe in Starfighter.",
+      "key": "ai-emma-avatar-tiktok",
+      "topic": "TikTok Can't Get Enough of AI Emma, a Hyper-Realistic Black Avatar",
+      "niche": "science",
+      "why_trending": "TikTok is currently obsessed with Nuance Labs' AI Emma, a hyper-realistic AI avatar that has sparked massive representation debates and viral chatbot meltdown videos.",
+      "angle": "Why is this hyper-realistic AI chatbot breaking TikTok right now?",
       "facts": [
-        "Star Wars: Starfighter teaser trailer released on the official Star Wars YouTube channel.",
-        "Ryan Gosling stars as Kade Auberon.",
-        "The movie is scheduled to release in theaters on May 28, 2027."
+        "TikTok can't get enough of AI Emma, a hyper-realistic Black avatar created by Nuance Labs.",
+        "The AI chatbot that looks just like a real woman experienced a meltdown after a simple request.",
+        "AI Emma has drawn scrutiny and sparked representation debates regarding its portrayal of a Black woman."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=..."
-      ],
-      "score": 10,
-      "safe": true
-    },
-    {
-      "key": "voltron-live-action-trailer",
-      "topic": "Henry Cavill Stars in Epic Live-Action Voltron Trailer",
-      "niche": "movies & tv",
-      "why_trending": "The exclusive trailer for the Amazon MGM Studios live-action Voltron project featuring Henry Cavill is trending massively across YouTube.",
-      "angle": "Explore how Henry Cavill is taking on another major sci-fi franchise role in the new live-action Voltron adaptation.",
-      "facts": [
-        "Voltron exclusive trailer released by IGN featuring Henry Cavill, Alba Baptista, and Sterling K. Brown.",
-        "The project is an epic fantasy adventure from Amazon MGM Studios.",
-        "A young man from Earth is whisked across the galaxy to pilot giant guardians and save the universe."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=..."
+        "https://www.theroot.com/tiktok-can-t-get-enough-ai-emma-a-hyper-realistic-b-2000136706",
+        "https://www.ladbible.com/technology/nuance-labs-ai-emma-a-100-times-prompt-962717-20261130",
+        "https://bitcoinfoundation.org/news/ai/nuance-labs-ai-emma-draws-scrutiny-over-its-portrayal-of-a-black-woman/"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "kirby-world-beyond-nintendo",
-      "topic": "Nintendo Announces Kirby and the World Beyond for Switch 2",
+      "key": "gta-6-graphics-digital-foundry",
+      "topic": "Digital Foundry and Tech Experts Test GTA 6 Graphics Amid Downgrade Claims",
       "niche": "gaming",
-      "why_trending": "Nintendo's pre-order trailer for the new Kirby title running on Nintendo Switch 2 has dominated gaming feeds.",
-      "angle": "Tease what players can expect when Kirby adventures beyond the wall in his next major platformer.",
+      "why_trending": "Gaming tech analysts are heavily testing GTA 6 visuals to address internet rumors about a graphics downgrade.",
+      "angle": "Did Rockstar actually downgrade GTA 6's graphics, or is it just the weather?",
       "facts": [
-        "Kirby and the World Beyond launches March 4, 2027.",
-        "The game is available for pre-order on the Nintendo Switch 2.",
-        "Players will freely explore beyond the wall to discover what awaits on the other side."
+        "Digital Foundry put GTA 6 to the test to check if Rockstar downgraded the game's visuals.",
+        "Tech experts state there is no GTA 6 graphics downgrade and that the visual difference is simply due to cloudy weather conditions."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=..."
+        "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
+        "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-says-its-just-cloudy",
+        "https://www.neoteo.com/en/gta-6-graphics-comparison-trailers-retail-and-consoles"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "the-take-netflix-movie",
-      "topic": "Denzel Washington and Robert Pattinson Team Up in Netflix Heist Movie 'The Take'",
-      "niche": "movies & tv",
-      "why_trending": "The official teaser for Netflix's star-studded unconventional bank heist movie generated millions of instant views.",
-      "angle": "Highlight the star power of Denzel Washington, Robert Pattinson, and Daisy Edgar-Jones colliding in a high-stakes double-cross thriller.",
+      "key": "roblox-in-browser-gaming",
+      "topic": "Roblox Now Lets Players Load Games Directly In-Browser",
+      "niche": "roblox",
+      "why_trending": "Roblox just unlocked a massive quality-of-life update allowing direct browser game loading, completely changing how players jump into experiences.",
+      "angle": "No app? No problem. Roblox just changed browser gaming forever.",
       "facts": [
-        "The Take official teaser released by Netflix.",
-        "Stars Denzel Washington, Robert Pattinson, and Daisy Edgar-Jones.",
-        "An unconventional heist movie about a bank guard, a teller, and a master thief."
+        "Roblox made it possible to load games directly in-browser.",
+        "The new feature expands how users can access and play experiences on the platform."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=..."
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ21yRGExa3doc0lDYXMwSTFpU0xfUzNHTnV5RXFNWnlKSy1CTWNYUXd4Y3lCeVlJQkhmSGVKaG92OEVWanFxNVZkQVczSnAwYk50RnlkbHhldTY0dWowb1p6MzFZX0lNV0djTHB3WkRndDFQMURzb3N3d2ViMVFXMkJtRWliRXIzN05MOGxrTF85UVk1eFBDWjlB?oc=5"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "the-studio-season-2-apple-tv",
-      "topic": "Seth Rogen Returns in The Studio Season 2 on Apple TV",
+      "key": "roblox-shaved-heads-trend",
+      "topic": "Why Roblox Fans Are Suddenly Shaving Their Heads Online and IRL",
+      "niche": "roblox",
+      "why_trending": "A bizarre and hilarious trend has taken over Roblox where players are matching their virtual avatars by shaving their actual heads in real life.",
+      "angle": "When your Roblox avatar fashion statement goes way too far in real life.",
+      "facts": [
+        "Roblox fans are suddenly shaving their heads both online and in real life.",
+        "The trend has captured widespread attention across gaming culture."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcDJPbTBNTUdQUjNicjg2RDNMbVAxQ18yT2cxaFJPYkQ4Ml9yTzR5QUxnRGd0a0RNQXhVNVJvY0d2ZDk0ZGJfOG1hRV83Mm5US1BXRWU4NUtDdFllTU8wV003RThOYXBSSkFzSGRxazBqNVI2YVQ4ZldWazVwaXM2U1NaNzdnNXRNLTRQOVlUTFVFNDhFV3BKbDJIZ1VQTnZCTU5YWUpqc0YzelhGY0VaWndZWl8?oc=5"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "darryn-peterson-ty-jerome",
+      "topic": "Darryn Peterson Didn't Know Who Ty Jerome Was Before 45-Point Game",
+      "niche": "sports",
+      "why_trending": "A hilarious rookie admission in the NBA has gone viral as Utah Jazz's Darryn Peterson revealed he didn't know who Ty Jerome was prior to a massive performance.",
+      "angle": "How do you drop 45 points against a player you didn't even know existed?",
+      "facts": [
+        "Utah Jazz rookie Darryn Peterson admitted he 'didn't even know' who Ty Jerome was before a 45-point game for the Grizzlies vs. the Jazz.",
+        "The rookie's admission about his welcome-to-the-NBA moment quickly made headlines."
+      ],
+      "sources": [
+        "https://bleacherreport.com/articles/25540058-darryn-peterson-didnt-even-know-who-ty-jerome-was-45-point-game-grizzlies-vs-jazz",
+        "https://sports.yahoo.com/nba/articles/utah-jazz-rookie-darryn-peterson-210003029.html",
+        "https://www.yardbarker.com/nba/articles/darryn_peterson_reveals_his_welcome_to_the_nba_moment/s1_17615_44647580"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "anthropic-ai-speed-limit",
+      "topic": "Anthropic Delays AI Training and Outlines 'Speed Limit' on Self-Improving AI",
+      "niche": "science",
+      "why_trending": "As AI development accelerates, Anthropic CEO Dario Amodei and the company are putting brakes on self-improvement capabilities.",
+      "angle": "Why AI creators are desperately trying to invent a 'speed limit' for artificial intelligence.",
+      "facts": [
+        "Anthropic delayed AI model training to address safety and 'self improvement' concerns.",
+        "CEO Dario Amodei outlined a plan to put a 'speed limit' and a waiting period before using frontier AI to improve future AI models."
+      ],
+      "sources": [
+        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
+        "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "cillian-murphy-james-bond-villain",
+      "topic": "Cillian Murphy James Bond Villain Casting Gets Encouraging Update",
       "niche": "movies & tv",
-      "why_trending": "Apple TV just dropped the official teaser for Season 2 of the Hollywood comedy series, bringing back massive laughs.",
-      "angle": "Look at the chaotic reality of Hollywood studio chiefs trying to make great movies through Seth Rogen's returning character.",
+      "why_trending": "Movie fans are buzzing about potential high-profile casting for Robert Pattinson's upcoming 007 movie project.",
+      "angle": "Could Cillian Murphy be the next iconic James Bond villain?",
       "facts": [
-        "The Studio returns for season two on Apple TV.",
-        "Seth Rogen stars as Matt Remick, a Hollywood studio chief trying to make great movies."
+        "There has been an encouraging update regarding Cillian Murphy's potential villain casting for Robert Pattinson's 007 movie.",
+        "Director Danny Boyle backed Jack O'Connell as a Bond villain, noting he also would have been great as 007."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=..."
+        "https://www.yahoo.com/entertainment/movies/articles/james-bond-cillian-murphy-villain-173451271.html",
+        "https://variety.com/2026/film/global/danny-boyle-backs-jack-oconnell-as-bond-villain-1236958935/",
+        "https://deadline.com/2026/11/danny-boyle-jack-oconnell-would-have-made-great-james-bond-1237234088/"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "world-rugby-dream-team",
-      "topic": "Springboks and France Dominate World Rugby Dream Team of the Year",
-      "niche": "sports",
-      "why_trending": "The announcement of World Rugby's Dream Team sparked massive global sports debates after a surprising lineup omission.",
-      "angle": "Break down how South Africa and France completely took over the official World Rugby Dream Team of the Year.",
-      "facts": [
-        "Springboks and France dominate World Rugby's Dream Team of the Year.",
-        "No Ireland players were included in the World Rugby dream team."
-      ],
-      "sources": [
-        "https://www.planetrugby.com/news/springboks-and-france-dominate-world-rugbys-dream-team-of-the-year"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "ucla-bob-chesney-extension",
-      "topic": "UCLA Extends Football Coach Bob Chesney After Historic Turnaround",
-      "niche": "sports",
-      "why_trending": "College football fans are buzzing over UCLA's massive contract extension for coach Bob Chesney following a record-setting season.",
-      "angle": "Explore how one of the biggest turnarounds in college football landed a massive multi-million dollar extension.",
-      "facts": [
-        "UCLA extended football coach Bob Chesney following the school's biggest turnaround.",
-        "UCLA Athletics and Bob Chesney agreed to a contract extension close to $11m annually."
-      ],
-      "sources": [
-        "https://www.espn.com/college-football/story/_/id/50656196/ucla-extends-chesney-deal-close-11m-annually-sources-say"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "brawl-stars-brawlidays-event",
-      "topic": "Brawl Stars Gives Away Free Brawlers in Massive Brawlidays Event",
-      "niche": "gaming",
-      "why_trending": "Brawl Stars' December advent calendar event has players logging in daily to claim free rewards like Ruby and Rey.",
-      "angle": "Quickly explain how players can unlock daily surprises in the massive Brawlidays advent calendar event.",
-      "facts": [
-        "Brawl Stars launched the #Brawlidays Advent Calendar running until December 24th.",
-        "Players can get Ruby or Rey for free through the daily calendar pieces.",
-        "Every day opens a calendar piece revealing a quest or reward."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=..."
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-climb-mountain-obby",
-      "topic": "The Absolute Chaos of Trying to Climb a Mountain in Roblox",
+      "key": "roblox-church-gathering",
+      "topic": "Someone Actually Attended a Church Gathering Inside Roblox",
       "niche": "roblox",
-      "why_trending": "Content creators like SSundee are pulling hundreds of thousands of views attempting impossible mountain climbs in Roblox.",
-      "angle": "Relive the absolute pain and hilarity of getting 99% up a Roblox mountain only to fall all the way back to the bottom because of one bad jump.",
+      "why_trending": "The absolute boundlessness of Roblox virtual hangouts reached a new peak as players hosted and attended full church services inside the platform.",
+      "angle": "Sunday service is now happening inside a blocky Roblox server.",
       "facts": [
-        "Roblox mountain climbing gameplay videos are pulling massive view counts on YouTube.",
-        "Creators navigate tricky obby-style obstacles while scaling heights in Roblox."
+        "An attendee documented going to a church gathering held inside Roblox.",
+        "The event highlights the diverse and unusual social gatherings taking place on the gaming platform."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=..."
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0l0aHY5TXN2eGNPajRTU2k4TVo4TTJWbS1YbE1rTmdadGFzSnlSX1NDSWF5WUVLSzE0eGRfaldMWlpCbVAtUzhvT3Z2N1pJci1pYUszQV9GdnpJVHJVUW1yRGtxcE11aWo1NU9LbEJIbm91Mmo5SlVIN1lhNlFLNzlnUkkybURZZm5zcThFa29rajJNaTVuVk53?oc=5"
       ],
       "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-evil-frog-escape",
-      "topic": "Why Are Roblox Players Suddenly Running From Evil Frogs?",
-      "niche": "roblox",
-      "why_trending": "Obstacle courses featuring giant amphibians are trending across YouTube Gaming as creators race to escape.",
-      "angle": "Imagine trusting a cute little frog only to find out it runs a high-stakes obstacle course designed to ruin your day.",
-      "facts": [
-        "Escape The Evil Frog Obby is currently a popular trend in Roblox gaming videos.",
-        "Creators race through custom-built frog-themed obstacle courses."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=..."
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-noob-draw-puzzle",
-      "topic": "Pretending to Be a Complete Noob in Roblox Drawing Games",
-      "niche": "roblox",
-      "why_trending": "Funny trolling and drawing puzzle game videos are pulling massive engagement across YouTube Shorts and long-form.",
-      "angle": "The comedy of drawing the worst possible missing half to an object and pretending you're an absolute professional.",
-      "facts": [
-        "Drawing and puzzle-solving game modes are trending on Roblox YouTube channels.",
-        "Creators fake being absolute noobs while playing 'Draw The Other Half'."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=..."
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "bayern-munich-injury-crisis",
-      "topic": "Vincent Kompany Urges Patience as Bayern Munich Faces Injury Crisis",
-      "niche": "sports",
-      "why_trending": "FC Bayern manager Vincent Kompany is making headlines ahead of their DFB Cup clash while managing major squad injuries.",
-      "angle": "Look at how Bayern Munich is leaning on young talent and returning stars to navigate a tricky injury crisis.",
-      "facts": [
-        "Bayern Munich is preparing to face Hertha Berlin in the DFB Cup round of 16.",
-        "Manager Vincent Kompany hopes Michael Olise and Luis Díaz can ease the injury crisis.",
-        "Kompany urged patience with youngster Lennart Karl as he learns what it means to lead."
-      ],
-      "sources": [
-        "https://fcbayern.com/en/news/matchpreviews/2026/11/preview-bayern-hertha-berlin-dfb-cup-round-of-16"
-      ],
-      "score": 7,
       "safe": true
     }
   ],
@@ -242,7 +183,8 @@
     "roblox-climb-mountain-obby": "2026-12-01",
     "voltron-live-action-trailer": "2026-12-01",
     "kirby-world-beyond-nintendo": "2026-12-02",
-    "roblox-evil-frog-escape": "2026-12-02"
+    "roblox-evil-frog-escape": "2026-12-02",
+    "ai-emma-avatar-tiktok": "2026-12-02"
   },
   "videos": [
     {
@@ -3422,9 +3364,89 @@
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7714478021788388647",
       "posted_at": 1796166938.391031,
       "posted_day": "2026-12-02"
+    },
+    {
+      "id": "20261202-022840-ai-emma-avatar-tiktok",
+      "topic": "TikTok Can't Get Enough of AI Emma, a Hyper-Realistic Black Avatar",
+      "niche": "science",
+      "seconds": 36,
+      "file": "clipping/trends/videos/20261202-022840-ai-emma-avatar-tiktok/short.mp4",
+      "status": "ready",
+      "made_at": 1796175101.0920784,
+      "script": {
+        "title": "AI Emma Avatar Broke TikTok After Simple Prompt",
+        "hook_text": "THIS AI AVATAR BROKE TIKTOK",
+        "narration": "[TRENDPULSE EXPLAINS] [Visual: Realistic avatar photo] TikTok is currently obsessed with a hyper-realistic AI avatar. [Visual: Nuance Labs text overlay] Created by Nuance Labs, AI Emma looks just like a real woman. [Visual: Social media comment stream] But the avatar has drawn scrutiny and sparked massive representation debates over its portrayal of a Black woman. [Visual: Digital code glitch] Then, a simple request triggered a viral chatbot meltdown. [Visual: Viral counter rising] Now TikTok can't get enough of these viral meltdown videos.",
+        "image_queries": [
+          "digital human avatar tech",
+          "artificial intelligence face model",
+          "mobile phone displaying social video",
+          "digital code distortion background"
+        ],
+        "description": "AI Emma avatar videos are taking over TikTok after experiencing a viral meltdown. Created by Nuance Labs, this hyper-realistic digital persona has triggered massive social media debates regarding representation and AI behavior.",
+        "keywords": [
+          "AI Emma avatar",
+          "Nuance Labs AI Emma",
+          "AI Emma TikTok meltdown",
+          "hyper realistic AI avatar",
+          "AI representation debate"
+        ],
+        "tags": [
+          "AI Emma avatar",
+          "Nuance Labs",
+          "AI Emma TikTok",
+          "hyper realistic AI avatar",
+          "AI chatbot meltdown",
+          "AI Emma representation debate",
+          "TikTok AI trend",
+          "virtual human technology",
+          "digital avatar meltdown",
+          "AI tech news 2026",
+          "artificial intelligence viral"
+        ],
+        "hashtags": [
+          "#AIEmma",
+          "#NuanceLabs",
+          "#AITechnology"
+        ],
+        "ig_keywords": [
+          "AI Emma avatar",
+          "Nuance Labs AI",
+          "AI chatbot meltdown",
+          "hyper realistic avatar"
+        ],
+        "ig_hashtags": [
+          "#aiemma",
+          "#nuancelabs",
+          "#aiavatar",
+          "#techtrends",
+          "#artificialintelligence"
+        ],
+        "tiktok_hashtags": [
+          "#aiemma",
+          "#aiavatar",
+          "#techtok",
+          "#theyearinentertainment"
+        ],
+        "first_comment": "Did you think AI Emma was a real person when you first saw her?"
+      },
+      "credits": [
+        "Prompt by JPxG, model by Boris Dayma, upscaler by Xintao Wan (Public domain) https://commons.wikimedia.org/wiki/File:Artificial_intelligence_prompt_completion_by_dalle_mini.jpg",
+        "Don Ramey Logan (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:OCSD_Duke_6_Bell_UH_1H_N186SD_by_Don_Ramey_Logan.jpg",
+        "Ansgar Koreng (CC BY-SA 3.0 de) https://commons.wikimedia.org/wiki/File:Berliner_Dom,_Nacht,_160316,_ako.jpg"
+      ],
+      "sources": [
+        "https://www.theroot.com/tiktok-can-t-get-enough-ai-emma-a-hyper-realistic-b-2000136706",
+        "https://www.ladbible.com/technology/nuance-labs-ai-emma-a-100-times-prompt-962717-20261130",
+        "https://bitcoinfoundation.org/news/ai/nuance-labs-ai-emma-draws-scrutiny-over-its-portrayal-of-a-black-woman/"
+      ],
+      "woop_media": {
+        "198156386503229440": "201510741872738304"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/201510741872738304/original"
     }
   ],
-  "scanned_at": 1796157831.7366889,
+  "scanned_at": 1796174919.7567968,
   "channel_stats": {
     "subscribers": 7,
     "views": 22534,
@@ -3436,7 +3458,7 @@
     "#mylivejourney",
     "#theyearinentertainment"
   ],
-  "tiktok_tags_at": 1796162366.1937594,
+  "tiktok_tags_at": 1796174851.0691009,
   "tune": {
     "at": 1796162715.3625388,
     "platforms": {
