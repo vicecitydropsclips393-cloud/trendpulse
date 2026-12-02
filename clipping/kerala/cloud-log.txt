@@ -3,3 +3,4 @@
 [2026-12-02 00:37:57] comment added on short-05-opportunity-card.mp4 (SyOkTQkgg0k)
 [2026-12-02 00:38:00] scheduled short-07-german-numbers.mp4 -> https://youtube.com/shorts/2XGyJbcuf_g goes public Wed 02 Dec 08:30 Berlin
 [2026-12-02 00:40:39] scheduled short-08-documents.mp4 -> https://youtube.com/shorts/Vg-GBu1Oiqo goes public Thu 03 Dec 08:30 Berlin
+[2026-12-02 01:09:08] scheduled short-09-weather.mp4 -> https://youtube.com/shorts/fp_ON_VIoto goes public Wed 02 Dec 06:30 Berlin
