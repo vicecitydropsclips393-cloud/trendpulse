@@ -85,7 +85,13 @@ together from frame 1. Escalate with a twist or stakes-raise around
 Short punchy spoken sentences, 8-14 words, no lists, no emojis, no hashtags in the narration.
 Never say 'subscribe'; a soft 'follow for tomorrow's trend' style line is allowed only if it still loops.
 On-screen hook text: 3-6 words, all the curiosity, no answer. Title: under 70 characters, main search keyword
-in the first 4 words, curiosity gap, no clickbait lies, ends with ' #Shorts'."""
+in the first 4 words, curiosity gap, no clickbait lies, ends with ' #Shorts'.
+VIRALITY (going-viral skill): this channel's goal is FOLLOW + SHARE. Fire a HIGH-AROUSAL emotion (awe, indignation,
+'almost nobody knows', FOMO) - never calm, neutral news reading. Make the viewer look smart/early if they share it.
+Open a curiosity gap in the hook and PROMISE a payoff ('and the last detail is the wildest'), then WITHHOLD it:
+escalate beat by beat, re-hook at about 4 s and 9 s ('but here's what nobody noticed...', 'and it gets stranger...'),
+and save the single most surprising fact for the final beat - never resolve the loop early. Every loop you open must
+close (tease, never lie). Rotate the hook angle (contrarian / result-first / 'nobody noticed' / numbered / question)."""
 
 
 # Roblox lane (owner's request 2026-11-29): funny Roblox Shorts mixed in between the other trends.

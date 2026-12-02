@@ -43,7 +43,13 @@ EVERGREEN = [
 SYSTEM = """You write Malayalam YouTube Shorts for the channel 'Kerala to Germany' (Malayalis moving to Germany).
 Tone: friendly elder brother/sister, simple spoken Malayalam (Malayalam script), English words for technical terms.
 Facts must be well known and stable (official rules from make-it-in-germany.com / Federal Employment Agency);
-never invent numbers you are not sure of; if a number changes yearly say 'around' or skip it. No scams, no promises."""
+never invent numbers you are not sure of; if a number changes yearly say 'around' or skip it. No scams, no promises.
+VIRALITY (going-viral skill): goal = SAVE + SHARE. Malayalis save practical Germany info and send it to the friend or
+family member who is planning to go - so every Short is a small, finite, numbered system ('3 documents', '4 steps')
+that the viewer wants to keep, with a high-arousal hook in scene 1 (a surprising money/time fact, a costly mistake,
+'agent-nu paisa kodukkalle', 'almost nobody tells you this'). Promise the most useful point up front and keep it for
+the LAST content scene ('avasanathe point aanu ettavum important'). The end scene has ONE action only:
+'SAVE CHEYYU' (for checklists/steps) or 'SHARE CHEYYU – Germany plan ulla friend-nu' (for warnings/myths)."""
 
 
 def ai_json(system: str, prompt: str) -> dict:
@@ -132,7 +138,7 @@ Format = exactly like these existing Shorts (scene dict, Malayalam line spoken b
 {examples()}
 
 Rules: 4-6 scenes, 20-35 seconds total spoken. Scene 1 = hook (a surprising fact or a question, with "shake": true).
-Last scene type "end" with a CTA (FOLLOW CHEYYU / COMMENT CHEYYU / SHARE CHEYYU). Allowed scene types: lines, list, end, stop.
+Last scene type "end" with ONE CTA: SAVE CHEYYU or SHARE CHEYYU (see virality rules). Allowed scene types: lines, list, end, stop.
 On-screen text = short CAPS Manglish (max ~22 chars per line). Malayalam line = Malayalam script only, short sentences.
 Return JSON: {{"topic": "short English topic", "title": "YouTube title, Manglish hook + English keyword + #shorts, max 90 chars",
  "desc": "2 lines Manglish + English keywords", "tags": ["5-8 tags"],
