@@ -6,3 +6,7 @@
 [2026-12-02 01:09:08] scheduled short-09-weather.mp4 -> https://youtube.com/shorts/fp_ON_VIoto goes public Wed 02 Dec 06:30 Berlin
 [2026-12-02 07:16:17] comment added on short-09-weather.mp4 (fp_ON_VIoto)
 [2026-12-02 07:16:20] scheduled short-10-study-free.mp4 -> https://youtube.com/shorts/KnrrKIl9yMw goes public Wed 02 Dec 12:00 Berlin
+[2026-12-02 09:46:23] [auto] analysis: 25 top Malayalam Germany videos, best: ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!
+[2026-12-02 09:48:46] [auto] made 20261202-094618 (36.8s): ബ്ലോക്ക്ഡ് അക്കൗണ്ടിൽ എത്ര പൈസ വേണം? 🇩🇪 Germany Malayalam #shorts
+[2026-12-02 09:48:47] comment added on short-07-german-numbers.mp4 (2XGyJbcuf_g)
+[2026-12-02 09:48:49] [auto] scheduled 20261202-094618 -> https://youtube.com/shorts/5jzClM3BYio public Wed 02 Dec 17:30 Berlin

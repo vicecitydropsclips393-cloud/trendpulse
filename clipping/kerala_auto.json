@@ -220,6 +220,308 @@
      }
     ]
    }
+  },
+  {
+   "id": "20261202-094618",
+   "status": "scheduled",
+   "made_at": 1796201178.644912,
+   "topic": "Blocked account amount and living cost in Germany",
+   "title": "ബ്ലോക്ക്ഡ് അക്കൗണ്ടിൽ എത്ര പൈസ വേണം? 🇩🇪 Germany Malayalam #shorts",
+   "script": {
+    "topic": "Blocked account amount and living cost in Germany",
+    "title": "ബ്ലോക്ക്ഡ് അക്കൗണ്ടിൽ എത്ര പൈസ വേണം? 🇩🇪 Germany Malayalam #shorts",
+    "desc": "Blocked account requirement details for Germany in Malayalam. Learn about living costs and financial proof for students.",
+    "tags": [
+     "GermanyMalayalam",
+     "StudyInGermany",
+     "BlockedAccount",
+     "KeralaToGermany",
+     "GermanyVisa",
+     "Shorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 110
+        },
+        {
+         "t": "ETRA PAISA VENAM?",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കാൻ പോകുമ്പോൾ ബ്ലോക്ക്ഡ് അക്കൗണ്ടിൽ എത്ര പൈസ വേണം എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil padikkan pokumbol blocked account-il etra paisa venam ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "MAASAM",
+         "size": 100
+        },
+        {
+         "t": "AROUND 900+ EURO",
+         "size": 96
+        },
+        {
+         "t": "Chelavukku venam",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "മാസം ചിലവുകൾക്കായി ഏകദേശം ഒൻപത് നൂറ്റിയേഴ് യൂറോ വെച്ച് കണക്കാക്കണം.",
+      "cap": "Maasam chilavukalkkayi aaround 934 euro vechu kanakkanam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "1 YEAR PROOF",
+        "LAKHS NEEDED",
+        "SAFETY FUND",
+        "OFFICIAL RULE"
+       ],
+       "line1": "TOTAL AMOUNT",
+       "line1_y": 330,
+       "footer": "Yearly update aakum"
+      },
+      "ml": "ഒരു വർഷത്തെ തുക ഒരുമിച്ച് അക്കൗണ്ടിൽ ഇടണം. അത് സർക്കാരിന്റെ ഉറപ്പാണ്.",
+      "cap": "Oru varshathe thuka orumichu account-il idanam. Athu government-inte urappaanu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT:",
+         "size": 90
+        },
+        {
+         "t": "MONTHLY THIRICHI",
+         "size": 96
+        },
+        {
+         "t": "Paisa edukkam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റ് ആണ് ഏറ്റവും പ്രധാനം: ഈ പൈസ മാസം തോറും തിരിച്ച് എടുക്കാം.",
+      "cap": "Avasanathe point aanu ettavum important: ee paisa maasam thorum thirichu edukkam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Friend-nu send cheyyu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വിവരങ്ങൾ മറന്നുപോകാതിരിക്കാൻ സേവ് ചെയ്യൂ. ജർമ്മനി പ്ലാൻ ഉള്ള കൂട്ടുകാരന് അയച്ചു കൊടുക്കൂ.",
+      "cap": "Ee vivarangal marannu-pokaathirikkan save cheyyu. Germany plan ulla friend-nu ayachu kodukku!"
+     }
+    ]
+   },
+   "youtube_id": "5jzClM3BYio"
   }
- ]
+ ],
+ "analysis": {
+  "at": 1796201183.423937,
+  "top": [
+   {
+    "title": "ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!",
+    "channel": "Mathew Samuel official",
+    "views": 248184,
+    "id": "47vGG1MAqGQ",
+    "short": true
+   },
+   {
+    "title": "ഞാൻ ചെറുതായിട്ട് ഒന്ന് പറ്റിക്കപ്പെട്ടു 😬 #germany #minivlog",
+    "channel": "Sherin Robin",
+    "views": 214332,
+    "id": "DgffstgMrMY",
+    "short": true
+   },
+   {
+    "title": "ആദ്യമായിട്ടാണ് ഇങ്ങനെ വരുന്നത് | Kerala to Germany ￼Courier |#germany #germanymalayalam",
+    "channel": "Cloudline Cargo & International Courier",
+    "views": 128890,
+    "id": "zDfwKM3ohLQ",
+    "short": true
+   },
+   {
+    "title": "German Car's Reliable ആണോ.? #malayalam #german #japanese #cars #reliability #germancars #toyota #bmw",
+    "channel": "DUDES WITH DREAM",
+    "views": 118869,
+    "id": "C9YAJw11B20",
+    "short": true
+   },
+   {
+    "title": "പാവം ബ്രസീലുകാർ #brazil #football #germany #goals #netherlands #malayalam #ayammouiii",
+    "channel": "Ayammouiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "views": 99786,
+    "id": "IJ9SXGk3lfs",
+    "short": true
+   },
+   {
+    "title": "ജർമ്മനി വിടുന്ന ഇന്ത്യക്കാർ കൂടുന്നു! യഥാർത്ഥ കാരണം ഇതാണ് | Germany Malayalam |  SafeHome Germany",
+    "channel": "SafeHome Germany",
+    "views": 76851,
+    "id": "fq_zdgY7c9c",
+    "short": true
+   },
+   {
+    "title": "Daily vlog|എന്താണ് നിങ്ങളുടെ അഭിപ്രായം. മലയാളി ഇല്ലാതെ ജീവിക്കാൻ പറ്റിലെ ജർമൻയിൽ 🤔#germany",
+    "channel": "Sherin Robin",
+    "views": 71658,
+    "id": "CfJNLN7gSK0",
+    "short": true
+   },
+   {
+    "title": "Ausbildung in Germany vs MBBS – Which Is Better for Your Future? 🇩🇪 | Study Abroad Malayalam",
+    "channel": "EDUFLAIR",
+    "views": 48403,
+    "id": "w7nmgD8gkC4",
+    "short": true
+   },
+   {
+    "title": "ഏജൻസിക്ക് പണം കൊടുക്കാതെ Germany-ലേക്ക് പോകാം! 🇩🇪 NORKA Free Recruitment",
+    "channel": "CurlyDE",
+    "views": 34770,
+    "id": "9SjO4lNcey4",
+    "short": true
+   },
+   {
+    "title": "Made my international friends do this steps😂#malayalam # #germany #funny #trending #shorts",
+    "channel": "Riya Jensaj",
+    "views": 30749,
+    "id": "Acbd9KHx2tY",
+    "short": true
+   },
+   {
+    "title": "നെതെർലന്റിനെ (0-5) തൊൽപിച്ച്‌ ജർമ്മനി  |#footballshorts #footballnews #germanfootball",
+    "channel": "Mimee Football ",
+    "views": 29645,
+    "id": "aYntgtezU5c",
+    "short": true
+   },
+   {
+    "title": "ജപ്പാൻ or  ജർമ്മനി",
+    "channel": "Tech Travel By Sony Jincy",
+    "views": 26063,
+    "id": "t7OiGmx8IlU",
+    "short": true
+   },
+   {
+    "title": "ജർമ്മനി എല്ലാ ചെലവുകളും വഹിക്കും",
+    "channel": "Victor George",
+    "views": 24811,
+    "id": "BdfPJoaecQY",
+    "short": true
+   },
+   {
+    "title": "Daily vlog|യൂറോ കിട്ടിയിട്ടും ബുദ്ധിമുട്ടോ? Reality #germany #malayalam ",
+    "channel": "Sherin Robin",
+    "views": 24302,
+    "id": "DjX4jY-zrDo",
+    "short": true
+   },
+   {
+    "title": "എന്തിനാ വിസ ജർമ്മനി പോകാൻ?? 😂😂😂 #animation #dubai #germany",
+    "channel": "Ss Tales’s ",
+    "views": 22422,
+    "id": "iUX9SeWLP3Q",
+    "short": false
+   },
+   {
+    "title": "ഇന്ന് ജർമ്മനി തോൽക്കും #football #malayalam #germany #netherlands #uefanationsleague",
+    "channel": "Ayammouiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "views": 21516,
+    "id": "Ov3zdiu6LYk",
+    "short": true
+   },
+   {
+    "title": "Germany Ausbildung January Interview 🇩🇪 - Malayalam - Alphonsa Foreign Language Academy #shorts",
+    "channel": "Alphonsa Foreign Language Academy",
+    "views": 20451,
+    "id": "yZih9cRL8hQ",
+    "short": false
+   },
+   {
+    "title": "വിധിയുടെ നിക്കാഹ് |  ഫർഹയുടെ മനസ്സിലെ ആ ജർമ്മനി രഹസ്യം അറിഞ്ഞാൽ എന്ത് സംഭവിക്കും? 👀💔#shorts",
+    "channel": "Nɪsʜɪ Vɪʙᴇs",
+    "views": 15629,
+    "id": "Mb0uh8yAi8Q",
+    "short": false
+   },
+   {
+    "title": "ഇതൊക്കെ എന്തിനാ പ്രവജിക്കുന്നത് #football #malayalam #germany #funny #predictions",
+    "channel": "Ayammouiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "views": 8990,
+    "id": "SbEjU4_51z8",
+    "short": true
+   },
+   {
+    "title": "ഞാൻ ജർമ്മനിയിൽ ചെയ്ത കോഴ്സ് | The course i did in Germany #ausbildung #erzieherin #germany #b2",
+    "channel": "Lazy Life Germany",
+    "views": 8762,
+    "id": "j07pEx2NeTY",
+    "short": true
+   },
+   {
+    "title": "മണിക്കൂറിൽ 55 യൂറോ വരെ അധിക വരുമാനം! ജർമ്മനിയിലെ 25 സൈഡ് ജോബുകൾ | Nebenjobs Germany",
+    "channel": "Pravasionline",
+    "views": 8459,
+    "id": "Vmy9i8zc_K0",
+    "short": true
+   },
+   {
+    "title": "ഇന്ത്യക്കാർ ജർമ്മനി വിട്ടുപോകുന്നുണ്ടോ? വ്യാജപ്രചാരണങ്ങളും യഥാർത്ഥ കണക്കുകളും! | Germany",
+    "channel": "Pravasionline",
+    "views": 6518,
+    "id": "mQkj5ywuShk",
+    "short": true
+   },
+   {
+    "title": "മലയാളികളുടെ പ്രതീക്ഷകൾ ജർമ്മനിയിൽ സഫലമാവുമോ? സത്യവും മിഥ്യയും! | Germany Today Special",
+    "channel": "Pravasionline",
+    "views": 6074,
+    "id": "UsFcT_0EtXc",
+    "short": true
+   },
+   {
+    "title": "My Room in Germany 🇩🇪 | Room Tour |Rent🤔😱 | Warme Miete vs Kalte Miete? MALAYALAM ",
+    "channel": "Shabna Sulthana",
+    "views": 5317,
+    "id": "nV6GfsMd8CM",
+    "short": true
+   },
+   {
+    "title": "🇩🇪 നിങ്ങൾ പോകുമോ ഇതുപോലെ?!👍👎| നീണ്ട യാത്രയാണേ!!😬 #ashortaday #lifeingermany",
+    "channel": "AMRUTHA CHANDRAN",
+    "views": 4572,
+    "id": "STdzBlfjjPY",
+    "short": false
+   }
+  ]
+ }
 }
