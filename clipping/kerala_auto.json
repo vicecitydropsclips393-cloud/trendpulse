@@ -589,6 +589,132 @@
     ]
    },
    "youtube_id": "fzyxvuJyQ70"
+  },
+  {
+   "id": "20261202-181005",
+   "status": "scheduled",
+   "made_at": 1796231405.72829,
+   "topic": "First 3 things to do after landing in Germany",
+   "title": "Germany-yil Land Cheythaal Aadyam Ithu Cheyyu! 🇩🇪 Week 1 Checklist #shorts",
+   "script": {
+    "topic": "First 3 things to do after landing in Germany",
+    "title": "Germany-yil Land Cheythaal Aadyam Ithu Cheyyu! 🇩🇪 Week 1 Checklist #shorts",
+    "desc": "Germany-yil land cheythaal aadyathe 14 days-il cheyyenda 3 karyangal. Save this checklist for your Germany travel!",
+    "tags": [
+     "germany malayalam",
+     "anmeldung germany",
+     "study in germany malayalam",
+     "malayalis in germany",
+     "germany life malayalam",
+     "kerala to germany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "14 DAYS-IL ITHU CHEYYANAM",
+         "size": 90
+        },
+        {
+         "t": "ILLEL 1000€ FINE!",
+         "size": 118
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ലാൻഡ് ചെയ്താൽ ആദ്യത്തെ രണ്ടാഴ്ചക്കുള്ളിൽ ഇത് ചെയ്യണം. അല്ലെങ്കിൽ ഫൈൻ വരും!",
+      "cap": "Germany-yil land cheythaal 2 aazhchakkullil ithu cheyyanam. Illenkil fine varum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1 ANMELDUNG",
+         "size": 130
+        },
+        {
+         "t": "City Registration",
+         "size": 84
+        },
+        {
+         "t": "Bürgeramt-il 14 days-il",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: അൻമെൽഡുങ്. അതായത് സിറ്റി രജിസ്ട്രേഷൻ. ജർമ്മനിയിലെത്തി പതിനാല് ദിവസത്തിനകം ബൂർഗർആംറ്റിൽ രജിസ്റ്റർ ചെയ്യണം.",
+      "cap": "Onnu: Anmeldung. City registration 14 days-inakam Bürgeramt-il cheyyanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2 GIROKONTO",
+         "size": 130
+        },
+        {
+         "t": "German Bank Account",
+         "size": 80
+        },
+        {
+         "t": "Blocked account activate c",
+         "size": 56
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ബാങ്ക് അക്കൗണ്ട്. അൻമെൽഡുങ് പേപ്പർ കിട്ടിയാൽ മാത്രമേ ബാങ്ക് അക്കൗണ്ടും ബ്ലോക്ക്ഡ് അക്കൗണ്ടും ആക്റ്റീവ് ആക്കാൻ പറ്റൂ.",
+      "cap": "Randu: Bank account. Anmeldung undenkile blocked account activate aaku."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "3 LETTERBOX NAME",
+         "size": 108
+        },
+        {
+         "t": "NAME STICKER VENAM!",
+         "size": 86
+        },
+        {
+         "t": "Tax ID & Cards post-il var",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "മൂന്ന്, ഏറ്റവും പ്രധാനപ്പെട്ടത്: നിങ്ങളുടെ ലെറ്റർബോക്സിൽ പേര് ഒട്ടിക്കുക! ഇല്ലെങ്കിൽ ടാക്സ് ഐഡിയും ബാങ്ക് കാർഡും തിരിച്ചു പോകും.",
+      "cap": "Moonnu: Letterbox-il name ottikkuka! Tax ID-yum bank card-um miss aavaruthu."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 130
+        },
+        {
+         "t": "Germany plan ulla time-il ",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ വരുന്നവർ ഇത് മറക്കരുത്. ഇപ്പോൾ തന്നെ സേവ് ചെയ്തു വെക്കൂ!",
+      "cap": "Germany-yil varunnavar marakkalle. Ippol thanne SAVE cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "MbO21udIIPA"
   }
  ],
  "analysis": {
