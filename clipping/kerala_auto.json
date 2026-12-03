@@ -834,6 +834,132 @@
     ]
    },
    "youtube_id": "2ZSOtrPIsRc"
+  },
+  {
+   "id": "20261203-095325",
+   "status": "scheduled",
+   "made_at": 1796288005.146422,
+   "topic": "Documents required to move to Germany from Kerala",
+   "title": "Germany Pokunnathinu Munpu Ee 3 Documents Ready Aakku! 📄 Germany Malayalam #shorts",
+   "script": {
+    "topic": "Documents required to move to Germany from Kerala",
+    "title": "Germany Pokunnathinu Munpu Ee 3 Documents Ready Aakku! 📄 Germany Malayalam #shorts",
+    "desc": "Essential documents needed for your move to Germany from Kerala. Checklist for visa and job seekers.\n#GermanyMalayalam #KeralaToGermany #GermanyVisa",
+    "tags": [
+     "GermanyMalayalam",
+     "KeralaToGermany",
+     "GermanyVisa",
+     "GermanyJobs",
+     "MalayalamShorts",
+     "StudyInGermany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY POKUNNO?",
+         "size": 100
+        },
+        {
+         "t": "EE 3 DOCUMENTS!",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിലേക്ക് പോകാൻ പ്ലാൻ ഉണ്ടോ? ഈ മൂന്ന് ഡോക്യുമെന്റുകൾ ഇപ്പോൾ തന്നെ റെഡിയാക്കൂ!",
+      "cap": "Germany-lekku pokan plan undo? Ee 3 documents ippol thanne ready aakku!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "DEGREE",
+         "size": 130
+        },
+        {
+         "t": "Anerkennung venam",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: നിങ്ങളുടെ ഡിഗ്രി ജർമ്മനിയിൽ അംഗീകരിച്ചിട്ടുണ്ടെന്ന് ഉറപ്പുവരുത്തുക. അനർക്കെന്നുങ് എന്ന് പറയും.",
+      "cap": "Onnu: Ningalude degree Germany-yil angീകരിച്ചitundu ennurappu varuthuka."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "GERMAN B1/B2",
+         "size": 110
+        },
+        {
+         "t": "Language certificate",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ജർമ്മൻ ഭാഷാ സർട്ടിഫിക്കറ്റ്. മിനിമം ബി വൺ അല്ലെങ്കിൽ ബി ടു നിർബന്ധമാണ്.",
+      "cap": "Randu: German bhasha certificate. Minimum B1 or B2 nirbandhamanu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "BLOCKED A/C",
+         "size": 120
+        },
+        {
+         "t": "Financial proof",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: ബ്ലോക്ക്ഡ് അക്കൗണ്ട്. പഠനത്തിനാണെങ്കിൽ സാമ്പത്തിക ഭദ്രത തെളിയിക്കാൻ ഇത് വേണം.",
+      "cap": "Moonnu: Blocked account. Padanathinaanenkil financial proof-nu ithu venam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Marakkatherikkunnu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ ചെക്ക്‌ലിസ്റ്റ് മറന്നുപോകാതിരിക്കാൻ ഇപ്പോൾ തന്നെ സേവ് ചെയ്യൂ. കേരള ടു ജർമ്മനി!",
+      "cap": "Ee checklist marannupokaathirikkan ippol thanne save cheyyu. Kerala to Germany!"
+     }
+    ]
+   },
+   "youtube_id": "Vg-GBu1Oiqo"
   }
  ],
  "analysis": {
