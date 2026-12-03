@@ -1077,6 +1077,123 @@
     ]
    },
    "youtube_id": "5-6gic01vpM"
+  },
+  {
+   "id": "20261203-160106",
+   "status": "scheduled",
+   "made_at": 1796310066.853848,
+   "topic": "Cost of studying in Germany hidden expenses and APS fees",
+   "title": "Free padippu pakshe ee 26 Lakhs ariyamo? | Study in Germany Hidden Costs #shorts",
+   "script": {
+    "topic": "Cost of studying in Germany hidden expenses and APS fees",
+    "title": "Free padippu pakshe ee 26 Lakhs ariyamo? | Study in Germany Hidden Costs #shorts",
+    "desc": "Study in Germany-yil tuition fee free aanu, pakshe hidden expenses and APS fees kurichu ariyamo? Full details in Malayalam.",
+    "tags": [
+     "GermanyMalayalam",
+     "StudyInGermany",
+     "KeralaToGermany",
+     "GermanyStudents",
+     "Shorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "FREE PADIAPPU",
+         "size": 100
+        },
+        {
+         "t": "PAKSHE 26 LAKHS?",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠനം ഫ്രീ ആണെന്ന് കേട്ടോ? പക്ഷെ 26 ലക്ഷം രൂപയുടെ ചിലവ് വരും എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil padanam free aanennu ketto? Pakshe 26 lakhs-ude chilavu varum ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 110
+        },
+        {
+         "t": "Living cost-nu maasam vena",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ബ്ലോക്ക്ഡ് അക്കൗണ്ട്. ലിവിങ് കോസ്റ്റിനായി വലിയൊരു തുക മുൻകൂട്ടി കെട്ടണം.",
+      "cap": "Onnu: Blocked account. Living cost-inaayi valiyoru thuka munkootti kettanam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "APS CERTIFICATE",
+        "HEALTH INSURANCE",
+        "SEMESTER FEE",
+        "FLIGHT TICKET"
+       ],
+       "line1": "HIDDEN BILLS",
+       "line1_y": 330,
+       "footer": "Evideyum paisa varum"
+      },
+      "ml": "രണ്ട്: എപിഎസ് വെരിഫിക്കേഷൻ ഫീസ്, ഹെൽത്ത് ഇൻഷുറൻസ്, സെമസ്റ്റർ ഫീസ്, ഫ്ലൈറ്റ് ടിക്കറ്റ്.",
+      "cap": "Randu: APS verification fee, health insurance, semester fee, flight ticket."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT",
+         "size": 84
+        },
+        {
+         "t": "PART-TIME JOLI",
+         "size": 120
+        },
+        {
+         "t": "Ithukondu expense cover aa",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഏറ്റവും പ്രധാനപ്പെട്ട പോയിന്റ്: ചെന്ന് കഴിഞ്ഞാൽ പാർട്ട് ടൈം ജോലി ചെയ്ത് ഈ ചെലവുകൾ ഒക്കെ ബാലൻസ് ചെയ്യാം.",
+      "cap": "Ettavum pramanappetta point: Chennu kazhinjal part-time joli cheythu ee chilavukal okke balance aakkam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി പ്ലാൻ ഉള്ള കൂട്ടുകാർക്ക് ഈ വീഡിയോ സേവ് ചെയ്തു വെക്കൂ.",
+      "cap": "Germany plan ulla kootukarkku ee video save cheythu vekku."
+     }
+    ]
+   },
+   "youtube_id": "jbzQlbpvvsM"
   }
  ],
  "analysis": {
