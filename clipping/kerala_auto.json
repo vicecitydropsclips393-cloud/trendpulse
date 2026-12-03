@@ -1194,6 +1194,133 @@
     ]
    },
    "youtube_id": "jbzQlbpvvsM"
+  },
+  {
+   "id": "20261203-181126",
+   "status": "scheduled",
+   "made_at": 1796317886.24957,
+   "topic": "Cost of studying in Germany hidden expenses and APS fees",
+   "title": "ജർമ്മനിയിൽ പഠിക്കാൻ ലക്ഷങ്ങൾ വേണം! Hidden Costs | Study in Germany #shorts",
+   "script": {
+    "topic": "Cost of studying in Germany hidden expenses and APS fees",
+    "title": "ജർമ്മനിയിൽ പഠിക്കാൻ ലക്ഷങ്ങൾ വേണം! Hidden Costs | Study in Germany #shorts",
+    "desc": "Free tuition pakshe hidden bills kooduthalanu. Ee 3 expenses aariyathe Germany plan cheyyaruthe! Share cheyyu.",
+    "tags": [
+     "GermanyMalayalam",
+     "StudyInGermany",
+     "GermanyCost",
+     "KeralaToGermany",
+     "APS",
+     "BlockedAccount",
+     "Shorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "FREE PADIAPPU",
+         "size": 100
+        },
+        {
+         "t": "PAKSHE 26 LAKHS?",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ട്യൂഷൻ ഫീസ് ഫ്രീ ആണ്, പക്ഷെ ഇരുപത്തിയാറു ലക്ഷം രൂപ വരെ ചെലവ് വരാം എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil tuition fees free aanu, pakshe 26 lakhs varum ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 120
+        },
+        {
+         "t": "Living cost-nu venam",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ബ്ലോക്ക്ഡ് അക്കൗണ്ട്. ലിവിങ് കോസ്റ്റിനായി ലക്ഷങ്ങൾ മുൻകൂട്ടി കെട്ടണം.",
+      "cap": "Onnu: Blocked account. Living cost-inaayi lakhs mookooti kettanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "APS & EXAMS",
+         "size": 130
+        },
+        {
+         "t": "Document verification",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "രണ്ട്: എപിഎസ് സർട്ടിഫിക്കറ്റും ജർമ്മൻ ലാംഗ്വേജ് എക്സാം ഫീസും.",
+      "cap": "Randu: APS certificate-um German language exam fees-um."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "SEMESTER FEE",
+         "size": 120
+        },
+        {
+         "t": "Avasanathe point!",
+         "size": 65
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: പല യൂണിവേഴ്സിറ്റികളും സെമസ്റ്റർ ഫീസും ട്രാൻസ്പോർട്ട് ടിക്കറ്റ് ചാർജും വാങ്ങും.",
+      "cap": "Moonnu: Semester fees-um transport ticket charges-um. Ee point important!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ ജർമ്മനി പോകാൻ പ്ലാൻ ചെയ്യുന്ന കൂട്ടുകാരന് ഷെയർ ചെയ്യൂ.",
+      "cap": "Ee video Germany plan ulla friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "cjjGiCEBSjI"
   }
  ],
  "analysis": {
