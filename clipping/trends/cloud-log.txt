@@ -48,3 +48,9 @@
 [2026-12-03 12:06:02] Instagram: https://www.instagram.com/reel/Dge-06AiQ-s/
 [2026-12-03 12:07:14] TikTok: https://www.tiktok.com/@trendpulse3767/video/7715032560593620257
 [2026-12-03 12:07:14] POSTED 20261202-202000-fujifilm-xt6-camera: https://youtube.com/shorts/cF5JAY3_69c
+[2026-12-03 14:37:30] fact-check returned too little text - topic skipped as too thin
+[2026-12-03 14:37:30] make FAILED for 'Cornell University Just Created an Official Roblox Club': not enough verified facts for this topic
+[2026-12-03 14:37:34] YouTube: https://youtube.com/shorts/14SPjAN2-MM
+[2026-12-03 14:38:35] Instagram: https://www.instagram.com/reel/DgfQReipSUg/
+[2026-12-03 14:39:56] TikTok: https://www.tiktok.com/@trendpulse3767/video/7715071856004369703
+[2026-12-03 14:39:56] POSTED 20261203-120140-star-wars-starfighter-ryan-gos: https://youtube.com/shorts/14SPjAN2-MM
