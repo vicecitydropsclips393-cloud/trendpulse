@@ -39,3 +39,12 @@
 [2026-12-02 20:28:02] TikTok: https://www.tiktok.com/@trendpulse3767/video/7714790472757038369
 [2026-12-02 20:28:02] POSTED 20261202-174111-roblox-browser-loading: https://youtube.com/shorts/7d5AOSVtFrY
 [2026-12-02 23:16:42] roblox trends: 23 items
+[2026-12-03 11:59:16] roblox trends: 26 items
+[2026-12-03 12:01:36] scan: 134 trend items -> 12 topics: Ryan Gosling Stars as Kade Auberon in 'Star Wars: Starfighter'; Roblox Is Now Playable Directly in Google Chrome Without Any Installs; The 2026 Geminid Meteor Shower Begins This Week; EA Motive Drops Official Reveal Teaser for Marvel's Iron Man Game; Netflix and WIT Studio Release Official Trailer for 'The One Piece'; Gamers Are Obsessed With This New Co-Op Game That is Basically Call of Duty Zombies But With Rats
+[2026-12-03 12:01:39] 🧠 TrendPulse Daily self-tuning | youtube: avg 782.6 views (30 posts) | instagram: avg 148.2 views (27 posts) | tiktok: avg 74.4 views (28 posts) | Favour: science, Gaming, sports, movies & tv · Avoid: - | Changed: lengths [22, 25, 30, 22] -> [22, 25, 30, 25] (25s videos do best)
+[2026-12-03 12:03:36] fact-check removed: ['High speed dogfight footage proves this will redefine the franchise.', 'And the last detail about his pilot role is the wildest.']
+[2026-12-03 12:04:56] made 20261203-120140-star-wars-starfighter-ryan-gos (20s): Star Wars Starfighter Trailer Reveals Ryan Gosling Casting
+[2026-12-03 12:05:01] YouTube: https://youtube.com/shorts/cF5JAY3_69c
+[2026-12-03 12:06:02] Instagram: https://www.instagram.com/reel/Dge-06AiQ-s/
+[2026-12-03 12:07:14] TikTok: https://www.tiktok.com/@trendpulse3767/video/7715032560593620257
+[2026-12-03 12:07:14] POSTED 20261202-202000-fujifilm-xt6-camera: https://youtube.com/shorts/cF5JAY3_69c
