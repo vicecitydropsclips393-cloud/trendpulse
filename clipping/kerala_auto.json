@@ -960,6 +960,123 @@
     ]
    },
    "youtube_id": "Vg-GBu1Oiqo"
+  },
+  {
+   "id": "20261203-130338",
+   "status": "scheduled",
+   "made_at": 1796299418.241746,
+   "topic": "Cost of studying in Germany and hidden expenses",
+   "title": "Free tuition aanennu karuthi Germany-yil pokunno? Hidden bills! 🎓 #shorts",
+   "script": {
+    "topic": "Cost of studying in Germany and hidden expenses",
+    "title": "Free tuition aanennu karuthi Germany-yil pokunno? Hidden bills! 🎓 #shorts",
+    "desc": "Free tuition doesn't mean zero cost. Know the hidden expenses and living bills before planning your studies in Germany.\n#StudyInGermany #KeralaToGermany #Malayalam",
+    "tags": [
+     "GermanyMalayalam",
+     "StudyInGermany",
+     "KeralaToGermany",
+     "GermanyStudents",
+     "GermanyEducation"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "FREE TUITION?",
+         "size": 110
+        },
+        {
+         "t": "PAKSHE HIDDEN BILLS!",
+         "size": 90
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠനം സൗജന്യമാണെന്ന് കരുതി പോകുന്നോ? ഒളിഞ്ഞിരിക്കുന്ന ചെലവുകൾ അറിയാമോ?",
+      "cap": "Germany-yil padanam free aanennu karuthi pokunno? Hidden bills ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "SEMESTER FEE",
+         "size": 110
+        },
+        {
+         "t": "Maasam perum bill",
+         "size": 84
+        }
+       ]
+      },
+      "ml": "ട്യൂഷൻ ഫീസ് ഇല്ലെങ്കിലും ഓരോ സെമസ്റ്ററിലും യൂണിവേഴ്സിറ്റി ഫീസ് അടയ്ക്കണം.",
+      "cap": "Tuition fee illengilum semester fee adaykkanam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "RENT",
+        "HEALTH INSURANCE",
+        "GROCERIES",
+        "BLOCKED ACCOUNT"
+       ],
+       "line1": "MAIN EXPENSES",
+       "line1_y": 330,
+       "footer": "Living cost koodunnu"
+      },
+      "ml": "റൂം വാടക, ഹെൽത്ത് ഇൻഷുറൻസ്, ഗ്രോസറി. മാസച്ചെലവ് നല്ലോണം വരും.",
+      "cap": "Room rent, health insurance, groceries. Living cost koodunnu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT",
+         "size": 96
+        },
+        {
+         "t": "PART-TIME JOLI",
+         "size": 120
+        },
+        {
+         "t": "140 days mathram limit",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റ് ആണ് ഏറ്റവും പ്രധാനം. പാർട്ട് ടൈം ജോലിക്ക് ലിമിറ്റ് ഉണ്ട്.",
+      "cap": "Avasanathe point aanu ettavum important. Part-time job limit undu."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Study plan ulla friend-nu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനിയിൽ പഠിക്കാൻ പോകുന്ന കൂട്ടുകാരന് അയച്ചു കൊടുക്കൂ!",
+      "cap": "Ee video save cheyyu. Study plan ulla friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "5-6gic01vpM"
   }
  ],
  "analysis": {
