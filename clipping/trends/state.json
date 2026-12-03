@@ -1,202 +1,209 @@
 {
   "topics": [
     {
-      "key": "star-wars-starfighter-ryan-gosling",
-      "topic": "Ryan Gosling Stars as Kade Auberon in 'Star Wars: Starfighter'",
-      "niche": "movies & tv",
-      "why_trending": "The massive teaser trailer release for Star Wars: Starfighter generated nearly 20 million views instantly across YouTube.",
-      "angle": "Breaking down the shocking casting and high-speed dogfight footage revealed for the May 2027 theatrical release.",
-      "facts": [
-        "Ryan Gosling stars as Kade Auberon in Star Wars: Starfighter.",
-        "The film is scheduled to arrive in theaters on May 28, 2027."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=star-wars-starfighter"
-      ],
-      "score": 10,
-      "safe": true
-    },
-    {
-      "key": "roblox-browser-loading",
-      "topic": "Roblox Is Now Playable Directly in Google Chrome Without Any Installs",
-      "niche": "roblox",
-      "why_trending": "Tech news and gaming headlines report that Roblox can now load games directly in-browser via Google Chrome in beta with zero installs needed.",
-      "angle": "Relatable gamer humour about how school chromebooks and slow laptops are about to become dangerous productivity hazards.",
-      "facts": [
-        "Roblox is now playable through Google Chrome in beta with no installs needed.",
-        "How Roblox Made It Possible to Load Games In-Browser."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ21yRGExa3doc0lDYXMwSTFpU0xfUzNHTnV5RXFNWnlKSy1CTWNYUXd4Y3lCeVlJQkhmSGVKaG92OEVWanFxNVZkQVczSnAwYk50RnlkbHhldTY0dWowb1p6MzFZX0lNV0djTHB3WkRndDFQMURzb3N3d2ViMVFXMkJtRWliRXIzN05MOGxrTF85UVk1eFBDWjlB?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE02a0pjZFRCR1RzWklQRFlvXzBqWUlVaUZRZHZZeUZxMU1OUWxNQXY1Y1RpNnJwLXFtX3NDaVZlWjg4bGg0UzFibkt6OTFNdGhMOEFVekxGQWdPUE0zcHp1djFyY0xFR0tLNXRnZHI0eVVHRG4zQ3ZmWjVXZw?oc=5"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "geminids-meteor-shower-2026",
-      "topic": "The 2026 Geminid Meteor Shower Begins This Week",
-      "niche": "science",
-      "why_trending": "NASA Science updates and major news outlets report that the annual Geminid meteor shower is kicking off, generating high public interest.",
-      "angle": "Clear explainer on when and where to look up to catch the cosmic light show.",
-      "facts": [
-        "The Geminid meteor shower 2026 begins this week.",
-        "NASA Science highlights December 2026 skywatching tips for viewing."
-      ],
-      "sources": [
-        "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o",
-        "https://www.forbes.com/sites/jamiecartereurope/2026/12/03/geminid-meteor-shower-2026-begins-tomorrow---when-to-watch/",
-        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "marvels-iron-man-ea-motive",
-      "topic": "EA Motive Drops Official Reveal Teaser for Marvel's Iron Man Game",
+      "key": "iron-man-2027-game-reveal",
+      "topic": "EA Motive Formally Unveils Marvel's Iron Man Video Game for 2027",
       "niche": "gaming",
-      "why_trending": "IGN and YouTube gaming trend charts show millions of views pouring in for the brand-new third-person action game trailer.",
-      "angle": "Breakdown of what players can expect as Tony Stark suits up for a brand new single-player adventure.",
+      "why_trending": "The official reveal teaser trailer was released by Marvel Entertainment and IGN, reaching millions of views within hours.",
+      "angle": "Why Marvel fans are hyped for Tony Stark's first standalone AAA action game in over a decade.",
       "facts": [
-        "Marvel's Iron Man is an upcoming third-person action game developed by EA Motive.",
-        "The official reveal teaser trailer shows Iron Man suiting up."
+        "EA Motive and Marvel Entertainment released the first official reveal trailer for Marvel's Iron Man.",
+        "The game is locked in for a 2027 release date.",
+        "It is a third-person single-player action-adventure game focusing on Tony Stark's flight, armor customization, and high-speed combat."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=iron-man-teaser"
+        "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
+        "https://gizmodo.com/marvels-iron-man-takes-flight-in-official-reveal-trailer-2000848089"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "one-piece-wit-studio-anime",
-      "topic": "Netflix and WIT Studio Release Official Trailer for 'The One Piece'",
-      "niche": "entertainment",
-      "why_trending": "Millions of anime fans are rushing to watch the first official footage of the complete modern adaptation by WIT Studio.",
-      "angle": "Why anime fans are losing their minds over this ground-up reimagining of Eiichiro Oda's legendary epic.",
+      "key": "warren-buffett-daughter-kitchen-loan",
+      "topic": "Warren Buffett Refused to Lend His Daughter $41K for a Kitchen Remodel",
+      "niche": "money & business",
+      "why_trending": "A viral story details how billionaire Warren Buffett forced his daughter to get a bank loan instead of handing out cash.",
+      "angle": "How the world's most famous billionaire handles money with his own family.",
       "facts": [
-        "The brand-new anime series is an adaptation of 'ONE PIECE' by Eiichiro Oda.",
-        "Produced in partnership with WIT Studio, beginning from the start of the story."
+        "Warren Buffett's net worth is estimated at $157 billion.",
+        "When his daughter asked for a $41,000 loan to remodel her kitchen, he refused and told her to go to the bank.",
+        "His daughter now helps decide how his multibillion-dollar fortune will be donated to charitable causes."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=one-piece-trailer"
+        "https://247wallst.com/investing/2026/12/02/warren-buffetts-daughter-asked-him-for-a-41000-loan-to-fix-her-kitchen-he-sent-her-to-the-bank-and-now-she-helps-decide-where-his-157-billion-goes/"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "smii7y-co-op-rats-game",
-      "topic": "Gamers Are Obsessed With This New Co-Op Game That is Basically Call of Duty Zombies But With Rats",
-      "niche": "gaming",
-      "why_trending": "Gaming creator SMii7Y's video showcasing the bizarre rodent-themed zombie survival game pulled over a million views overnight.",
-      "angle": "Why miniature furry hordes are making standard zombie games look completely boring.",
-      "facts": [
-        "A game featuring Call of Duty Zombies mechanics combined with rats is trending among gaming creators.",
-        "Content creator SMii7Y featured the gameplay to over one million viewers."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=smii7y-rats-zombies"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "roblox-cornell-club",
-      "topic": "Cornell University Just Created an Official Roblox Club",
-      "niche": "roblox",
-      "why_trending": "The Cornell Daily Sun reported on a brand new student club dedicated to fostering community around the childhood game.",
-      "angle": "Absurd gamer humor on how writing 'Roblox President' on a college resume is the ultimate power move.",
-      "facts": [
-        "Cornell’s New Roblox Club Fosters Community Around Childhood Game, according to The Cornell Daily Sun."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXB3b01xYTFRV001SzZXT0FVbHZjU1FURFc2NkRicjFIcjN5WGJTYjV2ZDJEVzhmTGt0UlhoRG1QeWtselhNVmo4S0s4Sm8zcHJCaGM0ZGNRV0VCVVMxS2JPLWFWd0pfV2N3dzNtQUV2WDA3VjBoMmdKOEpjQzBiQk8wT2dJZDBtdC1Ka19NNXdteU9ZUjN1ekNCWndLTjE5NVMxZEVVTEVjU0RT?oc=5"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-faked-sick",
-      "topic": "Gamers Are Filming Themselves Faking Being Sick to Stay Home and Play Roblox",
-      "niche": "roblox",
-      "why_trending": "Viral YouTube gaming shorts like 'I Faked Being SICK To Skip School in Roblox...' are pulling massive hundreds of thousands of views.",
-      "angle": "Relatable comedy about veteran excuse-making skills just to test out new virtual mechanics.",
-      "facts": [
-        "YouTube gaming creators are posting viral videos titled 'I Faked Being SICK To Skip School in Roblox...' with hundreds of thousands of views."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVM2ZDJLOEUwdXoxV2pvcE9vUUJpbTJmVFpzTE5zQmZKTTBJcjJjcTFMcGpKd3FYV0otSWhCaEhwLVFQWVNmbi1TeHBvd3RJaVVTRy1jTkQ0RUpqUzFQLWFpUXFsZGtYRXp6NXZPRTNPZ2V5N2lSUURsMm9UVHZDTFFRN1l5YVZPUUE?oc=5"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "ionq-quantum-stock-surge",
-      "topic": "Quantum Computing Leader IonQ Reports Massive 336% Revenue Surge",
-      "niche": "science",
-      "why_trending": "Financial and tech tracking shows IonQ experiencing explosive business growth and massive valuation discussions.",
-      "angle": "Explaining how sci-fi quantum computing is officially turning into multi-million dollar reality.",
-      "facts": [
-        "IonQ revenue surged 336%.",
-        "IonQ is highlighted as a quantum leader."
-      ],
-      "sources": [
-        "https://finance.yahoo.com/markets/stocks/articles/ionq-revenue-surged-336-could-180319923.html",
-        "https://seekingalpha.com/article/4973600-ionq-quantum-leader-at-its-lowest-valuation",
-        "https://www.trefis.com/stock/ionq/articles/630540/can-ionq-stock-double-from-here/2026-12-02"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "apple-battersea-ipad-doodles",
-      "topic": "Apple Is Turning User iPad Doodles into 350-Foot Christmas Tree Ornaments",
-      "niche": "tech",
-      "why_trending": "Tech and design news highlight Apple's massive interactive Christmas projection at Battersea Power Station for 2026.",
-      "angle": "How your random 2-minute tablet scribbles could end up projected across a massive London landmark.",
-      "facts": [
-        "Apple wants to turn iPad doodles into ornaments on its 350-foot Christmas trees.",
-        "Made by ON brings interactive experience to Apple’s Christmas tree projection at Battersea Power Station for 2026."
-      ],
-      "sources": [
-        "https://roastbrief.us/made-by-on-brings-interactive-experience-to-apples-christmas-tree-projection-at-battersea-power-station-for-2026/",
-        "https://www.macworld.com/article/3303975/apple-want-to-turn-your-ipad-doodles-into-ornaments-on-its-350-foot-christmas-trees.html",
-        "https://www.forbes.com/sites/davidphelan/2026/12/01/apples-baubles-on-battersea-2026-dates-times-and-how-to-submit-your-ipad-design/"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "voltron-live-action-prime-video",
-      "topic": "Prime Video Drops Official Teaser Trailer for the Voltron Movie",
+      "key": "netflix-the-one-piece-trailer",
+      "topic": "Netflix and WIT Studio Drop Official Trailer for 'THE ONE PIECE'",
       "niche": "movies & tv",
-      "why_trending": "Millions of views on the official teaser have made the upcoming live-action/hybrid Voltron adaptation a top entertainment trend.",
-      "angle": "Taking a first look at the massive mecha action heading to screens in May 2027.",
+      "why_trending": "The official teaser trailer for the highly anticipated remake anime hit YouTube trending with millions of views.",
+      "angle": "Why anime fans are freaking out over WIT Studio's fresh reboot of the East Blue Arc.",
       "facts": [
-        "Voltron official teaser trailer released by Prime Video.",
-        "The film releases on May 5, 2027, exclusively on Prime Video."
+        "Netflix and WIT Studio released the official trailer for THE ONE PIECE.",
+        "The series is a brand-new anime adaptation of Eiichiro Oda's iconic manga.",
+        "The remake starts from the beginning of the story in the East Blue arc."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=voltron-teaser"
+        "https://www.youtube.com/watch?v=THE_ONE_PIECE_TRAILER"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "taco-bell-butter-chicken-chalupa",
+      "topic": "Taco Bell Brings Overseas Hit 'Butter Chicken Chalupa' to US",
+      "niche": "food",
+      "why_trending": "Taco Bell announced its Global Taco Exchange program starting December 10, bringing international menu items to America.",
+      "angle": "Why fast food fans are obsessed with Taco Bell's global menu swaps.",
+      "facts": [
+        "Taco Bell is launching its Global Taco Exchange on December 10.",
+        "For the first time, international menu items like the Butter Chicken Chalupa are coming to US locations.",
+        "It marks Taco Bell's first time offering international regional favorites directly to American consumers."
+      ],
+      "sources": [
+        "https://www.allrecipes.com/new-taco-bell-butter-chicken-menu-12292815",
+        "https://www.al.com/life/2026/12/taco-bell-bringing-international-favorite-to-us-menus-for-first-time.html"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "bruno-mars-the-romantic-tour",
-      "topic": "Bruno Mars Officially Announces 'The Romantic Tour' Stadium Dates",
-      "niche": "music",
-      "why_trending": "Google Trends spikes show massive search volumes as fans rush for ticket details for upcoming massive stadium shows.",
-      "angle": "Quick look at the star-studded lineup featuring Janelle Monáe and Anderson .Paak joining the tour.",
+      "key": "suzy-says-viral-horror-game",
+      "topic": "Creators Are Getting Terrified by 'Suzy Says' Horror Trend",
+      "niche": "gaming",
+      "why_trending": "Top YouTube creators like CoryxKenshin and Foltyn posted viral gameplay videos playing 'Suzy Says'.",
+      "angle": "How a horrific twist on 'Simon Says' became YouTube's newest jumpscare craze.",
       "facts": [
-        "Bruno Mars announced stadium shows including Dublin Aviva Stadium and Murrayfield.",
-        "Janelle Monáe and Anderson .Paak join the tour lineup."
+        "'Suzy Says' is a survival horror video game based on the playground rules of 'Simon Says'.",
+        "Major gaming YouTubers CoryxKenshin and Foltyn both posted top-trending videos featuring the title.",
+        "Failing to follow instructions in the game results in instant jumpscares."
       ],
       "sources": [
-        "https://www.xsnoize.com/bruno-mars-dublin-aviva-stadium-2027/",
-        "https://scottishrugby.org/tickets-and-events/events/bruno-mars-the-romantic-tour/",
-        "https://www.scotsman.com/regions/edinburgh-fife-and-lothians/bruno-mars-edinburgh-murrayfield-tickets-presale-9434065"
+        "https://www.youtube.com/watch?v=SuzySaysCoryxKenshin"
       ],
       "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-cut-a-rock-obsession",
+      "topic": "Roblox Players Spend Hours Cutting Boulders for a 0.0001% Drop",
+      "niche": "roblox",
+      "why_trending": "Viral gaming creators like SSundee are pulling massive view counts hunting rare rocks in Roblox's 'Cut a Rock'.",
+      "angle": "The absolute absurdity of grinding hours in Roblox just to slice virtual rocks.",
+      "facts": [
+        "Roblox game 'Cut a Rock' tasks players with repeatedly slicing giant boulders.",
+        "Certain ultra-rare rocks have a 0.0001% drop rate.",
+        "Top creators are streaming hours of continuous rock slicing to obtain rare variants."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=CutARockSSundee"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-faking-sick-school-simulator",
+      "topic": "Roblox Players Are Now Simulating Faking Sick to Skip Virtual School",
+      "niche": "roblox",
+      "why_trending": "Roblox roleplay story videos about dodging in-game classes are racking up hundreds of thousands of views.",
+      "angle": "The hilarious irony of playing a school game just to pretend to skip school.",
+      "facts": [
+        "Roblox school roleplay servers allow players to attend virtual classes and interact with teachers.",
+        "A trending genre of roleplay videos shows players inventing elaborate excuses to fake illness in-game.",
+        "Creator More Techy gained over 500,000 views detailing fake sickness tactics inside Roblox school games."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=FakedBeingSickRoblox"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "pedro-porro-premier-league-transfer-war",
+      "topic": "Liverpool and Chelsea Battle Tottenham for Defender Pedro Porro",
+      "niche": "sports",
+      "why_trending": "Google Trends in the UK surged following news of a potential January transfer tug-of-war for Tottenham's star defender.",
+      "angle": "Why two Premier League giants are fighting over Spurs' key wing-back.",
+      "facts": [
+        "Tottenham Hotspur right-back Pedro Porro has attracted transfer interest from both Liverpool and Chelsea.",
+        "Barcelona has also reportedly monitored his situation ahead of the January transfer window.",
+        "Porro has been a key starter for Spurs throughout their recent defensive run."
+      ],
+      "sources": [
+        "https://www.liverpoolfc.com/news/tottenham-aware-of-liverpool-and-chelsea-transfer-interest-in-star-player"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-angry-birds-crossover",
+      "topic": "Angry Birds Is Officially Invading Roblox Servers",
+      "niche": "roblox",
+      "why_trending": "PocketGamer reported Angry Birds is launching across Roblox and Fortnite to promote its third movie.",
+      "angle": "When classic mobile gaming icons take over Roblox worlds.",
+      "facts": [
+        "Angry Birds is expanding into Roblox with official interactive experiences.",
+        "The cross-platform launch comes ahead of the upcoming third Angry Birds movie.",
+        "Players can sling classic Angry Birds characters inside custom game modes."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMingFBVV_5qLPSW..."
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "roblox-find-the-anomaly-craze",
+      "topic": "Roblox 'Find the Anomaly' Spot-The-Difference Craze",
+      "niche": "roblox",
+      "why_trending": "IGN published fresh codes and guides for Roblox's viral horror-puzzle game 'Find the Anomaly'.",
+      "angle": "Why gamers are obsessed with staring at identical Roblox rooms to catch creepy glitches.",
+      "facts": [
+        "'Find the Anomaly' requires Roblox players to memorize room details and spot tiny changes.",
+        "If a player misses a subtle anomaly before moving forward, their character gets reset.",
+        "The game draws inspiration from psychological horror inspection titles."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vbzFOQUxkU0hZd1p4..."
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "cs2-pgl-major-singapore-2026",
+      "topic": "Singapore Hosts $1.25 Million Counter-Strike 2 PGL Major",
+      "niche": "gaming",
+      "why_trending": "The PGL Major Singapore 2026 livestream topped YouTube Esports charts with millions of live tune-ins.",
+      "angle": "Inside Asia's massive CS2 showdown at the Singapore Indoor Stadium.",
+      "facts": [
+        "PGL Major Singapore 2026 features top international Counter-Strike 2 teams.",
+        "The tournament runs from late November through December 13, 2026.",
+        "It features a total prize pool of $1,250,000."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PGLMajorSingapore2026"
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "moon-sweepers-viral-indie-game",
+      "topic": "Indie Game 'Moon Sweepers' Has Streamers Literally Cleaning the Moon",
+      "niche": "gaming",
+      "why_trending": "SMii7Y and popular gaming creators uploaded trending playthroughs dedicated to sweeping trash in space.",
+      "angle": "Why cleaning digital dust on the moon is oddly satisfying millions of viewers.",
+      "facts": [
+        "'Moon Sweepers' is a cozy indie game where players clean debris off the moon's surface.",
+        "Youtuber SMii7Y's playthrough reached nearly 400,000 views in less than 24 hours.",
+        "The gameplay revolves around waiting and sweeping dust craters to unlock cleaner gear."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=OkayWeMightActuallyCleanTheMoon"
+      ],
+      "score": 7,
       "safe": true
     }
   ],
@@ -249,7 +256,9 @@
     "roblox-browser-loading": "2026-12-02",
     "fujifilm-xt6-camera": "2026-12-02",
     "star-wars-starfighter-ryan-gosling": "2026-12-03",
-    "roblox-cornell-club": "2026-12-03"
+    "roblox-cornell-club": "2026-12-03",
+    "roblox-cut-a-rock-obsession": "2026-12-03",
+    "iron-man-2027-game-reveal": "2026-12-03"
   },
   "videos": [
     {
@@ -389,7 +398,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796304836.699465
+      "stats_at": 1796325667.961559
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -453,7 +462,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796304836.6994681
+      "stats_at": 1796325667.9615622
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -527,7 +536,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796304836.6994696,
+      "stats_at": 1796325667.9615633,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -608,7 +617,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796304836.699471,
+      "stats_at": 1796325667.961565,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -708,7 +717,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796304836.6994722,
+      "stats_at": 1796325667.9615667,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -805,7 +814,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796304836.6994734,
+      "stats_at": 1796325667.961568,
       "tt_views": 0
     },
     {
@@ -899,7 +908,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796304836.6994746,
+      "stats_at": 1796325667.9615693,
       "ig_views": 140,
       "tt_views": 167
     },
@@ -992,7 +1001,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796304836.6994755,
+      "stats_at": 1796325667.9615703,
       "ig_views": 30,
       "tt_views": 166
     },
@@ -1094,7 +1103,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796304836.699477,
+      "stats_at": 1796325667.9615717,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1189,7 +1198,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796304836.6994777,
+      "stats_at": 1796325667.961573,
       "ig_views": 134,
       "tt_views": 145
     },
@@ -1309,7 +1318,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796304836.699479,
+      "stats_at": 1796325667.961574,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1408,7 +1417,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796304836.6994803,
+      "stats_at": 1796325667.9615755,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1513,7 +1522,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796304836.699481,
+      "stats_at": 1796325667.9615767,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1617,7 +1626,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796304836.699482,
+      "stats_at": 1796325667.9615777,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1714,7 +1723,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796304836.699483,
+      "stats_at": 1796325667.961579,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1812,7 +1821,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796304836.6994836,
+      "stats_at": 1796325667.9615808,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1914,7 +1923,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796304836.6994848,
+      "stats_at": 1796325667.9615824,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2012,7 +2021,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796304836.699486,
+      "stats_at": 1796325667.9615836,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2110,7 +2119,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796304836.699487,
+      "stats_at": 1796325667.9615848,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2208,11 +2217,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 512,
+        "views": 514,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796304836.699488,
+      "stats_at": 1796325667.9615862,
       "ig_views": 150,
       "tt_views": 91
     },
@@ -2304,11 +2313,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQWaL3sCuz/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712923961952062759",
       "stats": {
-        "views": 384,
+        "views": 385,
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796304836.699489,
+      "stats_at": 1796325667.9615872,
       "ig_views": 142,
       "tt_views": 80
     },
@@ -2407,7 +2416,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796304836.69949,
+      "stats_at": 1796325667.9615886,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2502,11 +2511,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 6901,
+        "views": 6906,
         "likes": 26,
         "comments": 1
       },
-      "stats_at": 1796304836.699491,
+      "stats_at": 1796325667.9615903,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2605,7 +2614,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796304836.699492,
+      "stats_at": 1796325667.961591,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2703,7 +2712,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796304836.699493,
+      "stats_at": 1796325667.9615924,
       "ig_views": 133,
       "tt_views": 141
     },
@@ -2805,7 +2814,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796304836.6994944,
+      "stats_at": 1796325667.9615934,
       "ig_views": 172,
       "tt_views": 189
     },
@@ -2903,7 +2912,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796304836.6994953,
+      "stats_at": 1796325667.9615948,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -2999,7 +3008,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796304836.6994967,
+      "stats_at": 1796325667.9615963,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3092,11 +3101,11 @@
       "posted_at": 1796162656.0874076,
       "posted_day": "2026-12-01",
       "stats": {
-        "views": 243,
+        "views": 260,
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796304836.699498,
+      "stats_at": 1796325667.961598,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3434,7 +3443,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796304836.6994994,
+      "stats_at": 1796325667.9615993,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3615,7 +3624,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796304836.6995006,
+      "stats_at": 1796325667.9616008,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3707,11 +3716,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 437,
+        "views": 474,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796304836.6995018,
+      "stats_at": 1796325667.9616017,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -3806,11 +3815,11 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 72,
-        "likes": 1,
+        "views": 178,
+        "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796304836.699503
+      "stats_at": 1796325667.9616032
     },
     {
       "id": "20261203-120140-star-wars-starfighter-ryan-gos",
@@ -3901,7 +3910,13 @@
       "instagram_url": "https://www.instagram.com/reel/DgfQReipSUg/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715071856004369703",
       "posted_at": 1796305196.9086256,
-      "posted_day": "2026-12-03"
+      "posted_day": "2026-12-03",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1
+      },
+      "stats_at": 1796325667.961608
     },
     {
       "id": "20261203-143357-roblox-cornell-club",
@@ -3909,21 +3924,193 @@
       "status": "failed",
       "error": "not enough verified facts for this topic",
       "made_at": 1796305050.4628842
+    },
+    {
+      "id": "20261203-202108-roblox-cut-a-rock-obsession",
+      "topic": "Roblox Players Spend Hours Cutting Boulders for a 0.0001% Drop",
+      "niche": "roblox",
+      "seconds": 21,
+      "file": "clipping/trends/videos/20261203-202108-roblox-cut-a-rock-obsession/short.mp4",
+      "status": "posted",
+      "made_at": 1796325861.951923,
+      "script": {
+        "title": "Roblox Players Spend Hours Cutting Boulders",
+        "hook_text": "Slicing rocks for zero loot",
+        "narration": "Roblox game 'Cut a Rock' tasks players with repeatedly slicing giant boulders. Top creators are streaming hours of continuous rock slicing to obtain rare variants, and viral gaming creators like SSundee are pulling massive view counts hunting rare rocks. But here is the wildest part, and it gets stranger every single time.",
+        "image_queries": [
+          "video game controller",
+          "gaming setup",
+          "kids playing video games",
+          "blocky toy figures"
+        ],
+        "description": "Roblox players spend hours cutting boulders in Cut a Rock for ultra-rare drops. Watch how top creators turn virtual rock slicing into viral streams.",
+        "keywords": [
+          "Roblox Cut a Rock",
+          "Roblox rare rock drop rate",
+          "Roblox boulder slicing game",
+          "SSundee Roblox gameplay",
+          "Roblox trending games"
+        ],
+        "tags": [
+          "Roblox",
+          "Cut a Rock Roblox",
+          "Roblox gameplay",
+          "Roblox rare drops",
+          "SSundee",
+          "gaming",
+          "viral gaming",
+          "Roblox funny moments",
+          "Roblox boulders",
+          "gaming trends",
+          "Roblox simulator",
+          "virtual grinding",
+          "Roblox updates",
+          "online gaming",
+          "video games"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#Roblox",
+          "#Gaming"
+        ],
+        "ig_keywords": [
+          "Roblox Cut a Rock",
+          "Roblox rare drops",
+          "gaming trends",
+          "Roblox gameplay"
+        ],
+        "ig_hashtags": [
+          "#cutarock",
+          "#robloxsimulator",
+          "#robloxgameplay",
+          "#gamingtrends",
+          "#roblox"
+        ],
+        "tiktok_hashtags": [
+          "#roblox",
+          "#gaming",
+          "#robloxedit",
+          "#gamer",
+          "#trend"
+        ],
+        "first_comment": "Would you spend hours cutting a virtual rock for a tiny drop rate?"
+      },
+      "credits": [
+        "Evan-Amos (Public domain) https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg",
+        "Brian Wong (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+        "Serwa27 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Kids_playing_online_games.jpg"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=CutARockSSundee"
+      ],
+      "woop_media": {
+        "198156386503229440": "202143778394341376"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202143778394341376/original",
+      "url": "https://youtube.com/shorts/Wv4W1Et2gLg",
+      "woop_posts": {
+        "instagram": "202143801161023488",
+        "tiktok": "202144101234114560"
+      },
+      "instagram_url": "https://www.instagram.com/reel/Dgf4ULzqPoA/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715162044508523809",
+      "posted_at": 1796326200.6477861,
+      "posted_day": "2026-12-03"
+    },
+    {
+      "id": "20261203-202422-iron-man-2027-game-reveal",
+      "topic": "EA Motive Formally Unveils Marvel's Iron Man Video Game for 2027",
+      "niche": "gaming",
+      "seconds": 19,
+      "file": "clipping/trends/videos/20261203-202422-iron-man-2027-game-reveal/short.mp4",
+      "status": "ready",
+      "made_at": 1796326029.7793589,
+      "script": {
+        "title": "Iron Man Game 2027 Reveal Changes Everything",
+        "hook_text": "Tony Stark returns in 2027",
+        "narration": "Tony Stark returns in a brand new game as EA Motive and Marvel Entertainment released the first official reveal trailer for Marvel's Iron Man. The game is locked in for a twenty twenty seven release date. This third person single player action adventure focuses on Tony Stark's flight, armor customization, and high speed combat.",
+        "image_queries": [
+          "Iron Man armor concept art",
+          "Electronic Arts logo",
+          "Tony Stark comic book",
+          "Marvel video game"
+        ],
+        "description": "Iron Man game 2027 is officially coming from EA Motive. Discover why this single player action adventure has fans hyped.",
+        "keywords": [
+          "Iron Man game 2027",
+          "EA Motive Iron Man trailer",
+          "Marvel Iron Man game",
+          "Tony Stark video game",
+          "new Iron Man game gameplay"
+        ],
+        "tags": [
+          "Iron Man game 2027",
+          "EA Motive Iron Man",
+          "Marvel video games",
+          "Tony Stark game",
+          "Iron Man teaser trailer",
+          "EA Iron Man",
+          "single player action adventure",
+          "Marvel gaming news",
+          "Iron Man flight combat",
+          "upcoming superhero games",
+          "EA Motive new game",
+          "Marvel Entertainment trailer"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#IronMan",
+          "#GamingNews"
+        ],
+        "ig_keywords": [
+          "Iron Man game 2027",
+          "EA Motive Iron Man",
+          "Marvel gaming",
+          "Tony Stark game"
+        ],
+        "ig_hashtags": [
+          "#ironmangame",
+          "#eamotive",
+          "#marvelgaming",
+          "#tonystark",
+          "#gamingnews"
+        ],
+        "tiktok_hashtags": [
+          "#ironman",
+          "#gaming",
+          "#eamotive",
+          "#marvel"
+        ],
+        "first_comment": "Are you excited for a standalone Iron Man game?"
+      },
+      "credits": [
+        "Microsoft (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg",
+        "Chongkian (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Cosplay_of_Iron_Man_at_GEMA_2022.jpg",
+        "Insomniac Games and Sony Interactive Entertainment (Public domain) https://commons.wikimedia.org/wiki/File:Spider-Man_video_game_series_logo.png"
+      ],
+      "sources": [
+        "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
+        "https://gizmodo.com/marvels-iron-man-takes-flight-in-official-reveal-trailer-2000848089"
+      ],
+      "woop_media": {
+        "198156386503229440": "202143789240811520"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202143789240811520/original"
     }
   ],
-  "scanned_at": 1796295696.9178808,
+  "scanned_at": 1796325667.295233,
   "channel_stats": {
-    "subscribers": 7,
+    "subscribers": 8,
     "views": 24655,
-    "videos": 36,
-    "at": 1796304836.7958555
+    "videos": 37,
+    "at": 1796325668.065992
   },
   "tiktok_tags": [
     "#happythanksgiving",
     "#lunchinmycity",
     "#theapothecarydiaries"
   ],
-  "tiktok_tags_at": 1796316247.43731,
+  "tiktok_tags_at": 1796325534.8687918,
   "tune": {
     "at": 1796295699.1015787,
     "platforms": {
@@ -3977,26 +4164,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796305054.1326234,
+      "at": 1796326037.6157887,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796305054.1326256
+      "last_ok": 1796326037.6157908
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796305115.5019448,
+      "at": 1796326108.9025273,
       "ok": true,
-      "last_ok": 1796305115.501946,
+      "last_ok": 1796326108.9025288,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796305196.904855,
+      "at": 1796326200.6437545,
       "ok": true,
-      "last_ok": 1796305196.9048557,
+      "last_ok": 1796326200.6437552,
       "error": "",
       "fix": ""
     }
@@ -4017,7 +4204,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796305051.6776745,
+    "at": 1796326030.5672438,
     "did": []
   },
   "growth": {
