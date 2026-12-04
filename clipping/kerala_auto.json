@@ -1826,6 +1826,125 @@
     ]
    },
    "youtube_id": "fi9x1Fx_MXQ"
+  },
+  {
+   "id": "20261204-171433",
+   "status": "scheduled",
+   "made_at": 1796400873.363709,
+   "topic": "EU Blue Card Germany Fast Track PR",
+   "title": "Germany-yil 21 Maasam Kondu PR? 🇩🇪 EU Blue Card Rules Malayalam #shorts",
+   "script": {
+    "topic": "EU Blue Card Germany Fast Track PR",
+    "title": "Germany-yil 21 Maasam Kondu PR? 🇩🇪 EU Blue Card Rules Malayalam #shorts",
+    "desc": "Germany EU Blue Card rules for Indian professionals. How to get fast track PR in 21 months.",
+    "tags": [
+     "GermanyMalayalam",
+     "EUBlueCard",
+     "GermanyPR",
+     "KeralaToGermany",
+     "StudyInGermany",
+     "GermanyJobs",
+     "MalayalamShorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY-YIL 21 MAASAM",
+         "size": 90
+        },
+        {
+         "t": "KONDU PR?",
+         "size": 140
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ വെറും 21 മാസം കൊണ്ട് പി.ആർ കിട്ടാൻ ഒരു വഴിയുണ്ട് എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil verum 21 maasam kondu PR kittan oru vazhi yundu ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "EU BLUE CARD",
+         "size": 120
+        },
+        {
+         "t": "Fast-track Work Visa",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേരാണ് ഇ.യു ബ്ലൂ കാർഡ്. റെക്കഗ്നൈസ്ഡ് ഡിഗ്രിയും ജോബ് ഓഫറും ഉള്ളവർക്ക് കിട്ടുന്ന വിസയാണിത്.",
+      "cap": "Ithinte peru EU Blue Card. Recognized degree-yum job offer-um ullavarkku kittunna visa-aanithu."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "NO GERMAN FOR VISA",
+        "FAMILY VISA EASY",
+        "FAST JOB SWITCH",
+        "EUROPE TRAVEL"
+       ],
+       "line1": "MAIN BENEFITS",
+       "line1_y": 330,
+       "footer": "Degree + Job Offer mathi"
+      },
+      "ml": "ആദ്യ വിസയ്ക്ക് ജർമ്മൻ ഭാഷ നിർബന്ധമില്ല. ഫാമിലിയെ പെട്ടെന്ന് ഒപ്പം കൊണ്ടുവരാനും സാധിക്കും.",
+      "cap": "Aadya visa-yikku German language nirbandham illa. Family-ye pettannu oppam konduvaranum sadhikkum."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "21 MAASAM KONDU PR!",
+         "size": 100
+        },
+        {
+         "t": "German B1 undengil mathi",
+         "size": 76
+        },
+        {
+         "t": "A1 undengil 27 maasam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റ് ആണ് പ്രധാനം: ജർമ്മൻ ബി വൺ ഉണ്ടെങ്കിൽ 21 മാസം കൊണ്ടും, എ വൺ ഉണ്ടെങ്കിൽ 27 മാസം കൊണ്ടും പി.ആർ സ്വന്തമാക്കാം!",
+      "cap": "Avasanathe point aanu pradhanam: German B1 undengil 21 maasam kondum, A1 undengil 27 maasam kondum PR sonthamakkam!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഡിഗ്രിയുള്ള കൂട്ടുകാർക്കായി ഈ വിവരങ്ങൾ സേവ് ചെയ്തു വെക്കൂ. കേരള ടു ജർമ്മനി!",
+      "cap": "Degree-yulla koottukaarkkaayi ee vivarangal SAVE cheythu vekkoo. Kerala to Germany!"
+     }
+    ]
+   },
+   "youtube_id": "mYQUbskD4rg"
   }
  ],
  "analysis": {
