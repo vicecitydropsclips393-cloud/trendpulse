@@ -1577,6 +1577,133 @@
     ]
    },
    "youtube_id": "L6c8h3xHAjI"
+  },
+  {
+   "id": "20261204-114202",
+   "status": "scheduled",
+   "made_at": 1796380922.647639,
+   "topic": "Rent and Room Hunting Rules in Germany",
+   "title": "Germany-yil Room Kittan 3 Rules! 🏠 Renting Tips Malayalam #shorts",
+   "script": {
+    "topic": "Rent and Room Hunting Rules in Germany",
+    "title": "Germany-yil Room Kittan 3 Rules! 🏠 Renting Tips Malayalam #shorts",
+    "desc": "Germany-yil room thappumbol sookshikkenda 3 karyangal. Save this checklist for accommodation in Germany!",
+    "tags": [
+     "germany malayalam",
+     "kerala to germany",
+     "study in germany",
+     "germany room rent",
+     "wg gesucht malayalam",
+     "anmeldung germany",
+     "germany life malayalam"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY-YIL ROOM",
+         "size": 96
+        },
+        {
+         "t": "KITTAN PADANO?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ റൂം കിട്ടാൻ ഇത്രയും പാടാണോ? എടുക്കും മുൻപ് ഈ 3 കാര്യങ്ങൾ അറിഞ്ഞിരിക്കണം!",
+      "cap": "Germany-yil room kittan ithrayum padano? Edukkum munpu ee 3 karyangal arinjirikkanam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "WG-GESUCHT APP",
+         "size": 120
+        },
+        {
+         "t": "Agent-nu paisa kodukkalle",
+         "size": 72
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: റൂം അല്ലെങ്കിൽ ഡബ്ല്യുജി തപ്പാൻ WG-Gesucht ആപ്പ് യൂസ് ചെയ്യുക. ഏജന്റമാർക്ക് പൈസ കൊടുക്കല്ലേ!",
+      "cap": "Onnu: room thappaan WG-Gesucht app use cheyyuka. Agent-markku paisa kodukkalle!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "KAUTION (DEPOSIT)",
+         "size": 110
+        },
+        {
+         "t": "Max 3 months rent only",
+         "size": 72
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ഡിപ്പോസിറ്റിന് ജർമ്മനിയിൽ കോഷൻ എന്ന് പറയും. പരമാവധി 3 മാസത്തെ വാടക മാത്രമേ ചോദിക്കാൻ പാടുള്ളൂ!",
+      "cap": "Randu: deposit-nu Kaution ennu parayum. Max 3 months rent mathrame chodhikkan padullu!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "ANMELDUNG PAPER",
+         "size": 110
+        },
+        {
+         "t": "Avasanathe important point",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "മൂന്ന്, അവസാനത്തെ ഏറ്റവും ഇമ്പോർട്ടന്റ് പോയിന്റ്: ഓണറുടെ വോഹ്നുങ്സ്ഗെബെർബെഷ്ടാറ്റിഗങ് പേപ്പർ കിട്ടിയാൽ മാത്രമേ അൻമെൽഡുങ് ചെയ്യാൻ പറ്റൂ!",
+      "cap": "Moonnu, avasanathe important point: owner-il ninnu Wohnungsgeberbestätigung paper kittiyal mathrame Anmeldung cheyyan pattoo!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Germany-yil room thappumbo",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ റൂം തപ്പാൻ തുടങ്ങുന്നതിന് മുൻപ് ഈ ചെക്ക്ലിസ്റ്റ് സേവ് ചെയ്തു വെക്കൂ! കേരള ടു ജർമ്മനി!",
+      "cap": "Germany-yil room thappumbol ee checklist SAVE cheyyu! Kerala to Germany!"
+     }
+    ]
+   },
+   "youtube_id": "knxkB810SHo"
   }
  ],
  "analysis": {
