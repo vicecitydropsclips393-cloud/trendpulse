@@ -1448,6 +1448,135 @@
     ]
    },
    "youtube_id": "BavfjsFduhQ"
+  },
+  {
+   "id": "20261204-084323",
+   "status": "scheduled",
+   "made_at": 1796370203.232442,
+   "topic": "Deutschlandticket - Public Transport in Germany",
+   "title": "1 Ticket = Full Germany Travel! 🇩🇪 Deutschlandticket Tips | Germany Malayalam #shorts",
+   "script": {
+    "topic": "Deutschlandticket - Public Transport in Germany",
+    "title": "1 Ticket = Full Germany Travel! 🇩🇪 Deutschlandticket Tips | Germany Malayalam #shorts",
+    "desc": "Germany-yil public transport cheap aayi use cheyyaan Deutschlandticket patti arinjirikkanam. Complete guide in Malayalam! #shorts #germany #malayalam",
+    "tags": [
+     "Deutschlandticket",
+     "Germany Malayalam",
+     "Study in Germany",
+     "Kerala to Germany",
+     "Germany Travel",
+     "Life in Germany",
+     "Germany Shorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "1 TICKET =",
+         "size": 110
+        },
+        {
+         "t": "FULL GERMANY TRAVEL!",
+         "size": 90
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ എവിടെ വേണമെങ്കിലും കുറഞ്ഞ ചിലവിൽ യാത്ര ചെയ്യാൻ ഒരു ടിക്കറ്റ് ഉണ്ടെന്ന് അറിയാമോ?",
+      "cap": "Germany-yil evide venam enkilum kuranja chilavil travel cheyyan oru ticket undennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "DEUTSCHLANDTICKET",
+         "size": 100
+        },
+        {
+         "t": "Maasam around 58 Euro",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേരാണ് ഡൊയ്ച്ലാന്റ് ടിക്കറ്റ്. മാസം എറൗണ്ട് 58 യൂറോയ്ക്ക് അൺലിമിറ്റഡ് ട്രാവൽ!",
+      "cap": "Ithinte peraanu Deutschlandticket. Maasam around 58 Euro-ykk unlimited travel!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "CITY BUSES",
+        "TRAMS",
+        "SUBWAY (U-BAHN)",
+        "REGIONAL TRAINS (R"
+       ],
+       "line1": "ALLOW CHEYYUNNAVE",
+       "line1_y": 330
+      },
+      "ml": "സിറ്റി ബസ്, ട്രാം, യു-ബാൻ, റീജിയണൽ ട്രെയിൻ... ജർമ്മനിയിലുടനീളം ഇതിൽ ഫ്രീയായി യാത്ര ചെയ്യാം!",
+      "cap": "City bus, tram, subway, regional trains... Germany-yil engum ithil travel cheyyam!"
+     },
+     {
+      "scene": {
+       "type": "stop",
+       "y": 520,
+       "line1": "ICE / IC TRAINS PATTILLA!",
+       "line1_y": 960,
+       "line1_size": 84
+      },
+      "ml": "പക്ഷേ ശ്രദ്ധിക്കുക! ഹൈ സ്പീഡ് ഐ.സി.ഇ എക്സ്പ്രസ്സ് ട്രെയിനുകളിൽ ഈ ടിക്കറ്റ് നടപ്പില്ല.",
+      "cap": "Pakshe sookshikkuka! High speed ICE express trains-il ee ticket pattilla."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT!",
+         "size": 100
+        },
+        {
+         "t": "CANCELLATION ALERT",
+         "size": 90
+        },
+        {
+         "t": "Auto-renewal subscription",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റ് ആണ് ഏറ്റവും ഇമ്പോർട്ടന്റ്: ഇത് മന്ത്ലി സബ്സ്ക്രിപ്ഷൻ ആണ്. വേണ്ടാത്ത മാസം സമയം പോലെ കാൻസൽ ചെയ്തില്ലെങ്കിൽ അക്കൗണ്ടിൽ നിന്ന് പൈസ പോകും!",
+      "cap": "Avasanathe point ettavum important: ithu monthly subscription aanu, cancel cheythillel paisa pokum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany travel tips-nayi f",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "ഈ ട്രാവൽ ടിപ്പ് സേവ് ചെയ്തു വെക്കൂ. കേരള ടു ജർമ്മനി ഫോളോ ചെയ്യൂ!",
+      "cap": "Ee travel tip SAVE cheythu vekkoo. Kerala to Germany follow cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "L6c8h3xHAjI"
   }
  ],
  "analysis": {
