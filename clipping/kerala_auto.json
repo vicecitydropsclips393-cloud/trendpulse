@@ -1704,6 +1704,128 @@
     ]
    },
    "youtube_id": "knxkB810SHo"
+  },
+  {
+   "id": "20261204-145512",
+   "status": "scheduled",
+   "made_at": 1796392512.242231,
+   "topic": "Free tuition reality and hidden bills for studying in Germany",
+   "title": "Free Padippu, pakshe ₹26 Lakh Bill! 🎓 Study in Germany Reality #shorts",
+   "script": {
+    "topic": "Free tuition reality and hidden bills for studying in Germany",
+    "title": "Free Padippu, pakshe ₹26 Lakh Bill! 🎓 Study in Germany Reality #shorts",
+    "desc": "Germany-yil padikkan tuition fee free aanu, pakshe hidden expenses evide varunnu ennu nokku. Save cheyyu!\n#GermanyMalayalam #StudyInGermany #KeralaToGermany",
+    "tags": [
+     "Germany Malayalam",
+     "Study in Germany",
+     "Kerala to Germany",
+     "Germany Student Visa",
+     "Germany Hidden Expenses",
+     "Malayalam Shorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "FREE PADISE",
+         "size": 100
+        },
+        {
+         "t": "₹26 LAKH BILL!",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠനം ഫ്രീ ആണെന്ന് കേട്ടിട്ടുണ്ടോ? എന്നാൽ ഈ 26 ലക്ഷത്തിന്റെ ബില്ല് അറിയാമോ?",
+      "cap": "Germany-yil padanam free aanennu kettittundo? Ennal ee 26 lakh bill ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "TUITION FEE",
+         "size": 90
+        },
+        {
+         "t": "CHILARKKU FREE",
+         "size": 100
+        },
+        {
+         "t": "Pakshe matraalla!",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "പല യൂണിവേഴ്സിറ്റികളിലും ട്യൂഷൻ ഫ്രീ ആണ്. പakshe അത് മാത്രമാണോ ചെലവ്?",
+      "cap": "Pala universities-ilum tuition free aanu. Pakshe athu mathramano chilavu?"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "BLOCKED A/C",
+        "SEMESTER FEE",
+        "RENT & FOOD",
+        "HEALTH INS."
+       ],
+       "line1": "HIDDEN EXPENSES",
+       "line1_y": 330,
+       "footer": "Evide varum bills"
+      },
+      "ml": "ബ്ലോക്ക്ഡ് അക്കൗണ്ട്, സെമസ്റ്റർ ഫീ, വാടക, ഇൻഷുറൻസ്. ഇവയൊക്കെയാണ് യഥാർത്ഥ ചെലവ്.",
+      "cap": "Blocked account, semester fee, vaadaka, insurance. Ivayokkeyanu yatharthya chilavu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT",
+         "size": 90
+        },
+        {
+         "t": "ETTAVUM IMPORTANT",
+         "size": 90
+        },
+        {
+         "t": "Planning munpu nokku",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഏറ്റവും അവസാനത്തെ പോയിന്റ് ആണ് ഏറ്റവും പ്രധാനപ്പെട്ടത്. പ്ലാൻ ചെയ്യുമ്പോൾ ഇത് ശ്രദ്ധിക്കണം.",
+      "cap": "Ettavum avasanathe point aanu ettavum important. Plan cheyumbol ithu shradhikkanam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Study plan-ulla friend-nu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കാൻ ആഗ്രഹിക്കുന്ന സുഹൃത്തിന് ഈ വീഡിയോ സേവ് ചെയ്തു വെക്കൂ!",
+      "cap": "Save cheyyu — Germany-yil padikkan plan ulla friend-nu send cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "fi9x1Fx_MXQ"
   }
  ],
  "analysis": {
