@@ -1,199 +1,196 @@
 {
   "topics": [
     {
-      "key": "satoshi-era-bitcoin-wallets-awaken",
-      "topic": "Satoshi-Era Bitcoin Wallets Wake Up After 17 Years",
+      "key": "netflix-the-one-piece-remake-trailer",
+      "topic": "Netflix Drops Official Trailer for 'THE ONE PIECE' Anime Remake",
+      "niche": "movies & tv",
+      "why_trending": "Netflix released the first official trailer for the reimagined anime adaptation produced by WIT Studio.",
+      "angle": "Why WIT Studio is remaking the East Blue saga with high-end modern animation.",
+      "facts": [
+        "Netflix released the official trailer for 'THE ONE PIECE', produced by WIT Studio.",
+        "It is an adaptation of Eiichiro Oda's iconic manga serialized in Weekly Shonen Jump.",
+        "The new anime series begins adaptation from the East Blue arc."
+      ],
+      "sources": [
+        "youtube-US"
+      ],
+      "score": 10,
+      "safe": true
+    },
+    {
+      "key": "angry-birds-roblox-crossover",
+      "topic": "Angry Birds Officially Joins Roblox",
+      "niche": "roblox",
+      "why_trending": "Angry Birds announced a major gaming partnership bringing the franchise directly into Roblox.",
+      "angle": "Slingshotting iconic mobile birds into the chaos of custom Roblox maps.",
+      "facts": [
+        "Angry Birds is officially joining Roblox, Fortnite, and Nex Playground."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUI3SGtKZmpDaWdTQUF0Si1Ia3lxbW9POUFaNHVkZzVKTktzdWNONmhFRThfOUp3bkZ6QnduTmZmWjBYbG9QYm1QT1ZSWWZGWmFIQTJydmpzblhzc3pPbmVfS0hhSHh5cnUybkZiUkNDOVpmZ3liM1d1aWlmZ2VybUdhSWw3ZzFYeHpvR1Nmb3FJMGhoZDl0NUxNVmx4WkVMdlhhVA?oc=5"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "avengers-doomsday-dark-magic-breakdown",
+      "topic": "Avengers: Doomsday Trailer Reveals Doctor Doom's Dark Magic",
+      "niche": "movies & tv",
+      "why_trending": "New Avengers: Doomsday footage breakdowns and Sienna Spiro's official soundtrack single are trending wildly.",
+      "angle": "Breaking down Doctor Doom's newly revealed dark magic powers in fresh Avengers footage.",
+      "facts": [
+        "New Avengers: Doomsday breakdown videos highlight Doctor Doom's dark magic.",
+        "Sienna Spiro officially released a cover of 'The End Of The World' for the Avengers: Doomsday soundtrack."
+      ],
+      "sources": [
+        "youtube-US"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "gta-6-stealth-heist-speedrun-challenge",
+      "topic": "Creators Attempt 100% Stealth Heist Speedrun in GTA 6",
+      "niche": "gaming",
+      "why_trending": "Swagg challenged LuckyChamu to complete a flawless 30-minute stealth heist speedrun in GTA 6.",
+      "angle": "Testing how forgiving GTA 6 stealth systems really are under a strict 30-minute timer.",
+      "facts": [
+        "Swagg challenged LuckyChamu to complete a GTA 6 heist speedrun with 100% stealth.",
+        "The challenge required robbing everything perfectly within 30 minutes on a single life."
+      ],
+      "sources": [
+        "youtube-US"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "dw-city-hero-roblox",
+      "topic": "German Broadcaster DW Launches Its Own Roblox Game 'City Hero'",
+      "niche": "roblox",
+      "why_trending": "German public broadcaster DW unexpectedly launched its first official Roblox title called City Hero.",
+      "angle": "When serious news networks decide to build superhero RPGs inside Roblox.",
+      "facts": [
+        "DW entered Roblox with its first game titled 'City Hero'.",
+        "It marks DW's official expansion into Roblox platform experiences."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1ZiZUlIa3FZd1kxYnlmUHdob2FzSnFCY2RrYW9obWpTRVVVYkhrYXRXSzdyaVFZSXlSTVhxUEJFaElrcHZsVnpVS0pfYnotdFljOTllRmg2b216djZ0Z0MtVTFOSzB0QWJmZjNsTUZJZ2A3RFB3Z3ljeERGVzR2TkxsMm5ReDlleHpvR1Nmb3FJMGhoZDl0NUxNVmx4WkVMdlhhVA?oc=5"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-perfect-bridge-techys",
+      "topic": "Building the 'Perfect' Bridge in Roblox",
+      "niche": "roblox",
+      "why_trending": "Techys' viral bridge-building challenge video hit trending on YouTube Gaming.",
+      "angle": "Trying to apply real physics to build bridges in Roblox games where physics make no sense.",
+      "facts": [
+        "Techys uploaded a video titled 'We Built The PERFECT Bridge in Roblox...'",
+        "The video garnered over 460,000 views on YouTube Gaming."
+      ],
+      "sources": [
+        "youtube-gaming-US"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-goofy-gorillas-prop-hunt",
+      "topic": "Goofy Gorillas Prop Hunt Takes Over Roblox",
+      "niche": "roblox",
+      "why_trending": "ItsFunneh's gorilla prop hunt gameplay video hit YouTube's trending gaming chart.",
+      "angle": "The sheer absurdity of disguising yourself as furniture while running around as goofy gorillas.",
+      "facts": [
+        "ItsFunneh released 'Can You Find Us? Goofy Gorillas Prop Hunt!'",
+        "The gameplay video accumulated over 320,000 views on YouTube."
+      ],
+      "sources": [
+        "youtube-gaming-US"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "war-thunder-spectre-35-papa-roach",
+      "topic": "War Thunder 'Spectre 35' Update Features Nu-Metal Remix",
+      "niche": "gaming",
+      "why_trending": "War Thunder's latest major update trailer went viral for combining tank combat with a classic rock remix.",
+      "angle": "Military simulator games bringing back 2000s nostalgic bangers for update reveals.",
+      "facts": [
+        "War Thunder announced its major update titled 'Spectre 35'.",
+        "The official update trailer features a remix of Papa Roach's 'Last Resort' (MM Remix).",
+        "The trailer gathered over 1 million views on YouTube."
+      ],
+      "sources": [
+        "youtube-US"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "caseoh-nightshift-garage-job",
+      "topic": "CaseOh Takes a Horrifying Night Shift Garage Job",
+      "niche": "gaming",
+      "why_trending": "Streamer CaseOh's mechanic simulator video trended rapidly on YouTube Gaming.",
+      "angle": "When a routine mechanic simulator shift quickly turns into comedic chaos.",
+      "facts": [
+        "CaseOh uploaded 'I Got A Nightshift Job At A Garage...'",
+        "The video generated over 660,000 views on YouTube."
+      ],
+      "sources": [
+        "youtube-US"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "genshin-impact-version-7-3-special-program",
+      "topic": "Genshin Impact Version 7.3 Stream Reveals Upcoming Content",
+      "niche": "gaming",
+      "why_trending": "HoYoverse streamed its Version 7.3 Special Program to reveal new gameplay updates and codes.",
+      "angle": "What players can expect from the next major phase of Genshin Impact.",
+      "facts": [
+        "Genshin Impact hosted its Version 7.3 Special Program livestream.",
+        "The broadcast revealed new game content updates and redemption codes.",
+        "The livestream trailer achieved over 800,000 views on YouTube."
+      ],
+      "sources": [
+        "youtube-US"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "ftse-100-hits-11000-milestone",
+      "topic": "UK's FTSE 100 Stock Index Reaches Record 11,000 Points",
       "niche": "money & business",
-      "why_trending": "Multiple historic Bitcoin wallets untouched since the earliest era of crypto suddenly moved funds, sparking viral curiosity on Google and financial news.",
-      "angle": "The sheer mystery of who woke up four dormant Satoshi-era wallets to move 50 Bitcoin each after nearly two decades of absolute silence.",
+      "why_trending": "The UK's benchmark FTSE 100 index hit a historical high of 11,000 points.",
+      "angle": "How traditional UK value stocks reached record milestones amidst global market fluctuations.",
       "facts": [
-        "Four Satoshi-era Bitcoin wallets moved 50 BTC each after nearly 17 years of dormancy.",
-        "The sudden activity raised curiosity across crypto markets regarding the identity of the long-inactive holder."
+        "The UK's FTSE 100 share index hit a historic record high milestone of 11,000 points."
       ],
       "sources": [
-        "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/mystery-bitcoin-whale-moves-coins-after-nearly-17-years-of-dormancy-gAvXPC8ogXSw1SwmbP4Z"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "the-one-piece-netflix-wit-trailer",
-      "topic": "Netflix Unveils Official Trailer for 'THE ONE PIECE' Anime Remake",
-      "niche": "movies & tv",
-      "why_trending": "Netflix dropped the first official trailer for 'THE ONE PIECE' remake produced by WIT Studio, pulling millions of views within hours.",
-      "angle": "Why anime fans are losing their minds over WIT Studio restarting the legendary One Piece journey from episode one with modern cinematic animation.",
-      "facts": [
-        "Netflix released the official trailer for 'THE ONE PIECE', an anime remake adapting Eiichiro Oda's original manga.",
-        "The series is produced in collaboration with WIT Studio and covers the story right from the East Blue beginning.",
-        "The reveal trailer amassed over 3.5 million views rapidly upon upload."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=Netflix_One_Piece_Trailer"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "avengers-doomsday-doom-dark-magic",
-      "topic": "Avengers: Doomsday Footage Reveals Doctor Doom's Dark Magic",
-      "niche": "movies & tv",
-      "why_trending": "Fresh footage leaks and breakdown videos for Avengers: Doomsday are dominating YouTube trending charts.",
-      "angle": "Deconstructing the chilling reveal of Doctor Doom using dark magic instead of just high-tech armor in upcoming Marvel footage.",
-      "facts": [
-        "New trailer footage breakdowns for Avengers: Doomsday highlight Doctor Doom wielding dark magic alongside advanced technology.",
-        "Analysis videos by major entertainment channels quickly topped hundreds of thousands of views."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=NewRockstars_Doomsday"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "roblox-suzy-says-horror-craze",
-      "topic": "'Suzy Says' Horror Trend Takes Over Roblox Gamers",
-      "niche": "roblox",
-      "why_trending": "Top creators including CoryxKenshin and Foltyn generated millions of views playing 'Suzy Says', a creepy horror spin on Simon Says.",
-      "angle": "When playground Simon Says gets turned into a terrifying Roblox survival trial where failing to obey means instant game over.",
-      "facts": [
-        "Gaming creators like Foltyn and CoryxKenshin generated over 6 million combined views playing 'Suzy Says'.",
-        "The game is a horror-themed multiplayer adaptation of the classic 'Simon Says' command game."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=CoryxKenshin_SuzySays",
-        "https://www.youtube.com/watch?v=Foltyn_SuzySays"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "spider-man-brand-new-day-crossovers",
-      "topic": "Spider-Man: Brand New Day Footage Teases Major Marvel Crossovers",
-      "niche": "movies & tv",
-      "why_trending": "Breakdowns of newly showcased footage for Spider-Man: Brand New Day connect the web-slinger to Doomsday and upcoming mutant storylines.",
-      "angle": "How a few frames of Spider-Man: Brand New Day footage set up the groundwork for Marvel's next major cinematic era.",
-      "facts": [
-        "New footage breakdowns examine connections between Spider-Man: Brand New Day, Doctor Doom, Daredevil, and future X-Men threads.",
-        "The preview details continue to drive high engagement across movie and comic fandoms."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=ScreenCrush_SpiderMan"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "overwatch-2-hudson-hero-reveal",
-      "topic": "Overwatch 2 Unveils Detective Hero Hudson in 'Shot in the Dark'",
-      "niche": "gaming",
-      "why_trending": "Blizzard premiered the cinematic hero trailer for Hudson, pulling over 1.1 million views on YouTube trending.",
-      "angle": "Meet Overwatch 2's newest hero Hudson, a gritty detective searching for his missing partner Rigby after the Omnic invasion.",
-      "facts": [
-        "PlayOverwatch released the hero trailer titled 'Shot in the Dark' showcasing new character Hudson.",
-        "The story follows Hudson reflecting on the aftermath of the Null Sector invasion and searching for his partner Rigby.",
-        "The trailer crossed 1.1 million views shortly after release."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=PlayOverwatch_Hudson"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "manchester-united-january-window-dilemma",
-      "topic": "Manchester United Faces High-Stakes January Transfer Window",
-      "niche": "sports",
-      "why_trending": "British sports outlets are intensely covering Manchester United's critical squad dilemmas as they prepare for the January transfer market.",
-      "angle": "Why Manchester United's defense struggles have turned the upcoming January transfer window into an absolute must-fix mission.",
-      "facts": [
-        "Sky Sports highlighted Manchester United's crucial transfer decisions ahead of the January window to fix defensive vulnerabilities.",
-        "Fulham defender Calvin Bassey has been discussed as a potential target to shore up the squad's leaky backline."
-      ],
-      "sources": [
-        "https://www.skysports.com/football/news/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "jung-kook-code-kunst-love-is-blind",
-      "topic": "Jung Kook Teams Up with CODE KUNST on 'Love is Blind'",
-      "niche": "music",
-      "why_trending": "A new collaboration track featuring BTS's Jung Kook and producer CODE KUNST racked up nearly 3 million views in hours on YouTube.",
-      "angle": "How Jung Kook's surprise feature on CODE KUNST's track instantly took over global music streaming charts.",
-      "facts": [
-        "Producer CODE KUNST released the single 'Love is Blind' featuring Jung Kook of BTS under kakao Entertainment.",
-        "The track garnered nearly 3 million views rapidly on YouTube's trending audio rankings."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=CodeKunst_LoveIsBlind"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "angry-birds-invades-roblox",
-      "topic": "Angry Birds Officially Joins Roblox Ahead of Movie 3",
-      "niche": "roblox",
-      "why_trending": "Gaming news outlets revealed Angry Birds is expanding into Roblox and other major gaming ecosystems to promote its upcoming third feature film.",
-      "angle": "The sheer absurdity of Red and the Angry Birds flock catapulting into blocky Roblox servers to cause total chaotic destruction.",
-      "facts": [
-        "Angry Birds is officially collaborating and launching experiences inside Roblox, Fortnite, and Nex Playground.",
-        "The gaming crossovers are launching in anticipation of the upcoming third Angry Birds movie."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUI3SGtKZmpDaWdTQUF0Si1Ia3lxbW9POUFaNHVkZzVKTktzdWNONmhFRThfOUp3bkZ6QnduTmZmWjBYbG9QYm1QT1ZSWWZGWmFIQTJydmpzblhzc3pPbmVfS0hhSHh5cnUybkZiUkNDOVpmZ3liM1d1aWlmZ2VybUdhSWw3ZzFYeHplYWVYc0MxSTZIblpfSzh5Q0M?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWl6S2hlWjBpZVFUSVJpTmlBcUl3M1ROZF9ocHdMRDY5WmtVdlR0MnpGemdSdnBHOHRPa1I1MVI4eG9KVmY1Uk94dTJZVGFDT2ZpR2FJWFNuMWFhbXZMbjdJam8yTFV6cldUOU54bFVfb0VSUXZzV01Vel9aWDhXazJCbm1WREJSSHpYc2ZiLUtlX3JNMHVWLW8yWko5Zw?oc=5"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-epidemic-sound-royalty-free-music",
-      "topic": "Roblox Partners with Epidemic Sound to Fix Game Audio",
-      "niche": "roblox",
-      "why_trending": "Roblox announced a major licensing agreement with Epidemic Sound, letting creators finally use massive libraries of safe background music.",
-      "angle": "Roblox developers can finally stop playing 5-second distorted meme loops thanks to thousands of legit Epidemic Sound tracks coming to the platform.",
-      "facts": [
-        "Roblox partnered with Epidemic Sound to provide royalty-free music directly to game creators and on-platform experiences.",
-        "The move allows game makers to add professional soundtracks without fearing copyright takedowns or silent servers."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOWpJaS1sSGJ6alRkcE5YeHhzMDBIOHFYY3g0eDZWdjRIX2ZkVFBtVEFOZ09MSDhYU1k5THoyWmFqbjFzX3VSRFp2VjhVUGQtTHRUTjFpZWlTcENvM084bWFVR2pIMlFmbHU0bHBzbFpiT25ud3pkcENxQ0FpbGVLLTZYQXFPcVE3UFJTTy1iXzlqZ3Y0RGtlVU9kQ1hFSlctVHhDMFFzY29WT1U2ZlUzSDRLOWFJYllmcHFfN3RJWXozZWQ3SHZCUEdIdHJqUU1haExaODJ6QjFZWTI3?oc=5"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "war-thunder-spectre-35-update",
-      "topic": "War Thunder Drops 'Spectre 35' Major Update Trailer",
-      "niche": "gaming",
-      "why_trending": "War Thunder's explosive new 'Spectre 35' update trailer surged on YouTube trending with a high-energy soundtrack.",
-      "angle": "How War Thunder hypes up vehicular combat updates with modern combat aircraft and heavy rock remixes.",
-      "facts": [
-        "War Thunder revealed their next major update titled 'Spectre 35' with an official trailer.",
-        "The update trailer features remixed tracks including Papa Roach's 'Last Resort' and Matushka Ultrafunk."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=WarThunder_Spectre35"
+        "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+        "https://news.sky.com/story/ftse-100-achieves-11-000-milestone-as-nvidia-bleeding-resumes-13619904"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "elinor-barker-cycling-retirement",
-      "topic": "Olympic Cycling Champion Elinor Barker Announces Retirement",
+      "key": "hyrox-london-wietrzyk-roncevic-victory",
+      "topic": "Joanna Wietrzyk Wins HYROX London Elite 15 in 54:53",
       "niche": "sports",
-      "why_trending": "Decorated Welsh cyclist Elinor Barker announced her retirement from international competitive cycling, sparking widespread tributes in the UK.",
-      "angle": "Celebrating the extraordinary career of Elinor Barker, Wales' most decorated female Olympian, as she hangs up her racing wheels.",
+      "why_trending": "HYROX London wrapped up with record-setting times in the Elite 15 championship.",
+      "angle": "Inside the growing fitness racing phenomenon where athletes push sub-55-minute times.",
       "facts": [
-        "Olympic and world champion cyclist Elinor Barker officially announced her retirement from the sport.",
-        "Barker finishes her career as Wales' most decorated female Olympian in history."
+        "Joanna Wietrzyk won the HYROX London Elite 15 with a finish time of 54:53.",
+        "Roncevic and Wietrzyk took top honors at the London event."
       ],
       "sources": [
-        "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po",
-        "https://www.independent.co.uk/sport/cycling/elinor-barker-cycling-retirement-gbct-olympics-b3094120.html"
+        "https://roxlyfe.com/hyrox-london-december-2026/",
+        "https://sustainhealth.fit/lifestyle/joanna-wietrzyk-hyrox-london-2026-win/"
       ],
       "score": 7,
       "safe": true
@@ -252,7 +249,8 @@
     "roblox-cut-a-rock-obsession": "2026-12-03",
     "iron-man-2027-game-reveal": "2026-12-03",
     "warren-buffett-daughter-kitchen-loan": "2026-12-03",
-    "roblox-suzy-says-horror-craze": "2026-12-04"
+    "roblox-suzy-says-horror-craze": "2026-12-04",
+    "netflix-the-one-piece-remake-trailer": "2026-12-04"
   },
   "videos": [
     {
@@ -392,7 +390,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796387286.421082
+      "stats_at": 1796408499.1694849
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -456,7 +454,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796387286.4210842
+      "stats_at": 1796408499.1694887
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -530,7 +528,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796387286.4210854,
+      "stats_at": 1796408499.169491,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -611,7 +609,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796387286.4210865,
+      "stats_at": 1796408499.1694922,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -711,7 +709,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796387286.421088,
+      "stats_at": 1796408499.1694932,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -808,7 +806,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796387286.421089,
+      "stats_at": 1796408499.1694946,
       "tt_views": 0
     },
     {
@@ -902,7 +900,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796387286.4210901,
+      "stats_at": 1796408499.1694956,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -995,7 +993,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796387286.4210916,
+      "stats_at": 1796408499.1694968,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1097,7 +1095,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796387286.4210925,
+      "stats_at": 1796408499.1694984,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1192,7 +1190,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796387286.421094,
+      "stats_at": 1796408499.1694996,
       "ig_views": 134,
       "tt_views": 145
     },
@@ -1312,7 +1310,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796387286.4210954,
+      "stats_at": 1796408499.169501,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1411,7 +1409,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796387286.421097,
+      "stats_at": 1796408499.1695027,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1516,7 +1514,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796387286.4210982,
+      "stats_at": 1796408499.169505,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1620,7 +1618,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796387286.4210994,
+      "stats_at": 1796408499.1695063,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1717,7 +1715,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796387286.4211006,
+      "stats_at": 1796408499.1695077,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1815,7 +1813,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796387286.4211016,
+      "stats_at": 1796408499.169509,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1917,7 +1915,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796387286.4211028,
+      "stats_at": 1796408499.1695101,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2015,7 +2013,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796387286.421104,
+      "stats_at": 1796408499.1695113,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2113,7 +2111,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796387286.421105,
+      "stats_at": 1796408499.1695127,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2211,11 +2209,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 522,
+        "views": 526,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796387286.4211059,
+      "stats_at": 1796408499.1695144,
       "ig_views": 150,
       "tt_views": 95
     },
@@ -2311,7 +2309,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796387286.4211073,
+      "stats_at": 1796408499.169516,
       "ig_views": 142,
       "tt_views": 81
     },
@@ -2410,7 +2408,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796387286.4211087,
+      "stats_at": 1796408499.1695173,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2505,11 +2503,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 6924,
-        "likes": 26,
+        "views": 6933,
+        "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796387286.42111,
+      "stats_at": 1796408499.169519,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2608,7 +2606,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796387286.4211109,
+      "stats_at": 1796408499.1695201,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2706,7 +2704,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796387286.4211118,
+      "stats_at": 1796408499.169521,
       "ig_views": 133,
       "tt_views": 141
     },
@@ -2808,7 +2806,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796387286.4211128,
+      "stats_at": 1796408499.1695225,
       "ig_views": 172,
       "tt_views": 190
     },
@@ -2906,7 +2904,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796387286.421114,
+      "stats_at": 1796408499.1695235,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3002,7 +3000,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796387286.4211156,
+      "stats_at": 1796408499.1695251,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3099,7 +3097,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796387286.421117,
+      "stats_at": 1796408499.169527,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3437,7 +3435,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796387286.4211185,
+      "stats_at": 1796408499.1695285,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3618,7 +3616,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796387286.4211197,
+      "stats_at": 1796408499.1695302,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3710,11 +3708,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 611,
+        "views": 628,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796387286.4211211,
+      "stats_at": 1796408499.1695318,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3809,11 +3807,11 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 326,
+        "views": 351,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796387286.421122,
+      "stats_at": 1796408499.1695333,
       "ig_views": 144,
       "tt_views": 299
     },
@@ -3912,7 +3910,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796387286.421123,
+      "stats_at": 1796408499.1695342,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4015,11 +4013,11 @@
       "posted_at": 1796326200.6477861,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 130,
+        "views": 125,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796387286.421124,
+      "stats_at": 1796408499.169536,
       "ig_views": 75,
       "tt_views": 0
     },
@@ -4112,11 +4110,11 @@
       "posted_at": 1796377498.1986754,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 236,
-        "likes": 3,
+        "views": 599,
+        "likes": 14,
         "comments": 1
       },
-      "stats_at": 1796387286.4211252,
+      "stats_at": 1796408499.1695375,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -4206,7 +4204,13 @@
       "instagram_url": "https://www.instagram.com/reel/Dghtz0zhF07/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715426604431822119",
       "posted_at": 1796387792.2993011,
-      "posted_day": "2026-12-04"
+      "posted_day": "2026-12-04",
+      "stats": {
+        "views": 36,
+        "likes": 0,
+        "comments": 1
+      },
+      "stats_at": 1796408499.1695385
     },
     {
       "id": "20261204-132807-roblox-suzy-says-horror-craze",
@@ -4214,7 +4218,7 @@
       "niche": "roblox",
       "seconds": 22,
       "file": "clipping/trends/videos/20261204-132807-roblox-suzy-says-horror-craze/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796387654.8283632,
       "script": {
         "title": "Suzy Says Roblox Trend Is Terrifying Gamers",
@@ -4281,22 +4285,107 @@
       "woop_media": {
         "198156386503229440": "202402252718080000"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/202402252718080000/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202402252718080000/original",
+      "url": "https://youtube.com/shorts/bpk6Q2qhzFw",
+      "woop_posts": {
+        "instagram": "202490648903811072",
+        "tiktok": "202490955830394880"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgiWCgdI6nT/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715517196696603937",
+      "posted_at": 1796408900.0238957,
+      "posted_day": "2026-12-04"
+    },
+    {
+      "id": "20261204-192139-netflix-the-one-piece-remake-t",
+      "topic": "Netflix Drops Official Trailer for 'THE ONE PIECE' Anime Remake",
+      "niche": "movies & tv",
+      "seconds": 18,
+      "file": "clipping/trends/videos/20261204-192139-netflix-the-one-piece-remake-t/short.mp4",
+      "status": "ready",
+      "made_at": 1796408725.6657245,
+      "script": {
+        "title": "One Piece Anime Remake: Why Netflix Rebooted East Blue",
+        "hook_text": "Why Netflix Remade It",
+        "narration": "Netflix just released the official trailer for 'The One Piece'. Produced by WIT Studio, this new anime series is an adaptation of Eiichiro Oda's iconic manga serialized in Weekly Shonen Jump. The reimagined adaptation begins from the East Blue arc, bringing the start of the story back.",
+        "image_queries": [
+          "Weekly Shonen Jump logo",
+          "Eiichiro Oda manga",
+          "Anime production studio animation drawing",
+          "Netflix Tokyo anime"
+        ],
+        "description": "One Piece anime remake official trailer released by Netflix.\nWIT Studio is completely adapting Eiichiro Oda's original East Blue saga with brand new modern animation.",
+        "keywords": [
+          "The One Piece anime remake",
+          "The One Piece Netflix trailer",
+          "WIT Studio One Piece",
+          "East Blue remake",
+          "Eiichiro Oda anime adaptation"
+        ],
+        "tags": [
+          "The One Piece",
+          "The One Piece Netflix",
+          "One Piece remake trailer",
+          "WIT Studio One Piece",
+          "East Blue anime",
+          "Eiichiro Oda",
+          "Weekly Shonen Jump anime",
+          "One Piece WIT Studio",
+          "Netflix anime trailer",
+          "The One Piece official trailer",
+          "anime reboot",
+          "new One Piece anime"
+        ],
+        "hashtags": [
+          "#TheOnePiece",
+          "#OnePieceAnime",
+          "#WITStudio"
+        ],
+        "ig_keywords": [
+          "The One Piece Netflix",
+          "One Piece anime remake",
+          "WIT Studio One Piece trailer"
+        ],
+        "ig_hashtags": [
+          "#theonepieceanime",
+          "#witstudioanime",
+          "#eastbluesaga",
+          "#onepiececommunity",
+          "#animenews"
+        ],
+        "tiktok_hashtags": [
+          "#theonepiece",
+          "#onepieceanime",
+          "#witstudio",
+          "#animetiktok"
+        ],
+        "first_comment": "Are you watching the new WIT Studio remake or sticking with the original?"
+      },
+      "credits": [
+        "Ferran Cornellà (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Manga_Barcelona_Awards_2023_-_Millor_manga_en_catal%C3%A0.jpg"
+      ],
+      "sources": [
+        "youtube-US"
+      ],
+      "woop_media": {
+        "198156386503229440": "202490635133911040"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202490635133911040/original"
     }
   ],
-  "scanned_at": 1796377320.505869,
+  "scanned_at": 1796408498.4803019,
   "channel_stats": {
-    "subscribers": 8,
-    "views": 25463,
-    "videos": 39,
-    "at": 1796387286.693834
+    "subscribers": 9,
+    "views": 25637,
+    "videos": 40,
+    "at": 1796408499.258135
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
     "#december1st"
   ],
-  "tiktok_tags_at": 1796398195.2623487,
+  "tiktok_tags_at": 1796408455.4015782,
   "tune": {
     "at": 1796387287.0217297,
     "platforms": {
@@ -4348,26 +4437,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796387660.4419408,
+      "at": 1796408732.56879,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796387660.4419434
+      "last_ok": 1796408732.5687916
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796387711.2275858,
+      "at": 1796408805.5013168,
       "ok": true,
-      "last_ok": 1796387711.227587,
+      "last_ok": 1796408805.5013185,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796387792.2952259,
+      "at": 1796408900.0195036,
       "ok": true,
-      "last_ok": 1796387792.2952263,
+      "last_ok": 1796408900.0195045,
       "error": "",
       "fix": ""
     }
@@ -4388,7 +4477,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796387655.5750322,
+    "at": 1796408727.4353602,
     "did": []
   },
   "growth": {
