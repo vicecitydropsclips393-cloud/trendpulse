@@ -2199,6 +2199,126 @@
     ]
    },
    "youtube_id": "_gyTKyAtp4U"
+  },
+  {
+   "id": "20261205-114119",
+   "status": "scheduled",
+   "made_at": 1796467279.061829,
+   "topic": "Ausbildung in Germany free training and stipend",
+   "title": "Agent-nu Paisa Kodukkathe Germany? 🇩🇪 Ausbildung Malayalam #shorts",
+   "script": {
+    "topic": "Ausbildung in Germany free training and stipend",
+    "title": "Agent-nu Paisa Kodukkathe Germany? 🇩🇪 Ausbildung Malayalam #shorts",
+    "desc": "How to get Ausbildung job training in Germany with monthly stipend without paying agency fees. Follow Kerala to Germany for authentic Germany visa tips.",
+    "tags": [
+     "GermanyMalayalam",
+     "AusbildungGermany",
+     "StudyInGermany",
+     "KeralaToGermany",
+     "GermanJobs",
+     "GermanyShorts",
+     "GermanyVisaMalayalam"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "PAISA CHILAVILLATHE",
+         "size": 90
+        },
+        {
+         "t": "GERMANY-YIL JOLI?",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ഏജന്റിന് ഒരു പൈസയും കൊടുക്കാതെ ജർമ്മനിയിൽ പോയി പഠിച്ചു ജോലി നേടാമോ? നേടാം!",
+      "cap": "Agent-nu oru paisayum kodukkathe Germany-yil poyi padichu joli nedaamo? Nedaam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1 AUSBILDUNG",
+         "size": 130
+        },
+        {
+         "t": "Free Course + Monthly Stip",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ഔസ്ബിൽഡുങ്. ഇത് ജർമ്മനിയിലെ ഫ്രീ ജോബ് ട്രെയിനിങ് ആണ്. മാസം നല്ല സ്റ്റൈപ്പൻഡും കിട്ടും.",
+      "cap": "Onnu: Ausbildung. Ith Germany-yile free job training aanu. Maasam nalla stipend-um kittum."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2 GERMAN LANGUAGE",
+         "size": 110
+        },
+        {
+         "t": "B1 or B2 Certificate",
+         "size": 80
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ജർമ്മൻ ഭാഷ. ബി വൺ അല്ലെങ്കിൽ ബി ടു ലെവൽ സർട്ടിഫിക്കറ്റ് മാത്രം ഉണ്ടായാൽ മതി.",
+      "cap": "Randu: German language. B1 allegil B2 level certificate mathram undaayal mathi."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "3 DIRECT APPLY",
+         "size": 110
+        },
+        {
+         "t": "make-it-in-germany.com",
+         "size": 68
+        },
+        {
+         "t": "Agent-nu lakhs kodukkalle",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റാണ് ഏറ്റവും പ്രധാനം! ഏജന്റിന് ലക്ഷങ്ങൾ കൊടുക്കാതെ മേക്ക് ഇറ്റ് ഇൻ ജർമ്മനി വെബ്സൈറ്റ് വഴി നിങ്ങൾക്ക് നേരിട്ട് അപ്ലൈ ചെയ്യാം.",
+      "cap": "Avasanathe point aanu ettavum pradhanam! Agent-nu lakhs kodukkathe make-it-in-germany website vazhi ningalkku nerittu apply cheyyam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 54
+        }
+       ]
+      },
+      "ml": "ഈ ഇൻഫോ സേവ് ചെയ്തു വെക്കൂ. ജർമ്മനിയിൽ പോകാൻ പ്ലാൻ ചെയ്യുന്ന കൂട്ടുകാർക്ക് ഷെയർ ചെയ്യൂ!",
+      "cap": "Ee info SAVE cheythu vekkoo. Germany-yil povan plan cheyyunna koottukarkku SHARE cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "wV29PDYCj4s"
   }
  ],
  "analysis": {
