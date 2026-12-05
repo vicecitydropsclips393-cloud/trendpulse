@@ -2441,6 +2441,134 @@
     ]
    },
    "youtube_id": "MQswkkkgYNU"
+  },
+  {
+   "id": "20261205-165545",
+   "status": "scheduled",
+   "made_at": 1796486145.96946,
+   "topic": "German Language A1 to B2 Timeline & Plan",
+   "title": "German Padikkan Ethra Maasam Venam? 🇩🇪 A1 to B2 Roadmap | Germany Malayalam #shorts",
+   "script": {
+    "topic": "German Language A1 to B2 Timeline & Plan",
+    "title": "German Padikkan Ethra Maasam Venam? 🇩🇪 A1 to B2 Roadmap | Germany Malayalam #shorts",
+    "desc": "German language A1 to B2 exact timeline and months required for Germany visa. Save this roadmap for your Germany plan!",
+    "tags": [
+     "Learn German Malayalam",
+     "German A1 to B2",
+     "Germany Malayalam",
+     "Study in Germany",
+     "Nursing in Germany",
+     "Ausbildung Malayalam",
+     "Kerala to Germany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMAN PADIKKAN",
+         "size": 90
+        },
+        {
+         "t": "ETHRA MAASAM?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മൻ ഭാഷ എ വൺ മുതൽ ബി ടു വരെ പഠിക്കാൻ എത്ര മാസം വേണം എന്ന് അറിയാമോ?",
+      "cap": "German language A1 thottu B2 vare padikkan ethra maasam venam ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "A1 & A2 (BASICS)",
+         "size": 110
+        },
+        {
+         "t": "3 TO 4 MONTHS",
+         "size": 90
+        },
+        {
+         "t": "Daily 2 hours padichal",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "എ വണ്ണും എ റ്റൂവും ബേസിക്സ് ആണ്. ദിവസവും രണ്ട് മണിക്കൂർ പഠിച്ചാൽ മൂന്ന് മുതൽ നാല് മാസം കൊണ്ട് തീർക്കാം.",
+      "cap": "A1-um A2-um basics aanu. Daily 2 hours padichal 3-4 months kondu theerkkam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "B1 LEVEL",
+         "size": 120
+        },
+        {
+         "t": "2 TO 3 MONTHS",
+         "size": 90
+        },
+        {
+         "t": "Ausbildung & Jobs-nu venam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അടുത്തത് ബി വൺ. ഇതാണ് പ്രധാനം. രണ്ട് മുതൽ മൂന്ന് മാസം വേണം. ഔസ്ബിൽഡുങ്, നഴ്സിങ് വിസയ്ക്ക് ഇത് വേണം.",
+      "cap": "Aduthathu B1. Ithukondu 2-3 months venam. Ausbildung, nursing visa-ykku ithu venam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT!",
+         "size": 70
+        },
+        {
+         "t": "B2 LEVEL (PRO)",
+         "size": 96
+        },
+        {
+         "t": "TOTAL 8-10 MONTHS!",
+         "size": 100
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റ് ആണ് ഏറ്റവും ഇമ്പോർട്ടന്റ്! ബി ടു എത്താൻ മൂന്ന് മാസം കൂടി. കൃത്യമായി പഠിച്ചാൽ ടോട്ടൽ എട്ട് മുതൽ പത്ത് മാസം!",
+      "cap": "Avasanathe point aanu ettavum important! B2 ethaan 3 months koodi. Total 8-10 months!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Ee roadmap marakkathirikka",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ ടൈംലൈൻ റോഡ്മാപ്പ് മറക്കാതിരിക്കാൻ ഇപ്പോൾ തന്നെ സേവ് ചെയ്യൂ! കേരള ടു ജർമ്മനി!",
+      "cap": "Ee timeline roadmap marakkathirikkan ippol thanne SAVE cheyyu! Kerala to Germany!"
+     }
+    ]
+   },
+   "youtube_id": "fo5A6ryy698"
   }
  ],
  "analysis": {
