@@ -1,209 +1,181 @@
 {
   "topics": [
     {
-      "key": "rockstar-gta-6-bonus-union",
-      "topic": "Rockstar Devs Rejected Union Over Fears of Losing GTA 6 Bonuses",
-      "niche": "gaming",
-      "why_trending": "Bloomberg and major gaming outlets reported that Rockstar employees voted against unionizing out of concern it would jeopardize their GTA 6 launch bonuses.",
-      "angle": "The wild behind-the-scenes dilemma where game developers turned down union representation specifically to protect their anticipated payout from the biggest entertainment release in history.",
+      "key": "geminid-meteor-shower-december-2026",
+      "topic": "The Geminid Meteor Shower and Sky Show Peaking in December",
+      "niche": "science",
+      "why_trending": "Trending on Google UK with over 200+ searches as skywatchers prepare for December celestial events.",
+      "angle": "Why December stargazers are getting a double celestial feature with the Geminid meteor shower alongside Mars and Venus lighting up the sky.",
       "facts": [
-        "Rockstar employees reportedly rejected a union organizing push.",
-        "Concerns and tensions centered on whether union votes could risk upcoming financial bonuses tied to the launch and sales of GTA 6.",
-        "Reporting by Bloomberg highlighted tensions between organizers and timing ahead of the game's release."
+        "The 2026 Geminid meteor shower is set to peak in December.",
+        "Venus is dazzling in the night sky while Mars is doubling in brightness alongside the shower."
       ],
       "sources": [
-        "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-        "https://massivelyop.com/2026/12/03/anti-union-propaganda-and-a-threat-to-bonuses-from-gta-6-sales-reportedly-quashed-rockstar-union-efforts/"
+        "https://www.space.com/stargaz",
+        "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "skibidi-toilet-83-part-3",
-      "topic": "Skibidi Toilet Drops Episode 83 Part 3 to Millions of Instant Views",
+      "key": "fortnite-infinite-stormbreaker-update",
+      "topic": "Fortnite Infinite Launches With Stormbreaker and Mid-Match Drops",
+      "niche": "gaming",
+      "why_trending": "Official launch trailer on YouTube Trending US with over 766,000 views in hours.",
+      "angle": "The huge mechanical overhaul in Fortnite Infinite that drops winning players straight into active matches with mythical weapons.",
+      "facts": [
+        "Fortnite launched its 'Infinite' update featuring Stormbreaker.",
+        "Winning a Battle Royale match allows players to start a 'Run' and drop directly into the middle of a live match."
+      ],
+      "sources": [],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-drink-the-entire-ocean",
+      "topic": "Roblox Players Try to Drink the Entire Ocean in Absurd Viral Game",
+      "niche": "roblox",
+      "why_trending": "Trending on YouTube Gaming US with over 127,000 views highlighting the latest bizarre simulator trend.",
+      "angle": "The sheer absurdity of Roblox simulators escalating to players casually consuming trillion-gallon bodies of water for fun.",
+      "facts": [
+        "A viral Roblox game requires players to progressively consume water until they can drink the entire ocean.",
+        "Gaming creators like Techys showcased the ridiculous upgrade path needed to swallow entire seas."
+      ],
+      "sources": [],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "barcelona-champions-league-playstations",
+      "topic": "Barcelona Players Pack PlayStations for Downtime on European Trip",
+      "niche": "sports",
+      "why_trending": "Trending on Google US with 500+ searches and reported by The New York Times Athletic.",
+      "angle": "How professional footballers pass time between massive Champions League fixtures by hauling gaming consoles across Europe.",
+      "facts": [
+        "Barcelona players packed PlayStations for downtime during their Champions League away trip.",
+        "Team members like Lamine Yamal balance elite European football schedules with competitive gaming."
+      ],
+      "sources": [
+        "https://www.nytimes.com/athletic/7836820/2026/12/05/barcelona-gta-champions-league-lamine-yamal/"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "gunner-stockton-georgia-quarterback",
+      "topic": "Gunner Stockton Steps Into the Spotlight as Georgia's Starting Quarterback",
+      "niche": "sports",
+      "why_trending": "Trending on Google US with over 2,000 searches ahead of the SEC Championship.",
+      "angle": "How backup quarterback Gunner Stockton stayed patient at Georgia and finally earned the starting role for college football's biggest stage.",
+      "facts": [
+        "Gunner Stockton has taken over as the starting quarterback for the Georgia Bulldogs.",
+        "ESPN and SEC Network profiled his long journey and persistence to become the 'Top Dawg'."
+      ],
+      "sources": [
+        "https://www.espn.com/video/clip/_/id/50693371/gunner-stockton-always-wanted-top-dawg",
+        "https://www.si.com/onsi/athlete-lifestyle/who-is-gunner-stockton-all-about-the-georgia-bulldogs-star-quarterback"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "overwatch-hudson-hero-trailer",
+      "topic": "Overwatch Reveals Detective Hero Hudson in 'Shot in the Dark'",
+      "niche": "gaming",
+      "why_trending": "Overwatch 2's new hero trailer surged to over 2 million views on YouTube Trending US.",
+      "angle": "The tragic backstory and neo-noir lore behind Hudson, the newest hero entering Overwatch.",
+      "facts": [
+        "PlayOverwatch released the 'Shot in the Dark' animated hero trailer introducing Hudson.",
+        "Hudson is a detective hero reflecting on the post-invasion fallout and the disappearance of his partner, Rigby."
+      ],
+      "sources": [],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "mrbeast-gta-pacifist-challenge",
+      "topic": "MrBeast Gaming Attempts to Play GTA Without Breaking Any Laws",
       "niche": "internet culture",
-      "why_trending": "The latest chapter in DaFuq!?Boom!'s viral series racked up over 5.8 million views within hours of dropping on YouTube.",
-      "angle": "How an absurd internet meme evolved into a full-scale cinematic war epic that still commands blockbuster-level viewership online.",
+      "why_trending": "YouTube Trending US with over 3.1 million views in under 24 hours.",
+      "angle": "What happens when you treat one of gaming's most chaotic open worlds as a strict law-abiding citizen simulator.",
       "facts": [
-        "Skibidi Toilet episode 83 (part 3) premiered on YouTube and swiftly gained over 5.8 million views.",
-        "The ongoing animated web series was originally created by animator DaFuq!?Boom!.",
-        "The episode credits collaborative production work involving animators like Strider, Virlance, and Fluid Script Studios."
+        "MrBeast Gaming released a video challenging players to play GTA without breaking a single legal code.",
+        "The video racked up over 3.1 million views as players attempted mundane and legal ways to make money in-game."
       ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-US-skibidi"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "overwatch-new-hero-hudson",
-      "topic": "Blizzard Reveals New Hero Hudson in 'Shot in the Dark' Animated Trailer",
-      "niche": "gaming",
-      "why_trending": "PlayOverwatch released an official animated hero trailer titled 'Shot in the Dark' for Hudson, quickly gaining nearly 2 million views.",
-      "angle": "The lore mystery introduced in Overwatch's stylish new hero reveal, exploring an Omnic detective searching for his missing partner.",
-      "facts": [
-        "PlayOverwatch unveiled the hero trailer 'Shot in the Dark' introducing Hudson.",
-        "The trailer generated over 1.8 million views shortly after release.",
-        "The narrative follows Hudson reflecting on the lingering fallout of the Null Sector invasion and searching for his missing partner, Rigby."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-US-Shot-in-the-Dark"
-      ],
+      "sources": [],
       "score": 8,
       "safe": true
     },
     {
-      "key": "marvels-wolverine-ps5-update",
-      "topic": "PlayStation Showcases Bone Claw Suit and Nightmare Trials for Marvel's Wolverine",
-      "niche": "gaming",
-      "why_trending": "PlayStation dropped a December 2026 update trailer for Marvel's Wolverine highlighting new suits and gameplay gauntlets.",
-      "angle": "A breakdown of the newly showcased Bone Claw animated suit and endless combat trials heading to the PS5 superhero title.",
-      "facts": [
-        "PlayStation published an official Game Update trailer for Marvel's Wolverine on PS5.",
-        "The update features a Bone Claw Animated suit for Logan.",
-        "New gameplay additions shown include Nightmare Trials and the Endless Gauntlet."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-US-Marvels-Wolverine"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "panic-carefully-sam-esmail-teaser",
-      "topic": "Julia Roberts and Daisy Ridley Star in Sam Esmail's 'Panic Carefully'",
-      "niche": "movies & tv",
-      "why_trending": "Warner Bros. released the official teaser trailer for Sam Esmail's upcoming thriller 'Panic Carefully', surpassing 2 million views.",
-      "angle": "Why mystery thriller fans are hyped for Sam Esmail's latest high-tension theatrical project featuring a star-studded ensemble.",
-      "facts": [
-        "Warner Bros. released the official teaser trailer for the movie 'Panic Carefully', slated for theaters on April 9, 2027.",
-        "The film is directed and written by Sam Esmail and stars Julia Roberts.",
-        "The cast also includes Daisy Ridley, Brian Tyree Henry, Aidan Gillen, and Domhnall Gleeson."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-US-Panic-Carefully"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "avengers-doomsday-sienna-spiro-soundtrack",
-      "topic": "Avengers: Doomsday Uses 'The End of the World' Cover for Official Soundtrack",
-      "niche": "music",
-      "why_trending": "Sienna Spiro's official music video covering Skeeter Davis' classic for the Avengers: Doomsday soundtrack passed 2 million views.",
-      "angle": "Why Marvel chose an eerie, melancholic 1960s ballad rendition to set the apocalyptic tone for Doctor Doom's upcoming MCU clash.",
-      "facts": [
-        "Sienna Spiro released an official music video covering Skeeter Davis' classic 'The End Of The World'.",
-        "The track is officially featured on the soundtrack for Marvel's upcoming film Avengers: Doomsday.",
-        "The music video reached over 2 million views on YouTube within days of upload."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-US-SIENNA-SPIRO"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "bill-belichick-2027-nfl-return",
-      "topic": "Multiple NFL Teams Contacting Bill Belichick for 2027 Return",
-      "niche": "sports",
-      "why_trending": "Google Trends spike in US searches following reports from NFL insiders that teams are actively inquiring about Belichick's return to the sideline.",
-      "angle": "The legendary coach who took time away from the sideline is suddenly the most sought-after head coaching target for the 2027 season.",
-      "facts": [
-        "NFL reports from Tom Pelissero indicate multiple teams have reached out regarding Bill Belichick's availability for a 2027 coaching return.",
-        "Bill Belichick previously ended his historic multi-decade tenure with the New England Patriots.",
-        "Searches for Belichick surged across sports news platforms following confirmation of franchise interest."
-      ],
-      "sources": [
-        "https://sports.yahoo.com/nfl/articles/report-bill-belichick-receiving-interest-141318058.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/pelissero-teams-contact-belichick-for-27-return"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "minecraft-final-life-episode-6",
-      "topic": "Grian Hits His Last Heart in Minecraft 'Final Life' Episode 6",
-      "niche": "gaming",
-      "why_trending": "Grian's Episode 6 of the hit Minecraft Life series titled 'MY FINAL LIFE!' gained over 1 million views in less than 24 hours.",
-      "angle": "The high-stakes survival series where one slip-up means permanent elimination, and the creator of the event is down to his final life.",
-      "facts": [
-        "Minecraft creator Grian released Episode 6 of the popular multiplayer survival series 'Final Life'.",
-        "The video gained over 1 million views in less than a day.",
-        "The series features prominent creators competing in a hardcore survival world with limited shared lives."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-US-Final-Life"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-snipe-for-animals",
-      "topic": "The Absurd Viral Roblox Game Where You Snipe Zoo Animals",
+      "key": "roblox-heat-knife-challenge",
+      "topic": "The +1 Heat Knife Meta Taking Over Roblox Simulators",
       "niche": "roblox",
-      "why_trending": "Trending gaming creator Foltyn drew nearly 1 million views playing 'Snipe for Animals', while game codes trended across gaming databases.",
-      "angle": "Roblox players abandoning traditional pet adoption simulators to pick up long-range sniper rifles just to capture cute digital critters.",
+      "why_trending": "Trending on YouTube Gaming US with over 349,000 views on CashBlox.",
+      "angle": "How an old 2016 YouTube trend of glowing 1000-degree knives reincarnated into an addictive Roblox progression game.",
       "facts": [
-        "A game titled 'Snipe for Animals' gained traction on Roblox and gaming guides like IGN.",
-        "YouTube gaming creator Foltyn uploaded gameplay of 'ROBLOX SNIPE FOR ANIMALS!' garnering over 960,000 views.",
-        "The gameplay premise revolves around players using sniper mechanics to target and collect various animal models."
+        "The Roblox game '+1 Heat a Knife' grants players stacking heat increments every second to melt through game barriers.",
+        "Content creator CashBlox gained over 340,000 views demonstrating the chaotic late-game overpowered blades."
       ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RzNKX1dwWFNSSG1DNnJWdUREdEpfeG9hVWt5QjhXNW9PcWJvclhJN0Q1NEpKdXYxQXVQS2EzWEt5dERSRUc3VG1uRUY1ZlZURmdDNnV0RHNUSG8waG9PYlpsS3FmX1BTU3lDWE1kYXBBcjc3dFV3Ukw3bUhJUlU?oc=5"
-      ],
+      "sources": [],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-raising-massive-family",
-      "topic": "Roblox Players Trying to Raise Unhinged 50-Person Virtual Families",
+      "key": "roblox-ragdoll-soccer-trend",
+      "topic": "Roblox Ragdoll Soccer Turns the Beautiful Game Into Pure Physics Chaos",
       "niche": "roblox",
-      "why_trending": "More Techy's video 'We RAISED The BIGGEST FAMILY In Roblox...' hit almost half a million views, tapping into the chaotic family-roleplay trend.",
-      "angle": "The hilarious agony of trying to act like a responsible parent in Roblox roleplay servers when your adopted 'kids' are pure chaos.",
+      "why_trending": "Trending on YouTube Gaming US with over 226,000 views on Techy Plays.",
+      "angle": "Why Roblox players are abandoning normal sports games to flop helplessly around a pitch in Ragdoll Soccer.",
       "facts": [
-        "Creator More Techy gained nearly 500,000 views attempting to build and raise the largest possible family in Roblox.",
-        "The trend involves taking in random players on roleplay servers and attempting to manage their chaotic demands and runaway antics.",
-        "Roleplay family dynamics remain among the most popular comedy genres on Roblox YouTube."
+        "Roblox Ragdoll Soccer strips out traditional controls and replaces them with unpredictable ragdoll physics.",
+        "Creators documented the hilarious difficulty of trying to play 'pro' soccer when characters collapse on every kick."
       ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-gaming-US-More-Techy"
-      ],
+      "sources": [],
       "score": 8,
       "safe": true
     },
     {
-      "key": "steve-sarkisian-conference-title-dilemma",
-      "topic": "Steve Sarkisian Challenges College Football Playoff Seeding Rules",
+      "key": "georgia-vs-texas-sec-clash",
+      "topic": "Texas vs. Georgia Showdown in the SEC Championship Game",
       "niche": "sports",
-      "why_trending": "Texas head coach Steve Sarkisian sparked nationwide debate by arguing teams shouldn't be penalized in playoff seeding for playing and losing conference title games.",
-      "angle": "The controversial College Football Playoff flaw where playing in an extra championship game might actually hurt a team's national championship hopes.",
+      "why_trending": "Trending on Google US and UK as fans prepare to watch the titanic conference title battle.",
+      "angle": "The stakes surrounding the SEC Championship game between Texas and Georgia and its massive implications on the College Football Playoff field.",
       "facts": [
-        "Texas Longhorns head coach Steve Sarkisian stated it would be wrong to penalize losers of conference championship games in CFP seeding.",
-        "His remarks questioned whether teams not playing in conference titles get an unfair advantage.",
-        "The statements sparked wide discussion across ESPN and college sports media as championship weekend arrived."
+        "Georgia and Texas are facing off in the 2026 SEC Championship game.",
+        "The conference title matchup carries critical seeding implications for the College Football Playoff selection committee."
       ],
       "sources": [
-        "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
-        "https://www.kxan.com/sports-general/horns-report/sarkisian-questions-impact-of-conference-championship-games-on-cfp-seeding/"
+        "https://www.hollywoodreporter.com/tv/tv-news/watch-texas-georgia-sec-championship-game-2026-free-streams-1236769292/",
+        "https://www.espn.com/college-football/story/_/page/gamedayfinal120426/live-cfp-takeaways"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "roblox-pinky-promise-trust-game",
-      "topic": "Why 'Pinky Promise' is The Most Dangerous Commitment in Roblox",
-      "niche": "roblox",
-      "why_trending": "Trending Roblox creator Techys accumulated hundreds of thousands of views showcasing the dramatic tension of 'ROBLOX PINKY PROMISE'.",
-      "angle": "How a simple childhood promise mechanic turns Roblox players into ruthless deceivers the moment actual stakes are involved.",
+      "key": "panic-carefully-teaser-trailer",
+      "topic": "Sam Esmail and Julia Roberts Team Up for Thriller 'Panic Carefully'",
+      "niche": "movies & tv",
+      "why_trending": "Teaser trailer pulled over 2.5 million views on Warner Bros YouTube channel within days.",
+      "angle": "Director Sam Esmail's signature paranoia meets an all-star ensemble in the first look at psychological thriller Panic Carefully.",
       "facts": [
-        "Techys uploaded 'ROBLOX PINKY PROMISE...', earning over 350,000 views on YouTube.",
-        "The game challenges players to forge alliances and swear pinky promises, testing who will break trust first.",
-        "Social-experiment and trust-based games are experiencing a comedy boom among Roblox multiplayer creators."
+        "Warner Bros released the official teaser trailer for the thriller 'Panic Carefully', directed and written by Sam Esmail.",
+        "The film stars Julia Roberts alongside Brian Tyree Henry, Daisy Ridley, and Domhnall Gleeson."
       ],
-      "sources": [
-        "https://www.youtube.com/watch?v=youtube-gaming-US-Techys"
+      "sources": [],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "roblox-underwater-mansion-flex",
+      "topic": "Spending a Million Robux on a Deep-Sea Luxury Estate",
+      "niche": "roblox",
+      "why_trending": "YouTube Gaming US hit with 173,000 views documenting high-roller mansion builds underwater.",
+      "angle": "The ridiculous extremes of luxury roleplay flexing as Roblox players build million-dollar underwater mansions.",
+      "facts": [
+        "A viral video by More Techy documented spending an in-game value of $986,457 to complete an underwater luxury mansion.",
+        "The build features extravagant sub-aquatic rooms, glass ceilings, and ultra-expensive underwater decorations."
       ],
+      "sources": [],
       "score": 7,
       "safe": true
     }
@@ -267,7 +239,8 @@
     "roblox-punch-the-butter-craze": "2026-12-05",
     "beyond-the-spider-verse-teaser-reveal": "2026-12-05",
     "rockstar-gta-6-bonus-union": "2026-12-05",
-    "roblox-snipe-for-animals": "2026-12-05"
+    "roblox-snipe-for-animals": "2026-12-05",
+    "geminid-meteor-shower-december-2026": "2026-12-05"
   },
   "videos": [
     {
@@ -407,7 +380,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796494070.4892113
+      "stats_at": 1796505247.738236
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -471,7 +444,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796494070.4892144
+      "stats_at": 1796505247.7382386
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -545,7 +518,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796494070.4892168,
+      "stats_at": 1796505247.7382398,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -626,7 +599,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796494070.489218,
+      "stats_at": 1796505247.7382407,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -726,7 +699,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796494070.4892192,
+      "stats_at": 1796505247.7382421,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -823,7 +796,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796494070.48922,
+      "stats_at": 1796505247.7382433,
       "tt_views": 0
     },
     {
@@ -917,7 +890,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796494070.4892209,
+      "stats_at": 1796505247.7382443,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1010,7 +983,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796494070.4892228,
+      "stats_at": 1796505247.7382457,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1112,7 +1085,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796494070.4892237,
+      "stats_at": 1796505247.7382464,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1207,7 +1180,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796494070.4892244,
+      "stats_at": 1796505247.7382474,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1327,7 +1300,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796494070.489226,
+      "stats_at": 1796505247.738248,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1426,7 +1399,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796494070.489227,
+      "stats_at": 1796505247.7382498,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1531,7 +1504,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796494070.4892282,
+      "stats_at": 1796505247.738251,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1635,7 +1608,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796494070.4892292,
+      "stats_at": 1796505247.7382517,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1732,7 +1705,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796494070.48923,
+      "stats_at": 1796505247.7382526,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1830,7 +1803,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796494070.4892309,
+      "stats_at": 1796505247.7382536,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1932,7 +1905,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796494070.4892318,
+      "stats_at": 1796505247.7382545,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2030,7 +2003,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796494070.4892328,
+      "stats_at": 1796505247.738256,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2128,7 +2101,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796494070.489234,
+      "stats_at": 1796505247.7382572,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2226,11 +2199,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 529,
+        "views": 530,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796494070.489235,
+      "stats_at": 1796505247.738258,
       "ig_views": 150,
       "tt_views": 95
     },
@@ -2322,11 +2295,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQWaL3sCuz/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712923961952062759",
       "stats": {
-        "views": 388,
+        "views": 390,
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796494070.4892356,
+      "stats_at": 1796505247.7382588,
       "ig_views": 142,
       "tt_views": 81
     },
@@ -2425,7 +2398,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796494070.4892366,
+      "stats_at": 1796505247.73826,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2520,11 +2493,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 6989,
+        "views": 6992,
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796494070.4892375,
+      "stats_at": 1796505247.7382612,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2623,7 +2596,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796494070.4892385,
+      "stats_at": 1796505247.7382622,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2721,7 +2694,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796494070.4892392,
+      "stats_at": 1796505247.7382634,
       "ig_views": 133,
       "tt_views": 143
     },
@@ -2823,7 +2796,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796494070.4892402,
+      "stats_at": 1796505247.738264,
       "ig_views": 172,
       "tt_views": 192
     },
@@ -2921,7 +2894,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796494070.4892416,
+      "stats_at": 1796505247.738265,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3017,7 +2990,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796494070.4892428,
+      "stats_at": 1796505247.7382658,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3110,11 +3083,11 @@
       "posted_at": 1796162656.0874076,
       "posted_day": "2026-12-01",
       "stats": {
-        "views": 288,
+        "views": 292,
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796494070.4892445,
+      "stats_at": 1796505247.738267,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3452,7 +3425,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796494070.489246,
+      "stats_at": 1796505247.7382681,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3633,7 +3606,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796494070.4892476,
+      "stats_at": 1796505247.7382693,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3725,11 +3698,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 667,
+        "views": 668,
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796494070.4892485,
+      "stats_at": 1796505247.7382703,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3824,11 +3797,11 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 506,
+        "views": 513,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796494070.4892497,
+      "stats_at": 1796505247.7382712,
       "ig_views": 148,
       "tt_views": 309
     },
@@ -3927,7 +3900,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796494070.4892511,
+      "stats_at": 1796505247.7382724,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4034,7 +4007,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796494070.4892523,
+      "stats_at": 1796505247.7382739,
       "ig_views": 110,
       "tt_views": 0
     },
@@ -4131,7 +4104,7 @@
         "likes": 14,
         "comments": 1
       },
-      "stats_at": 1796494070.489254,
+      "stats_at": 1796505247.738275,
       "ig_views": 160,
       "tt_views": 0
     },
@@ -4227,7 +4200,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796494070.489255,
+      "stats_at": 1796505247.7382767,
       "ig_views": 2,
       "tt_views": 0
     },
@@ -4315,11 +4288,11 @@
       "posted_at": 1796408900.0238957,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 895,
+        "views": 904,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796494070.4892557,
+      "stats_at": 1796505247.7382774,
       "ig_views": 107,
       "tt_views": 173
     },
@@ -4408,11 +4381,11 @@
       "posted_at": 1796419347.178211,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 885,
+        "views": 891,
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796494070.4892566,
+      "stats_at": 1796505247.7382782,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4503,11 +4476,11 @@
       "posted_at": 1796462629.6905503,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 997,
+        "views": 1009,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796494070.4892578,
+      "stats_at": 1796505247.738279,
       "ig_views": 144,
       "tt_views": 0
     },
@@ -4599,11 +4572,11 @@
       "posted_at": 1796473229.3332884,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 914,
+        "views": 940,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796494070.489259,
+      "stats_at": 1796505247.7382796,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4698,11 +4671,11 @@
       "posted_at": 1796483899.9941795,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 717,
+        "views": 900,
         "likes": 14,
         "comments": 1
       },
-      "stats_at": 1796494070.48926
+      "stats_at": 1796505247.7382812
     },
     {
       "id": "20261205-160826-rockstar-gta-6-bonus-union",
@@ -4791,7 +4764,13 @@
       "instagram_url": "https://www.instagram.com/reel/Dgk5HuPz40Y/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715884439083011367",
       "posted_at": 1796494396.9790015,
-      "posted_day": "2026-12-05"
+      "posted_day": "2026-12-05",
+      "stats": {
+        "views": 708,
+        "likes": 12,
+        "comments": 1
+      },
+      "stats_at": 1796505247.738282
     },
     {
       "id": "20261205-190750-roblox-snipe-for-animals",
@@ -4799,7 +4778,7 @@
       "niche": "roblox",
       "seconds": 19,
       "file": "clipping/trends/videos/20261205-190750-roblox-snipe-for-animals/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796494249.9229379,
       "script": {
         "title": "Roblox Snipe For Animals Changed Pet Games Forever",
@@ -4870,22 +4849,112 @@
       "woop_media": {
         "198156386503229440": "202849345853194240"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/202849345853194240/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202849345853194240/original",
+      "url": "https://youtube.com/shorts/yhqeb8QyLyQ",
+      "woop_posts": {
+        "instagram": "202896256677183488",
+        "tiktok": "202896427465048064"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DglOcTfsi45/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715932408943529255",
+      "posted_at": 1796505568.8765159,
+      "posted_day": "2026-12-05"
+    },
+    {
+      "id": "20261205-221408-geminid-meteor-shower-december",
+      "topic": "The Geminid Meteor Shower and Sky Show Peaking in December",
+      "niche": "science",
+      "seconds": 24,
+      "file": "clipping/trends/videos/20261205-221408-geminid-meteor-shower-december/short.mp4",
+      "status": "ready",
+      "made_at": 1796505431.7278352,
+      "script": {
+        "title": "Geminid Meteor Shower Sky Show Is Hiding Something Wild",
+        "hook_text": "December Sky Is Doing This",
+        "narration": "Skywatchers are preparing for major December celestial events, and the night sky is putting on a show. The 2026 Geminid meteor shower is set to peak this month. At the same time, Venus is dazzling in the night sky while Mars is doubling in brightness alongside the shower. With over two hundred searches trending on Google UK, watching these celestial sights explains why...",
+        "image_queries": [
+          "Geminid meteor shower night sky",
+          "Planet Mars in night sky",
+          "Planet Venus night sky",
+          "Amateur astronomy telescope stargazing"
+        ],
+        "description": "The Geminid meteor shower is peaking alongside an extraordinary planetary display this December.\nVenus is dazzling in the sky while Mars doubles in brightness, creating an unprecedented celestial double feature.",
+        "keywords": [
+          "Geminid meteor shower",
+          "Geminid meteor shower December",
+          "Mars doubling in brightness",
+          "Venus and Mars December sky",
+          "December stargazing celestial events"
+        ],
+        "tags": [
+          "Geminid meteor shower",
+          "Geminids December",
+          "Mars brightness",
+          "Venus night sky",
+          "stargazing December",
+          "meteor shower",
+          "astronomy news",
+          "celestial events",
+          "night sky guide",
+          "space science",
+          "skywatchers",
+          "shooting stars"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#Geminids",
+          "#MeteorShower"
+        ],
+        "ig_keywords": [
+          "Geminid meteor shower",
+          "December stargazing",
+          "astronomy night sky",
+          "Mars brightness"
+        ],
+        "ig_hashtags": [
+          "#geminidsmeteorshower",
+          "#decembersky",
+          "#nightskywatching",
+          "#stargazinguk",
+          "#astronomylover"
+        ],
+        "tiktok_hashtags": [
+          "#geminids",
+          "#meteorshower",
+          "#stargazing",
+          "#astronomy",
+          "#spacetok"
+        ],
+        "first_comment": "Are you watching the meteor shower or the glowing planets this week?"
+      },
+      "credits": [
+        "ESO/G. Lombardi (CC BY 4.0) https://commons.wikimedia.org/wiki/File:It%C2%B4s_Raining_Stars_%E2%80%94_a_video_podcast_celebrating_the_Geminid_meteor_shower.jpg",
+        "NOIRLab/NSF/AURA/ P. Horálek (Institute of Physics in Opava) (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Night_Sky_from_Hawai%E2%80%98i_and_Chile_(iotw2225c).jpg",
+        "Ilan Shimony (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Amateur_astronomy_in_israel.jpg"
+      ],
+      "sources": [
+        "https://www.space.com/stargaz",
+        "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o"
+      ],
+      "woop_media": {
+        "198156386503229440": "202896245109293056"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202896245109293056/original"
     }
   ],
-  "scanned_at": 1796483303.713665,
+  "scanned_at": 1796505247.1111238,
   "channel_stats": {
     "subscribers": 11,
-    "views": 26793,
-    "videos": 44,
-    "at": 1796494070.5944948
+    "views": 28700,
+    "videos": 46,
+    "at": 1796505247.8359962
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
-    "#theapothecarydiaries"
+    "#wrapped"
   ],
-  "tiktok_tags_at": 1796483230.328548,
+  "tiktok_tags_at": 1796505163.233789,
   "tune": {
     "at": 1796483305.1654131,
     "platforms": {
@@ -4938,26 +5007,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796494255.167588,
+      "at": 1796505437.0555606,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796494255.1675909
+      "last_ok": 1796505437.0555634
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796494295.7294502,
+      "at": 1796505477.7715333,
       "ok": true,
-      "last_ok": 1796494295.729451,
+      "last_ok": 1796505477.7715344,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796494396.9756994,
+      "at": 1796505568.8717747,
       "ok": true,
-      "last_ok": 1796494396.9757001,
+      "last_ok": 1796505568.8717756,
       "error": "",
       "fix": ""
     }
@@ -4978,7 +5047,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796494250.8814433,
+    "at": 1796505432.4575033,
     "did": []
   },
   "growth": {
