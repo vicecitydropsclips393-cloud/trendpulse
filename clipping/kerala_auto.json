@@ -2072,6 +2072,133 @@
     ]
    },
    "youtube_id": "1f1tahf4ogI"
+  },
+  {
+   "id": "20261205-083042",
+   "status": "scheduled",
+   "made_at": 1796455842.170002,
+   "topic": "Cost of studying in Germany hidden expenses and blocked account",
+   "title": "Free tuition pakshe ₹26 Lakh bill! 💸 Study in Germany Hidden Cost #shorts",
+   "script": {
+    "topic": "Cost of studying in Germany hidden expenses and blocked account",
+    "title": "Free tuition pakshe ₹26 Lakh bill! 💸 Study in Germany Hidden Cost #shorts",
+    "desc": "Free padipu ennu kettal mathram pora! Germany padanathinu pokum munpu ee hidden expenses ariyuka. Kerala to Germany guide.",
+    "tags": [
+     "Germany",
+     "StudyInGermany",
+     "Malayalam",
+     "GermanyMalayalam",
+     "StudentVisa",
+     "KeralaToGermany",
+     "Shorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "FREE PADISEU!",
+         "size": 110
+        },
+        {
+         "t": "PAKSHE ₹26 LAKH?",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠനം സൗജന്യമാണ് എന്ന് കേട്ടോ? പakshe ഇരുപത്തിയാറു ലക്ഷം രൂപ വരുന്ന രഹസ്യ ചിലവുകൾ അറിയാമോ?",
+      "cap": "Free tuition ennu kettitundo? Pakshe ₹26 Lakh varunna hidden costs ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 110
+        },
+        {
+         "t": "Living cost-nu venam",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ബ്ലോക്ക്ഡ് അക്കൗണ്ട്. ജീവിക്കാൻ ലക്ഷങ്ങൾ മുന്നേ കെട്ടിവെക്കണം.",
+      "cap": "Onnu: Blocked account. Jeevithaseluvukalukku lakhs munnkooti kettanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "SEMESTER FEE",
+         "size": 110
+        },
+        {
+         "t": "Public transport undu",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "രണ്ട്: സെമസ്റ്റർ ഫീസ്. ട്യൂഷൻ ഫ്രീ ആണെങ്കിലും യൂണിവേഴ്സിറ്റി ഫീസ് ഓരോ സെമസ്റ്ററിലും അടക്കണം.",
+      "cap": "Randu: Semester fee. Tuition free aanengilum university fees undu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "HEALTH INSURANCE",
+         "size": 110
+        },
+        {
+         "t": "Maasam maasam venam",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: ഹെൽത്ത് ഇൻഷുറൻസ്. മാസാവസാനം നല്ലൊരു തുക ഇതിനായി പോകും. അവാസനത്തെ പോയിന്റ് ആണ് ഏറ്റവും ഇമ്പോർട്ടന്റ്.",
+      "cap": "Moonnu: Health insurance. Maasam maasam ithinu varum. Avasanathe point aanu important!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Study plan ulla friend-nu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി പോകാൻ പ്ലാൻ ചെയ്യുന്ന കൂട്ടുകാർക്ക് ഷെയർ ചെയ്തു കൊടുക്കൂ.",
+      "cap": "SAVE CHEYYU – Study in Germany plan ulla friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "_gyTKyAtp4U"
   }
  ],
  "analysis": {
