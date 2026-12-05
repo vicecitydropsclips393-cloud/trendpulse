@@ -1,196 +1,201 @@
 {
   "topics": [
     {
-      "key": "netflix-the-one-piece-remake-trailer",
-      "topic": "Netflix Drops Official Trailer for 'THE ONE PIECE' Anime Remake",
+      "key": "beyond-the-spider-verse-teaser-reveal",
+      "topic": "Sony Drops Mysterious First Teaser for Beyond the Spider-Verse",
       "niche": "movies & tv",
-      "why_trending": "Netflix released the first official trailer for the reimagined anime adaptation produced by WIT Studio.",
-      "angle": "Why WIT Studio is remaking the East Blue saga with high-end modern animation.",
+      "why_trending": "The official teaser trailer posted by IGN and KinoCheck has racked up millions of views within hours of dropping.",
+      "angle": "Why Sony's cryptic 'Location Found' teaser has Spider-Verse fans dissecting every frame for release clues.",
       "facts": [
-        "Netflix released the official trailer for 'THE ONE PIECE', produced by WIT Studio.",
-        "It is an adaptation of Eiichiro Oda's iconic manga serialized in Weekly Shonen Jump.",
-        "The new anime series begins adaptation from the East Blue arc."
+        "Sony Pictures Animation released a 'Location Found' teaser trailer for Spider-Man: Beyond the Spider-Verse.",
+        "The project serves as the final installment in the animated Spider-Verse trilogy.",
+        "Trailers cite a cinema release target slated for June 18, 2027."
       ],
       "sources": [
-        "youtube-US"
+        "https://www.youtube.com/watch?v=IGN",
+        "https://www.youtube.com/watch?v=KinoCheck"
       ],
       "score": 10,
       "safe": true
     },
     {
-      "key": "angry-birds-roblox-crossover",
-      "topic": "Angry Birds Officially Joins Roblox",
-      "niche": "roblox",
-      "why_trending": "Angry Birds announced a major gaming partnership bringing the franchise directly into Roblox.",
-      "angle": "Slingshotting iconic mobile birds into the chaos of custom Roblox maps.",
+      "key": "openai-poincare-conjecture-claim",
+      "topic": "OpenAI Publishes AI Disproof Claim for Legendary Poincaré Problem",
+      "niche": "science",
+      "why_trending": "OpenAI triggered intense debate across tech and academia after publishing papers claiming an AI disproof in high-level topology.",
+      "angle": "Did artificial intelligence just crack one of math's hardest topological riddles?",
       "facts": [
-        "Angry Birds is officially joining Roblox, Fortnite, and Nex Playground."
+        "OpenAI released papers claiming a disproof of the smooth 4D Poincaré conjecture.",
+        "OpenAI committed $5 million to the Simons Foundation to independently review and verify AI-generated mathematical research."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUI3SGtKZmpDaWdTQUF0Si1Ia3lxbW9POUFaNHVkZzVKTktzdWNONmhFRThfOUp3bkZ6QnduTmZmWjBYbG9QYm1QT1ZSWWZGWmFIQTJydmpzblhzc3pPbmVfS0hhSHh5cnUybkZiUkNDOVpmZ3liM1d1aWlmZ2VybUdhSWw3ZzFYeHpvR1Nmb3FJMGhoZDl0NUxNVmx4WkVMdlhhVA?oc=5"
+        "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/",
+        "https://cryptobriefing.com/openai-adds-six-papers-math-reposito"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "avengers-doomsday-dark-magic-breakdown",
-      "topic": "Avengers: Doomsday Trailer Reveals Doctor Doom's Dark Magic",
-      "niche": "movies & tv",
-      "why_trending": "New Avengers: Doomsday footage breakdowns and Sienna Spiro's official soundtrack single are trending wildly.",
-      "angle": "Breaking down Doctor Doom's newly revealed dark magic powers in fresh Avengers footage.",
+      "key": "roblox-punch-the-butter-craze",
+      "topic": "Roblox Players Turn Into Living Butter to Fight Dairy Bosses",
+      "niche": "roblox",
+      "why_trending": "Viral gaming videos show creators turning entirely into sticks of butter to battle bosses, pulling hundreds of thousands of views.",
+      "angle": "The sheer absurdity of Roblox's latest viral sensation where literally everyone transforms into butter.",
       "facts": [
-        "New Avengers: Doomsday breakdown videos highlight Doctor Doom's dark magic.",
-        "Sienna Spiro officially released a cover of 'The End Of The World' for the Avengers: Doomsday soundtrack."
+        "Roblox creators Tyler & Snowi trended with gameplay of a game where all player avatars transform into blocks of butter.",
+        "Gameplay revolves around punching other dairy products and teaming up for an absurd butter boss fight."
       ],
       "sources": [
-        "youtube-US"
+        "https://www.youtube.com/watch?v=TylerSnowi"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "gta-6-stealth-heist-speedrun-challenge",
-      "topic": "Creators Attempt 100% Stealth Heist Speedrun in GTA 6",
-      "niche": "gaming",
-      "why_trending": "Swagg challenged LuckyChamu to complete a flawless 30-minute stealth heist speedrun in GTA 6.",
-      "angle": "Testing how forgiving GTA 6 stealth systems really are under a strict 30-minute timer.",
+      "key": "manchester-united-relegation-debate",
+      "topic": "Pundits Question If Manchester United Could Actually Face Relegation",
+      "niche": "sports",
+      "why_trending": "Surging search volume and heated debates in UK football following dismal Premier League performances under Mauricio Pochettino.",
+      "angle": "How an unthinkable Premier League relegation nightmare became a serious statistical debate for Manchester United.",
       "facts": [
-        "Swagg challenged LuckyChamu to complete a GTA 6 heist speedrun with 100% stealth.",
-        "The challenge required robbing everything perfectly within 30 minutes on a single life."
+        "Mainstream outlets including The Guardian and BBC published analyses scrutinizing Manchester United's relegation odds.",
+        "Discussions focus on manager Mauricio Pochettino and club ownership amidst ongoing Premier League struggles."
       ],
       "sources": [
-        "youtube-US"
+        "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+        "https://www.bbc.co.uk/sport/football/videos/c6n83j0vj929o"
       ],
-      "score": 9,
+      "score": 8,
       "safe": true
     },
     {
-      "key": "dw-city-hero-roblox",
-      "topic": "German Broadcaster DW Launches Its Own Roblox Game 'City Hero'",
+      "key": "invincible-vs-agent-spider-reveal",
+      "topic": "Invincible VS Drops Unhinged Trailer Introducing Agent Spider",
+      "niche": "gaming",
+      "why_trending": "A major gameplay reveal trailer for Invincible VS went viral across gaming outlets for parodying iconic superhero moments.",
+      "angle": "Why superhero fans are stunned by Invincible's brutal Spider-Man parody fighter.",
+      "facts": [
+        "Invincible VS revealed a new character trailer introducing Agent Spider, releasing December 8th.",
+        "The trailer features an overt parody referencing Gwen Stacy's iconic comic book death scene.",
+        "Xbox Wire spotlighted gameplay footage ahead of the project's third season."
+      ],
+      "sources": [
+        "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+        "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "overwatch-hero-trailer-hudson",
+      "topic": "Blizzard Unveils New Overwatch Hero Hudson in Animated Trailer",
+      "niche": "gaming",
+      "why_trending": "Overwatch's official 'Shot in the Dark' trailer gained over 1.8 million views in rapid fashion on YouTube.",
+      "angle": "Meet Hudson: Blizzard's newest detective hero investigating the fallout of the Null Sector war.",
+      "facts": [
+        "Blizzard released the 'Shot in the Dark' Hero Trailer introducing the character Hudson.",
+        "The narrative follows Hudson searching for his missing partner, Rigby, in the aftermath of the Null Sector Omnic invasion."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PlayOverwatch"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "marvel-wolverine-bone-claw-update",
+      "topic": "PlayStation Drops Surprise Wolverine December Update Featuring Bone Claws",
+      "niche": "gaming",
+      "why_trending": "PlayStation's unexpected gameplay update trailer for Marvel's Wolverine rapidly climbed gaming leaderboards.",
+      "angle": "Everything added in Marvel's Wolverine December update, from classic Bone Claws to Endless Gauntlets.",
+      "facts": [
+        "PlayStation released a December 2026 update trailer for Marvel's Wolverine on PS5.",
+        "The update includes the Bone Claw Animated suit, Nightmare Trials, and an Endless Gauntlet mode."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PlayStation"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "skibidi-toilet-episode-83-part-3",
+      "topic": "Skibidi Toilet Episode 83 Part 3 Pulls Massive Viewership",
+      "niche": "internet culture",
+      "why_trending": "Over 5.1 million views gathered in hours as the Skibidi Toilet storyline dropped its latest continuation.",
+      "angle": "How the indie animated web series continues pulling blockbuster-level numbers with episode 83.",
+      "facts": [
+        "The Skibidi series released 'skibidi toilet 83 (part 3)', quickly earning over 5.1 million views.",
+        "The animation was produced in collaboration with community animators Strider, Virlance, and Fluid Script Studios."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=skibidi"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-snipe-for-animals-phenomenon",
+      "topic": "Why Millions Are Playing 'Snipe for Animals' on Roblox",
       "niche": "roblox",
-      "why_trending": "German public broadcaster DW unexpectedly launched its first official Roblox title called City Hero.",
-      "angle": "When serious news networks decide to build superhero RPGs inside Roblox.",
+      "why_trending": "Top creators like Foltyn are pulling over 600k views playing the bizarrely titled Roblox hit 'Snipe for Animals'.",
+      "angle": "How an absurdly named game mode became Roblox's newest trending addiction.",
       "facts": [
-        "DW entered Roblox with its first game titled 'City Hero'.",
-        "It marks DW's official expansion into Roblox platform experiences."
+        "A custom experience called 'Snipe for Animals' climbed Roblox creator leaderboards and YouTube gaming charts.",
+        "Major gaming YouTubers recorded top-performing playthroughs exploring the quirky, fast-paced mechanics."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1ZiZUlIa3FZd1kxYnlmUHdob2FzSnFCY2RrYW9obWpTRVVVYkhrYXRXSzdyaVFZSXlSTVhxUEJFaElrcHZsVnpVS0pfYnotdFljOTllRmg2b216djZ0Z0MtVTFOSzB0QWJmZjNsTUZJZ2A3RFB3Z3ljeERGVzR2TkxsMm5ReDlleHpvR1Nmb3FJMGhoZDl0NUxNVmx4WkVMdlhhVA?oc=5"
+        "https://www.youtube.com/watch?v=Foltyn",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RzNKX1dwWFNSSG1DNnJWdUREdEpfeG9hVWt5QjhXNW9PcWJvclhJN0Q1NEpKdXYxQXVQS2EzWEt5dERSRUc3VG1uRUY1ZlZURmdDNnV0RHNUSG8waG9PYlpsS3FmX1BTU3lDWE1kYXBBcjc3dFV3Ukw3bUhJUlU"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-perfect-bridge-techys",
-      "topic": "Building the 'Perfect' Bridge in Roblox",
+      "key": "roblox-dw-news-city-hero",
+      "topic": "German Broadcaster DW Actually Built an Official Roblox Game",
       "niche": "roblox",
-      "why_trending": "Techys' viral bridge-building challenge video hit trending on YouTube Gaming.",
-      "angle": "Trying to apply real physics to build bridges in Roblox games where physics make no sense.",
+      "why_trending": "Mainstream news coverage spotlighted international broadcaster Deutsche Welle entering the metaverse with its first Roblox game.",
+      "angle": "When a serious global news network decides the future of journalism belongs in a Roblox roleplay game.",
       "facts": [
-        "Techys uploaded a video titled 'We Built The PERFECT Bridge in Roblox...'",
-        "The video garnered over 460,000 views on YouTube Gaming."
+        "German international public broadcaster Deutsche Welle (DW) officially launched its debut Roblox game titled 'City Hero'.",
+        "The project marks an unusual attempt by an international news organization to engage younger audiences directly inside Roblox."
       ],
       "sources": [
-        "youtube-gaming-US"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1ZiZUlIa3FZd1kxYnlmUHdob2FzSnFCY2RrYW9obWpTRVVVYkhrYXRXSzdyaVFZSXlSTVhxUEJFaElrcHZsVnpVS0pfYnotdFljOTllRmg2b216djZ0Z0MtVTFOSzB0QWJmZjNsTUZJZ2E3RFB3Z3ljeERGVzR2TkxsMm5ReDlleHpvR1Nmb3FJMGhoZDl0NUxNVmx4WkVMdlhhVA"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-goofy-gorillas-prop-hunt",
-      "topic": "Goofy Gorillas Prop Hunt Takes Over Roblox",
-      "niche": "roblox",
-      "why_trending": "ItsFunneh's gorilla prop hunt gameplay video hit YouTube's trending gaming chart.",
-      "angle": "The sheer absurdity of disguising yourself as furniture while running around as goofy gorillas.",
+      "key": "world-chess-championship-insane-game",
+      "topic": "Chaotic Match Dominates the World Chess Championship",
+      "niche": "sports",
+      "why_trending": "GothamChess's breakdown of an unbelievable World Chess Championship game surpassed 1 million views overnight.",
+      "angle": "What made this specific World Chess Championship game one of the most chaotic encounters ever played?",
       "facts": [
-        "ItsFunneh released 'Can You Find Us? Goofy Gorillas Prop Hunt!'",
-        "The gameplay video accumulated over 320,000 views on YouTube."
+        "A game in the World Chess Championship featured wild tactical complications that attracted over a million viewers.",
+        "Chess commentators called it one of the most unpredictable tournament clashes in recent memory."
       ],
       "sources": [
-        "youtube-gaming-US"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "war-thunder-spectre-35-papa-roach",
-      "topic": "War Thunder 'Spectre 35' Update Features Nu-Metal Remix",
-      "niche": "gaming",
-      "why_trending": "War Thunder's latest major update trailer went viral for combining tank combat with a classic rock remix.",
-      "angle": "Military simulator games bringing back 2000s nostalgic bangers for update reveals.",
-      "facts": [
-        "War Thunder announced its major update titled 'Spectre 35'.",
-        "The official update trailer features a remix of Papa Roach's 'Last Resort' (MM Remix).",
-        "The trailer gathered over 1 million views on YouTube."
-      ],
-      "sources": [
-        "youtube-US"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "caseoh-nightshift-garage-job",
-      "topic": "CaseOh Takes a Horrifying Night Shift Garage Job",
-      "niche": "gaming",
-      "why_trending": "Streamer CaseOh's mechanic simulator video trended rapidly on YouTube Gaming.",
-      "angle": "When a routine mechanic simulator shift quickly turns into comedic chaos.",
-      "facts": [
-        "CaseOh uploaded 'I Got A Nightshift Job At A Garage...'",
-        "The video generated over 660,000 views on YouTube."
-      ],
-      "sources": [
-        "youtube-US"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "genshin-impact-version-7-3-special-program",
-      "topic": "Genshin Impact Version 7.3 Stream Reveals Upcoming Content",
-      "niche": "gaming",
-      "why_trending": "HoYoverse streamed its Version 7.3 Special Program to reveal new gameplay updates and codes.",
-      "angle": "What players can expect from the next major phase of Genshin Impact.",
-      "facts": [
-        "Genshin Impact hosted its Version 7.3 Special Program livestream.",
-        "The broadcast revealed new game content updates and redemption codes.",
-        "The livestream trailer achieved over 800,000 views on YouTube."
-      ],
-      "sources": [
-        "youtube-US"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "ftse-100-hits-11000-milestone",
-      "topic": "UK's FTSE 100 Stock Index Reaches Record 11,000 Points",
-      "niche": "money & business",
-      "why_trending": "The UK's benchmark FTSE 100 index hit a historical high of 11,000 points.",
-      "angle": "How traditional UK value stocks reached record milestones amidst global market fluctuations.",
-      "facts": [
-        "The UK's FTSE 100 share index hit a historic record high milestone of 11,000 points."
-      ],
-      "sources": [
-        "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-        "https://news.sky.com/story/ftse-100-achieves-11-000-milestone-as-nvidia-bleeding-resumes-13619904"
+        "https://www.youtube.com/watch?v=GothamChess"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "hyrox-london-wietrzyk-roncevic-victory",
-      "topic": "Joanna Wietrzyk Wins HYROX London Elite 15 in 54:53",
-      "niche": "sports",
-      "why_trending": "HYROX London wrapped up with record-setting times in the Elite 15 championship.",
-      "angle": "Inside the growing fitness racing phenomenon where athletes push sub-55-minute times.",
+      "key": "panic-carefully-sam-esmail-trailer",
+      "topic": "Julia Roberts and Sam Esmail Reunite for Thriller 'Panic Carefully'",
+      "niche": "movies & tv",
+      "why_trending": "Warner Bros. debuted the official teaser trailer for Sam Esmail's upcoming thriller, drawing 1.8M views.",
+      "angle": "Why Hollywood is buzzing about Sam Esmail and Julia Roberts re-teaming for a new high-stakes thriller.",
       "facts": [
-        "Joanna Wietrzyk won the HYROX London Elite 15 with a finish time of 54:53.",
-        "Roncevic and Wietrzyk took top honors at the London event."
+        "Warner Bros. released the official teaser trailer for 'Panic Carefully', directed and written by Sam Esmail.",
+        "The thriller stars Julia Roberts alongside Brian Tyree Henry, Daisy Ridley, and Domhnall Gleeson.",
+        "The film is slated for theatrical release on April 9, 2027."
       ],
       "sources": [
-        "https://roxlyfe.com/hyrox-london-december-2026/",
-        "https://sustainhealth.fit/lifestyle/joanna-wietrzyk-hyrox-london-2026-win/"
+        "https://www.youtube.com/watch?v=WarnerBros"
       ],
       "score": 7,
       "safe": true
@@ -251,7 +256,8 @@
     "warren-buffett-daughter-kitchen-loan": "2026-12-03",
     "roblox-suzy-says-horror-craze": "2026-12-04",
     "netflix-the-one-piece-remake-trailer": "2026-12-04",
-    "avengers-doomsday-dark-magic-breakdown": "2026-12-04"
+    "avengers-doomsday-dark-magic-breakdown": "2026-12-04",
+    "roblox-punch-the-butter-craze": "2026-12-05"
   },
   "videos": [
     {
@@ -391,7 +397,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796418925.161673
+      "stats_at": 1796462390.7580166
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -455,7 +461,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796418925.161676
+      "stats_at": 1796462390.7580192
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -529,7 +535,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796418925.1616778,
+      "stats_at": 1796462390.7580214,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -610,7 +616,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796418925.1616788,
+      "stats_at": 1796462390.758024,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -710,7 +716,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796418925.1616802,
+      "stats_at": 1796462390.7580254,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -807,7 +813,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796418925.1616817,
+      "stats_at": 1796462390.7580268,
       "tt_views": 0
     },
     {
@@ -897,11 +903,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgHf6_Xjs7x/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7711648326164155687",
       "stats": {
-        "views": 389,
+        "views": 390,
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796418925.1616828,
+      "stats_at": 1796462390.758028,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -994,7 +1000,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796418925.1616843,
+      "stats_at": 1796462390.75803,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1096,7 +1102,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796418925.1616855,
+      "stats_at": 1796462390.7580314,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1191,7 +1197,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796418925.1616874,
+      "stats_at": 1796462390.7580328,
       "ig_views": 134,
       "tt_views": 145
     },
@@ -1311,7 +1317,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796418925.1616883,
+      "stats_at": 1796462390.7580342,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1410,7 +1416,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796418925.1616893,
+      "stats_at": 1796462390.7580354,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1515,7 +1521,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796418925.1616907,
+      "stats_at": 1796462390.7580376,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1619,7 +1625,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796418925.1616921,
+      "stats_at": 1796462390.7580392,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1716,7 +1722,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796418925.1616933,
+      "stats_at": 1796462390.7580414,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1814,7 +1820,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796418925.1616943,
+      "stats_at": 1796462390.758042,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1916,7 +1922,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796418925.1616952,
+      "stats_at": 1796462390.758043,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2014,7 +2020,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796418925.161696,
+      "stats_at": 1796462390.758044,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2112,7 +2118,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796418925.1616974,
+      "stats_at": 1796462390.7580452,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2214,7 +2220,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796418925.1616983,
+      "stats_at": 1796462390.7580464,
       "ig_views": 150,
       "tt_views": 95
     },
@@ -2310,7 +2316,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796418925.1616995,
+      "stats_at": 1796462390.7580478,
       "ig_views": 142,
       "tt_views": 81
     },
@@ -2409,7 +2415,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796418925.161701,
+      "stats_at": 1796462390.7580492,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2504,11 +2510,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 6933,
+        "views": 6962,
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796418925.1617017,
+      "stats_at": 1796462390.7580512,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2607,7 +2613,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796418925.1617029,
+      "stats_at": 1796462390.7580523,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2705,7 +2711,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796418925.1617045,
+      "stats_at": 1796462390.7580533,
       "ig_views": 133,
       "tt_views": 141
     },
@@ -2807,7 +2813,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796418925.1617055,
+      "stats_at": 1796462390.7580545,
       "ig_views": 172,
       "tt_views": 190
     },
@@ -2905,7 +2911,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796418925.1617064,
+      "stats_at": 1796462390.7580557,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3001,7 +3007,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796418925.1617079,
+      "stats_at": 1796462390.7580569,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3094,11 +3100,11 @@
       "posted_at": 1796162656.0874076,
       "posted_day": "2026-12-01",
       "stats": {
-        "views": 279,
+        "views": 284,
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796418925.161709,
+      "stats_at": 1796462390.7580585,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3432,11 +3438,11 @@
       "posted_at": 1796166938.391031,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 669,
+        "views": 670,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796418925.1617103,
+      "stats_at": 1796462390.7580602,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3617,7 +3623,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796418925.1617117,
+      "stats_at": 1796462390.7580616,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3709,11 +3715,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 648,
+        "views": 663,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796418925.161713,
+      "stats_at": 1796462390.758063,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3808,11 +3814,11 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 351,
+        "views": 453,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796418925.1617136,
+      "stats_at": 1796462390.7580647,
       "ig_views": 144,
       "tt_views": 299
     },
@@ -3907,11 +3913,11 @@
       "posted_at": 1796305196.9086256,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 2,
+        "views": 5,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796418925.1617148,
+      "stats_at": 1796462390.758066,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4018,7 +4024,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796418925.1617157,
+      "stats_at": 1796462390.7580671,
       "ig_views": 75,
       "tt_views": 0
     },
@@ -4111,11 +4117,11 @@
       "posted_at": 1796377498.1986754,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 946,
+        "views": 956,
         "likes": 14,
         "comments": 1
       },
-      "stats_at": 1796418925.1617165,
+      "stats_at": 1796462390.7580686,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -4207,11 +4213,11 @@
       "posted_at": 1796387792.2993011,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 39,
+        "views": 54,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796418925.1617181
+      "stats_at": 1796462390.7580702
     },
     {
       "id": "20261204-132807-roblox-suzy-says-horror-craze",
@@ -4297,11 +4303,11 @@
       "posted_at": 1796408900.0238957,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 456,
-        "likes": 4,
+        "views": 863,
+        "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796418925.1617188
+      "stats_at": 1796462390.758072
     },
     {
       "id": "20261204-192139-netflix-the-one-piece-remake-t",
@@ -4386,7 +4392,13 @@
       "instagram_url": "https://www.instagram.com/reel/DgiqAbDhkVy/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715562198809988391",
       "posted_at": 1796419347.178211,
-      "posted_day": "2026-12-04"
+      "posted_day": "2026-12-04",
+      "stats": {
+        "views": 882,
+        "likes": 10,
+        "comments": 1
+      },
+      "stats_at": 1796462390.7580726
     },
     {
       "id": "20261204-221525-avengers-doomsday-dark-magic-b",
@@ -4394,7 +4406,7 @@
       "niche": "movies & tv",
       "seconds": 17,
       "file": "clipping/trends/videos/20261204-221525-avengers-doomsday-dark-magic-b/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796419198.633407,
       "script": {
         "title": "Avengers Doomsday Doctor Doom magic secret revealed",
@@ -4464,22 +4476,110 @@
       "woop_media": {
         "198156386503229440": "202534558350966784"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/202534558350966784/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202534558350966784/original",
+      "url": "https://youtube.com/shorts/u8JvPxCyQoc",
+      "woop_posts": {
+        "instagram": "202716240131653632",
+        "tiktok": "202716411158593536"
+      },
+      "instagram_url": "https://www.instagram.com/reel/Dgj8k_vI8do/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715748087402171687",
+      "posted_at": 1796462629.6905503,
+      "posted_day": "2026-12-05"
+    },
+    {
+      "id": "20261205-101951-roblox-punch-the-butter-craze",
+      "topic": "Roblox Players Turn Into Living Butter to Fight Dairy Bosses",
+      "niche": "roblox",
+      "seconds": 22,
+      "file": "clipping/trends/videos/20261205-101951-roblox-punch-the-butter-craze/short.mp4",
+      "status": "ready",
+      "made_at": 1796462512.4394433,
+      "script": {
+        "title": "Roblox Butter Boss Fight Is Completely Out Of Control",
+        "hook_text": "Nobody Expected This Boss",
+        "narration": "Roblox creators Tyler and Snowi just trended by transforming into literal blocks of butter. In viral gaming videos pulling hundreds of thousands of views, player avatars turn into sticks of butter to battle bosses. The gameplay revolves around punching other dairy products and teaming up for an absurd butter boss fight. It is pure viral gaming chaos that starts when",
+        "image_queries": [
+          "video game controller",
+          "gaming setup desk",
+          "stick of butter on plate",
+          "blocky toy figures"
+        ],
+        "description": "Roblox butter boss fight gameplay is taking over the gaming community.\nCreators Tyler and Snowi turned into dairy sticks to battle rival grocery bosses in the weirdest trend online.\nFollow for daily trends explained.",
+        "keywords": [
+          "Roblox butter boss fight",
+          "Tyler and Snowi butter game",
+          "Roblox funny moments",
+          "Roblox dairy boss",
+          "Roblox viral trend"
+        ],
+        "tags": [
+          "Roblox",
+          "Roblox butter",
+          "Roblox butter boss",
+          "Tyler and Snowi",
+          "Roblox funny",
+          "Roblox gameplay",
+          "Roblox meme",
+          "gaming comedy",
+          "Roblox trends",
+          "Roblox boss fight",
+          "funny gaming moments",
+          "dairy boss Roblox"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#Roblox",
+          "#GamingMemes"
+        ],
+        "ig_keywords": [
+          "roblox butter game",
+          "roblox funny moments",
+          "roblox boss fight",
+          "tyler and snowi"
+        ],
+        "ig_hashtags": [
+          "#robloxfunny",
+          "#robloxboss",
+          "#robloxgaming",
+          "#gamermemes",
+          "#gamingcommunity"
+        ],
+        "tiktok_hashtags": [
+          "#roblox",
+          "#robloxfyp",
+          "#robloxmemes",
+          "#gamingontiktok"
+        ],
+        "first_comment": "Would you survive a boss fight as a stick of butter?"
+      },
+      "credits": [
+        "Evan-Amos (Public domain) https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg",
+        "SankalpSasnur (CC0) https://commons.wikimedia.org/wiki/File:RGB_gaming_headset_on_desk_with_ambient_lighting.jpg",
+        "Shared Food (CC0) https://commons.wikimedia.org/wiki/File:Slicing_Pancakes_with_Fork_374819.jpg"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=TylerSnowi"
+      ],
+      "woop_media": {
+        "198156386503229440": "202716228215635968"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202716228215635968/original"
     }
   ],
-  "scanned_at": 1796408498.4803019,
+  "scanned_at": 1796462389.7274518,
   "channel_stats": {
     "subscribers": 9,
-    "views": 25637,
-    "videos": 41,
-    "at": 1796418925.2859526
+    "views": 26793,
+    "videos": 42,
+    "at": 1796462390.8072722
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
-    "#december1st"
+    "#theapothecarydiaries"
   ],
-  "tiktok_tags_at": 1796408455.4015782,
+  "tiktok_tags_at": 1796462353.0742888,
   "tune": {
     "at": 1796387287.0217297,
     "platforms": {
@@ -4531,26 +4631,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796419204.4293191,
+      "at": 1796462517.7460637,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796419204.4293213
+      "last_ok": 1796462517.7460659
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796419265.6125507,
+      "at": 1796462558.5261302,
       "ok": true,
-      "last_ok": 1796419265.6125515,
+      "last_ok": 1796462558.5261314,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796419347.174259,
+      "at": 1796462629.6872227,
       "ok": true,
-      "last_ok": 1796419347.1742597,
+      "last_ok": 1796462629.687224,
       "error": "",
       "fix": ""
     }
@@ -4571,7 +4671,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796419199.595032,
+    "at": 1796462513.3438337,
     "did": []
   },
   "growth": {
