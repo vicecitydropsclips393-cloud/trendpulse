@@ -61,3 +61,6 @@
 [2026-12-05 08:33:50] [auto] scheduled 20261205-083042 -> https://youtube.com/shorts/_gyTKyAtp4U public Sat 05 Dec 17:30 Berlin
 [2026-12-05 11:43:35] [auto] made 20261205-114119 (44.7s): Agent-nu Paisa Kodukkathe Germany? 🇩🇪 Ausbildung Malayalam #shorts
 [2026-12-05 11:43:37] [auto] scheduled 20261205-114119 -> https://youtube.com/shorts/wV29PDYCj4s public Sun 06 Dec 06:30 Berlin
+[2026-12-05 14:50:25] [auto] made 20261205-144726 (43.4s): Germany Salary Truth! 🇩🇪 Brutto vs Netto Explained | Germany Malayalam #shorts
+[2026-12-05 14:50:26] comment added on auto-20261204-171433 (mYQUbskD4rg)
+[2026-12-05 14:50:30] [auto] scheduled 20261205-144726 -> https://youtube.com/shorts/MQswkkkgYNU public Sun 06 Dec 08:30 Berlin

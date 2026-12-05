@@ -2319,6 +2319,128 @@
     ]
    },
    "youtube_id": "wV29PDYCj4s"
+  },
+  {
+   "id": "20261205-144726",
+   "status": "scheduled",
+   "made_at": 1796478446.619857,
+   "topic": "Brutto vs Netto salary and Tax Classes in Germany",
+   "title": "Germany Salary Truth! 🇩🇪 Brutto vs Netto Explained | Germany Malayalam #shorts",
+   "script": {
+    "topic": "Brutto vs Netto salary and Tax Classes in Germany",
+    "title": "Germany Salary Truth! 🇩🇪 Brutto vs Netto Explained | Germany Malayalam #shorts",
+    "desc": "Germany-yil offer letter kittiyaal in-hand salary ethra kittum? Tax and Netto salary details in Malayalam.",
+    "tags": [
+     "GermanyMalayalam",
+     "KeralaToGermany",
+     "GermanySalary",
+     "BruttoVsNetto",
+     "LifeInGermany",
+     "GermanyJobs",
+     "MalayalamShorts"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "50,000€ SALARY?",
+         "size": 100
+        },
+        {
+         "t": "KAIYYIL ETHRA KITTUM?",
+         "size": 104
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ വലിയ ഓഫർ ലെറ്റർ കിട്ടിയാലും കയ്യിൽ വരുന്ന സാലറി വേറെയാണ്! അവസാനത്തെ പോയിന്റാണ് ഏറ്റവും പ്രധാനം!",
+      "cap": "Germany-yil valiya offer letter kittiyaalum kaiyyil varunna salary vereyaanu! Avasanathe point-aanu ettavum important!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "BRUTTO",
+         "size": 140
+        },
+        {
+         "t": "Gross Salary in Offer Lett",
+         "size": 68
+        },
+        {
+         "t": "NETTO",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ഓഫർ ലെറ്ററിൽ കാണുന്ന സാലറിയെ ബ്രൂട്ടോ എന്ന് പറയും. ടാക്സ് പിടിച്ചു ബാങ്ക് അക്കൗണ്ടിൽ വരുന്നതാണ് നെറ്റോ.",
+      "cap": "Offer letter-il kaanunna salary-ye Brutto ennu parayum. Tax pidichu bank account-il varunnathaanu Netto."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "INCOME TAX",
+        "HEALTH INSURANCE",
+        "PENSION FUND",
+        "UNEMPLOYMENT TAX"
+       ],
+       "line1": "DEDUCTIONS (35-40%)",
+       "line1_y": 330
+      },
+      "ml": "നിങ്ങളുടെ സാലറിയുടെ മുപ്പത്തിയഞ്ചു മുതൽ നാൽപ്പത് ശതമാനം വരെ ടാക്സും ഇൻഷുറൻസുമായി മാറും.",
+      "cap": "Ningalude salary-yude 35 thottu 40 percent vare tax-um insurance-um aayi maarum."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "tick": true,
+       "lines": [
+        {
+         "t": "STEUERKLASSE",
+         "size": 110
+        },
+        {
+         "t": "Tax Class Matters!",
+         "size": 80
+        },
+        {
+         "t": "Single vs Married Tax Rule",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഇനി ഏറ്റവും ഇമ്പോർട്ടന്റ് പോയിന്റ്! നിങ്ങളുടെ ടാക്സ് ക്ലാസ്സ്. കല്യാണം കഴിഞ്ഞവർക്ക് ടാക്സ് ക്ലാസ് മാറ്റിയാൽ ഇൻ-ഹാൻഡ് സാലറി കൂട്ടാം!",
+      "cap": "Ini ettavum important point! Ningalude Tax Class. Kalyanam kazhinjavarkku tax class maattiyaal in-hand salary koottaam!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഈ പ്രധാനപ്പെട്ട കാര്യം അറിയാത്ത നിങ്ങളുടെ സുഹൃത്തുക്കൾക്ക് ഷെയർ ചെയ്യൂ!",
+      "cap": "Ee pradhanapetta kaaryam ariyatha ningalude suhruthukkal-kku share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "MQswkkkgYNU"
   }
  ],
  "analysis": {
