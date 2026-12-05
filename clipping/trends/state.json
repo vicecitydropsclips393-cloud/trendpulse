@@ -1,201 +1,208 @@
 {
   "topics": [
     {
-      "key": "beyond-the-spider-verse-teaser-reveal",
-      "topic": "Sony Drops Mysterious First Teaser for Beyond the Spider-Verse",
-      "niche": "movies & tv",
-      "why_trending": "The official teaser trailer posted by IGN and KinoCheck has racked up millions of views within hours of dropping.",
-      "angle": "Why Sony's cryptic 'Location Found' teaser has Spider-Verse fans dissecting every frame for release clues.",
+      "key": "rockstar-gta-6-bonus-union",
+      "topic": "Rockstar Devs Rejected Union Over Fears of Losing GTA 6 Bonuses",
+      "niche": "gaming",
+      "why_trending": "Bloomberg and major gaming outlets reported that Rockstar employees voted against unionizing out of concern it would jeopardize their GTA 6 launch bonuses.",
+      "angle": "The wild behind-the-scenes dilemma where game developers turned down union representation specifically to protect their anticipated payout from the biggest entertainment release in history.",
       "facts": [
-        "Sony Pictures Animation released a 'Location Found' teaser trailer for Spider-Man: Beyond the Spider-Verse.",
-        "The project serves as the final installment in the animated Spider-Verse trilogy.",
-        "Trailers cite a cinema release target slated for June 18, 2027."
+        "Rockstar employees reportedly rejected a union organizing push.",
+        "Concerns and tensions centered on whether union votes could risk upcoming financial bonuses tied to the launch and sales of GTA 6.",
+        "Reporting by Bloomberg highlighted tensions between organizers and timing ahead of the game's release."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=IGN",
-        "https://www.youtube.com/watch?v=KinoCheck"
-      ],
-      "score": 10,
-      "safe": true
-    },
-    {
-      "key": "openai-poincare-conjecture-claim",
-      "topic": "OpenAI Publishes AI Disproof Claim for Legendary Poincaré Problem",
-      "niche": "science",
-      "why_trending": "OpenAI triggered intense debate across tech and academia after publishing papers claiming an AI disproof in high-level topology.",
-      "angle": "Did artificial intelligence just crack one of math's hardest topological riddles?",
-      "facts": [
-        "OpenAI released papers claiming a disproof of the smooth 4D Poincaré conjecture.",
-        "OpenAI committed $5 million to the Simons Foundation to independently review and verify AI-generated mathematical research."
-      ],
-      "sources": [
-        "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/",
-        "https://cryptobriefing.com/openai-adds-six-papers-math-reposito"
+        "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+        "https://massivelyop.com/2026/12/03/anti-union-propaganda-and-a-threat-to-bonuses-from-gta-6-sales-reportedly-quashed-rockstar-union-efforts/"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "roblox-punch-the-butter-craze",
-      "topic": "Roblox Players Turn Into Living Butter to Fight Dairy Bosses",
-      "niche": "roblox",
-      "why_trending": "Viral gaming videos show creators turning entirely into sticks of butter to battle bosses, pulling hundreds of thousands of views.",
-      "angle": "The sheer absurdity of Roblox's latest viral sensation where literally everyone transforms into butter.",
-      "facts": [
-        "Roblox creators Tyler & Snowi trended with gameplay of a game where all player avatars transform into blocks of butter.",
-        "Gameplay revolves around punching other dairy products and teaming up for an absurd butter boss fight."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=TylerSnowi"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "manchester-united-relegation-debate",
-      "topic": "Pundits Question If Manchester United Could Actually Face Relegation",
-      "niche": "sports",
-      "why_trending": "Surging search volume and heated debates in UK football following dismal Premier League performances under Mauricio Pochettino.",
-      "angle": "How an unthinkable Premier League relegation nightmare became a serious statistical debate for Manchester United.",
-      "facts": [
-        "Mainstream outlets including The Guardian and BBC published analyses scrutinizing Manchester United's relegation odds.",
-        "Discussions focus on manager Mauricio Pochettino and club ownership amidst ongoing Premier League struggles."
-      ],
-      "sources": [
-        "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
-        "https://www.bbc.co.uk/sport/football/videos/c6n83j0vj929o"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "invincible-vs-agent-spider-reveal",
-      "topic": "Invincible VS Drops Unhinged Trailer Introducing Agent Spider",
-      "niche": "gaming",
-      "why_trending": "A major gameplay reveal trailer for Invincible VS went viral across gaming outlets for parodying iconic superhero moments.",
-      "angle": "Why superhero fans are stunned by Invincible's brutal Spider-Man parody fighter.",
-      "facts": [
-        "Invincible VS revealed a new character trailer introducing Agent Spider, releasing December 8th.",
-        "The trailer features an overt parody referencing Gwen Stacy's iconic comic book death scene.",
-        "Xbox Wire spotlighted gameplay footage ahead of the project's third season."
-      ],
-      "sources": [
-        "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
-        "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "overwatch-hero-trailer-hudson",
-      "topic": "Blizzard Unveils New Overwatch Hero Hudson in Animated Trailer",
-      "niche": "gaming",
-      "why_trending": "Overwatch's official 'Shot in the Dark' trailer gained over 1.8 million views in rapid fashion on YouTube.",
-      "angle": "Meet Hudson: Blizzard's newest detective hero investigating the fallout of the Null Sector war.",
-      "facts": [
-        "Blizzard released the 'Shot in the Dark' Hero Trailer introducing the character Hudson.",
-        "The narrative follows Hudson searching for his missing partner, Rigby, in the aftermath of the Null Sector Omnic invasion."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=PlayOverwatch"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "marvel-wolverine-bone-claw-update",
-      "topic": "PlayStation Drops Surprise Wolverine December Update Featuring Bone Claws",
-      "niche": "gaming",
-      "why_trending": "PlayStation's unexpected gameplay update trailer for Marvel's Wolverine rapidly climbed gaming leaderboards.",
-      "angle": "Everything added in Marvel's Wolverine December update, from classic Bone Claws to Endless Gauntlets.",
-      "facts": [
-        "PlayStation released a December 2026 update trailer for Marvel's Wolverine on PS5.",
-        "The update includes the Bone Claw Animated suit, Nightmare Trials, and an Endless Gauntlet mode."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=PlayStation"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "skibidi-toilet-episode-83-part-3",
-      "topic": "Skibidi Toilet Episode 83 Part 3 Pulls Massive Viewership",
+      "key": "skibidi-toilet-83-part-3",
+      "topic": "Skibidi Toilet Drops Episode 83 Part 3 to Millions of Instant Views",
       "niche": "internet culture",
-      "why_trending": "Over 5.1 million views gathered in hours as the Skibidi Toilet storyline dropped its latest continuation.",
-      "angle": "How the indie animated web series continues pulling blockbuster-level numbers with episode 83.",
+      "why_trending": "The latest chapter in DaFuq!?Boom!'s viral series racked up over 5.8 million views within hours of dropping on YouTube.",
+      "angle": "How an absurd internet meme evolved into a full-scale cinematic war epic that still commands blockbuster-level viewership online.",
       "facts": [
-        "The Skibidi series released 'skibidi toilet 83 (part 3)', quickly earning over 5.1 million views.",
-        "The animation was produced in collaboration with community animators Strider, Virlance, and Fluid Script Studios."
+        "Skibidi Toilet episode 83 (part 3) premiered on YouTube and swiftly gained over 5.8 million views.",
+        "The ongoing animated web series was originally created by animator DaFuq!?Boom!.",
+        "The episode credits collaborative production work involving animators like Strider, Virlance, and Fluid Script Studios."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=skibidi"
+        "https://www.youtube.com/watch?v=youtube-US-skibidi"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "overwatch-new-hero-hudson",
+      "topic": "Blizzard Reveals New Hero Hudson in 'Shot in the Dark' Animated Trailer",
+      "niche": "gaming",
+      "why_trending": "PlayOverwatch released an official animated hero trailer titled 'Shot in the Dark' for Hudson, quickly gaining nearly 2 million views.",
+      "angle": "The lore mystery introduced in Overwatch's stylish new hero reveal, exploring an Omnic detective searching for his missing partner.",
+      "facts": [
+        "PlayOverwatch unveiled the hero trailer 'Shot in the Dark' introducing Hudson.",
+        "The trailer generated over 1.8 million views shortly after release.",
+        "The narrative follows Hudson reflecting on the lingering fallout of the Null Sector invasion and searching for his missing partner, Rigby."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=youtube-US-Shot-in-the-Dark"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-snipe-for-animals-phenomenon",
-      "topic": "Why Millions Are Playing 'Snipe for Animals' on Roblox",
-      "niche": "roblox",
-      "why_trending": "Top creators like Foltyn are pulling over 600k views playing the bizarrely titled Roblox hit 'Snipe for Animals'.",
-      "angle": "How an absurdly named game mode became Roblox's newest trending addiction.",
+      "key": "marvels-wolverine-ps5-update",
+      "topic": "PlayStation Showcases Bone Claw Suit and Nightmare Trials for Marvel's Wolverine",
+      "niche": "gaming",
+      "why_trending": "PlayStation dropped a December 2026 update trailer for Marvel's Wolverine highlighting new suits and gameplay gauntlets.",
+      "angle": "A breakdown of the newly showcased Bone Claw animated suit and endless combat trials heading to the PS5 superhero title.",
       "facts": [
-        "A custom experience called 'Snipe for Animals' climbed Roblox creator leaderboards and YouTube gaming charts.",
-        "Major gaming YouTubers recorded top-performing playthroughs exploring the quirky, fast-paced mechanics."
+        "PlayStation published an official Game Update trailer for Marvel's Wolverine on PS5.",
+        "The update features a Bone Claw Animated suit for Logan.",
+        "New gameplay additions shown include Nightmare Trials and the Endless Gauntlet."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=Foltyn",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RzNKX1dwWFNSSG1DNnJWdUREdEpfeG9hVWt5QjhXNW9PcWJvclhJN0Q1NEpKdXYxQXVQS2EzWEt5dERSRUc3VG1uRUY1ZlZURmdDNnV0RHNUSG8waG9PYlpsS3FmX1BTU3lDWE1kYXBBcjc3dFV3Ukw3bUhJUlU"
+        "https://www.youtube.com/watch?v=youtube-US-Marvels-Wolverine"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-dw-news-city-hero",
-      "topic": "German Broadcaster DW Actually Built an Official Roblox Game",
-      "niche": "roblox",
-      "why_trending": "Mainstream news coverage spotlighted international broadcaster Deutsche Welle entering the metaverse with its first Roblox game.",
-      "angle": "When a serious global news network decides the future of journalism belongs in a Roblox roleplay game.",
+      "key": "panic-carefully-sam-esmail-teaser",
+      "topic": "Julia Roberts and Daisy Ridley Star in Sam Esmail's 'Panic Carefully'",
+      "niche": "movies & tv",
+      "why_trending": "Warner Bros. released the official teaser trailer for Sam Esmail's upcoming thriller 'Panic Carefully', surpassing 2 million views.",
+      "angle": "Why mystery thriller fans are hyped for Sam Esmail's latest high-tension theatrical project featuring a star-studded ensemble.",
       "facts": [
-        "German international public broadcaster Deutsche Welle (DW) officially launched its debut Roblox game titled 'City Hero'.",
-        "The project marks an unusual attempt by an international news organization to engage younger audiences directly inside Roblox."
+        "Warner Bros. released the official teaser trailer for the movie 'Panic Carefully', slated for theaters on April 9, 2027.",
+        "The film is directed and written by Sam Esmail and stars Julia Roberts.",
+        "The cast also includes Daisy Ridley, Brian Tyree Henry, Aidan Gillen, and Domhnall Gleeson."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1ZiZUlIa3FZd1kxYnlmUHdob2FzSnFCY2RrYW9obWpTRVVVYkhrYXRXSzdyaVFZSXlSTVhxUEJFaElrcHZsVnpVS0pfYnotdFljOTllRmg2b216djZ0Z0MtVTFOSzB0QWJmZjNsTUZJZ2E3RFB3Z3ljeERGVzR2TkxsMm5ReDlleHpvR1Nmb3FJMGhoZDl0NUxNVmx4WkVMdlhhVA"
+        "https://www.youtube.com/watch?v=youtube-US-Panic-Carefully"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "world-chess-championship-insane-game",
-      "topic": "Chaotic Match Dominates the World Chess Championship",
+      "key": "avengers-doomsday-sienna-spiro-soundtrack",
+      "topic": "Avengers: Doomsday Uses 'The End of the World' Cover for Official Soundtrack",
+      "niche": "music",
+      "why_trending": "Sienna Spiro's official music video covering Skeeter Davis' classic for the Avengers: Doomsday soundtrack passed 2 million views.",
+      "angle": "Why Marvel chose an eerie, melancholic 1960s ballad rendition to set the apocalyptic tone for Doctor Doom's upcoming MCU clash.",
+      "facts": [
+        "Sienna Spiro released an official music video covering Skeeter Davis' classic 'The End Of The World'.",
+        "The track is officially featured on the soundtrack for Marvel's upcoming film Avengers: Doomsday.",
+        "The music video reached over 2 million views on YouTube within days of upload."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=youtube-US-SIENNA-SPIRO"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "bill-belichick-2027-nfl-return",
+      "topic": "Multiple NFL Teams Contacting Bill Belichick for 2027 Return",
       "niche": "sports",
-      "why_trending": "GothamChess's breakdown of an unbelievable World Chess Championship game surpassed 1 million views overnight.",
-      "angle": "What made this specific World Chess Championship game one of the most chaotic encounters ever played?",
+      "why_trending": "Google Trends spike in US searches following reports from NFL insiders that teams are actively inquiring about Belichick's return to the sideline.",
+      "angle": "The legendary coach who took time away from the sideline is suddenly the most sought-after head coaching target for the 2027 season.",
       "facts": [
-        "A game in the World Chess Championship featured wild tactical complications that attracted over a million viewers.",
-        "Chess commentators called it one of the most unpredictable tournament clashes in recent memory."
+        "NFL reports from Tom Pelissero indicate multiple teams have reached out regarding Bill Belichick's availability for a 2027 coaching return.",
+        "Bill Belichick previously ended his historic multi-decade tenure with the New England Patriots.",
+        "Searches for Belichick surged across sports news platforms following confirmation of franchise interest."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=GothamChess"
+        "https://sports.yahoo.com/nfl/articles/report-bill-belichick-receiving-interest-141318058.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/pelissero-teams-contact-belichick-for-27-return"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "minecraft-final-life-episode-6",
+      "topic": "Grian Hits His Last Heart in Minecraft 'Final Life' Episode 6",
+      "niche": "gaming",
+      "why_trending": "Grian's Episode 6 of the hit Minecraft Life series titled 'MY FINAL LIFE!' gained over 1 million views in less than 24 hours.",
+      "angle": "The high-stakes survival series where one slip-up means permanent elimination, and the creator of the event is down to his final life.",
+      "facts": [
+        "Minecraft creator Grian released Episode 6 of the popular multiplayer survival series 'Final Life'.",
+        "The video gained over 1 million views in less than a day.",
+        "The series features prominent creators competing in a hardcore survival world with limited shared lives."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=youtube-US-Final-Life"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-snipe-for-animals",
+      "topic": "The Absurd Viral Roblox Game Where You Snipe Zoo Animals",
+      "niche": "roblox",
+      "why_trending": "Trending gaming creator Foltyn drew nearly 1 million views playing 'Snipe for Animals', while game codes trended across gaming databases.",
+      "angle": "Roblox players abandoning traditional pet adoption simulators to pick up long-range sniper rifles just to capture cute digital critters.",
+      "facts": [
+        "A game titled 'Snipe for Animals' gained traction on Roblox and gaming guides like IGN.",
+        "YouTube gaming creator Foltyn uploaded gameplay of 'ROBLOX SNIPE FOR ANIMALS!' garnering over 960,000 views.",
+        "The gameplay premise revolves around players using sniper mechanics to target and collect various animal models."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RzNKX1dwWFNSSG1DNnJWdUREdEpfeG9hVWt5QjhXNW9PcWJvclhJN0Q1NEpKdXYxQXVQS2EzWEt5dERSRUc3VG1uRUY1ZlZURmdDNnV0RHNUSG8waG9PYlpsS3FmX1BTU3lDWE1kYXBBcjc3dFV3Ukw3bUhJUlU?oc=5"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-raising-massive-family",
+      "topic": "Roblox Players Trying to Raise Unhinged 50-Person Virtual Families",
+      "niche": "roblox",
+      "why_trending": "More Techy's video 'We RAISED The BIGGEST FAMILY In Roblox...' hit almost half a million views, tapping into the chaotic family-roleplay trend.",
+      "angle": "The hilarious agony of trying to act like a responsible parent in Roblox roleplay servers when your adopted 'kids' are pure chaos.",
+      "facts": [
+        "Creator More Techy gained nearly 500,000 views attempting to build and raise the largest possible family in Roblox.",
+        "The trend involves taking in random players on roleplay servers and attempting to manage their chaotic demands and runaway antics.",
+        "Roleplay family dynamics remain among the most popular comedy genres on Roblox YouTube."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=youtube-gaming-US-More-Techy"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "steve-sarkisian-conference-title-dilemma",
+      "topic": "Steve Sarkisian Challenges College Football Playoff Seeding Rules",
+      "niche": "sports",
+      "why_trending": "Texas head coach Steve Sarkisian sparked nationwide debate by arguing teams shouldn't be penalized in playoff seeding for playing and losing conference title games.",
+      "angle": "The controversial College Football Playoff flaw where playing in an extra championship game might actually hurt a team's national championship hopes.",
+      "facts": [
+        "Texas Longhorns head coach Steve Sarkisian stated it would be wrong to penalize losers of conference championship games in CFP seeding.",
+        "His remarks questioned whether teams not playing in conference titles get an unfair advantage.",
+        "The statements sparked wide discussion across ESPN and college sports media as championship weekend arrived."
+      ],
+      "sources": [
+        "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
+        "https://www.kxan.com/sports-general/horns-report/sarkisian-questions-impact-of-conference-championship-games-on-cfp-seeding/"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "panic-carefully-sam-esmail-trailer",
-      "topic": "Julia Roberts and Sam Esmail Reunite for Thriller 'Panic Carefully'",
-      "niche": "movies & tv",
-      "why_trending": "Warner Bros. debuted the official teaser trailer for Sam Esmail's upcoming thriller, drawing 1.8M views.",
-      "angle": "Why Hollywood is buzzing about Sam Esmail and Julia Roberts re-teaming for a new high-stakes thriller.",
+      "key": "roblox-pinky-promise-trust-game",
+      "topic": "Why 'Pinky Promise' is The Most Dangerous Commitment in Roblox",
+      "niche": "roblox",
+      "why_trending": "Trending Roblox creator Techys accumulated hundreds of thousands of views showcasing the dramatic tension of 'ROBLOX PINKY PROMISE'.",
+      "angle": "How a simple childhood promise mechanic turns Roblox players into ruthless deceivers the moment actual stakes are involved.",
       "facts": [
-        "Warner Bros. released the official teaser trailer for 'Panic Carefully', directed and written by Sam Esmail.",
-        "The thriller stars Julia Roberts alongside Brian Tyree Henry, Daisy Ridley, and Domhnall Gleeson.",
-        "The film is slated for theatrical release on April 9, 2027."
+        "Techys uploaded 'ROBLOX PINKY PROMISE...', earning over 350,000 views on YouTube.",
+        "The game challenges players to forge alliances and swear pinky promises, testing who will break trust first.",
+        "Social-experiment and trust-based games are experiencing a comedy boom among Roblox multiplayer creators."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=WarnerBros"
+        "https://www.youtube.com/watch?v=youtube-gaming-US-Techys"
       ],
       "score": 7,
       "safe": true
@@ -258,7 +265,8 @@
     "netflix-the-one-piece-remake-trailer": "2026-12-04",
     "avengers-doomsday-dark-magic-breakdown": "2026-12-04",
     "roblox-punch-the-butter-craze": "2026-12-05",
-    "beyond-the-spider-verse-teaser-reveal": "2026-12-05"
+    "beyond-the-spider-verse-teaser-reveal": "2026-12-05",
+    "rockstar-gta-6-bonus-union": "2026-12-05"
   },
   "videos": [
     {
@@ -398,7 +406,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796473013.6112442
+      "stats_at": 1796483304.728976
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -462,7 +470,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796473013.611247
+      "stats_at": 1796483304.7289777
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -536,7 +544,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796473013.611249,
+      "stats_at": 1796483304.7289786,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -617,7 +625,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796473013.6112502,
+      "stats_at": 1796483304.7289793,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -717,7 +725,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796473013.611251,
+      "stats_at": 1796483304.7289803,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -814,7 +822,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796473013.6112525,
+      "stats_at": 1796483304.728981,
       "tt_views": 0
     },
     {
@@ -908,7 +916,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796473013.6112535,
+      "stats_at": 1796483304.7289817,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1001,7 +1009,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796473013.6112547,
+      "stats_at": 1796483304.7289824,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1103,7 +1111,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796473013.6112564,
+      "stats_at": 1796483304.7289834,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1194,13 +1202,13 @@
       "instagram_url": "https://www.instagram.com/reel/DgKduHuB8DZ/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712075724768693543",
       "stats": {
-        "views": 219,
+        "views": 220,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796473013.611257,
+      "stats_at": 1796483304.728984,
       "ig_views": 134,
-      "tt_views": 145
+      "tt_views": 146
     },
     {
       "id": "20261124-164321-gaming-lucia",
@@ -1318,7 +1326,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796473013.6112585,
+      "stats_at": 1796483304.7289848,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1417,7 +1425,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796473013.61126,
+      "stats_at": 1796483304.7289853,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1522,7 +1530,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796473013.6112614,
+      "stats_at": 1796483304.7289863,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1626,7 +1634,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796473013.6112626,
+      "stats_at": 1796483304.728987,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1723,7 +1731,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796473013.6112635,
+      "stats_at": 1796483304.7289877,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1821,7 +1829,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796473013.6112642,
+      "stats_at": 1796483304.7289884,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1923,7 +1931,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796473013.6112652,
+      "stats_at": 1796483304.7289891,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2021,7 +2029,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796473013.6112664,
+      "stats_at": 1796483304.7289898,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2119,7 +2127,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796473013.6112673,
+      "stats_at": 1796483304.7289908,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2217,11 +2225,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 527,
+        "views": 529,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796473013.6112683,
+      "stats_at": 1796483304.7289915,
       "ig_views": 150,
       "tt_views": 95
     },
@@ -2317,7 +2325,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796473013.6112695,
+      "stats_at": 1796483304.7289922,
       "ig_views": 142,
       "tt_views": 81
     },
@@ -2416,7 +2424,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796473013.611271,
+      "stats_at": 1796483304.728993,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2511,11 +2519,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 6984,
+        "views": 6989,
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796473013.6112719,
+      "stats_at": 1796483304.728994,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2614,7 +2622,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796473013.611273,
+      "stats_at": 1796483304.7289946,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2712,9 +2720,9 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796473013.6112738,
+      "stats_at": 1796483304.7289953,
       "ig_views": 133,
-      "tt_views": 141
+      "tt_views": 143
     },
     {
       "id": "20261128-161529-hbo-harry-potter-season-1-loca",
@@ -2814,9 +2822,9 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796473013.6112745,
+      "stats_at": 1796483304.728996,
       "ig_views": 172,
-      "tt_views": 190
+      "tt_views": 192
     },
     {
       "id": "20261129-131231-gta-6-retirees-older-gamers",
@@ -2912,7 +2920,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796473013.6112757,
+      "stats_at": 1796483304.7289968,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3008,7 +3016,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796473013.6112773,
+      "stats_at": 1796483304.728998,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3101,11 +3109,11 @@
       "posted_at": 1796162656.0874076,
       "posted_day": "2026-12-01",
       "stats": {
-        "views": 286,
+        "views": 288,
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796473013.6112785,
+      "stats_at": 1796483304.728999,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3443,7 +3451,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796473013.61128,
+      "stats_at": 1796483304.7289996,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3624,7 +3632,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796473013.6112812,
+      "stats_at": 1796483304.7290003,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3716,11 +3724,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 664,
+        "views": 667,
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796473013.611282,
+      "stats_at": 1796483304.7290013,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3815,13 +3823,13 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 497,
+        "views": 506,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796473013.6112826,
-      "ig_views": 144,
-      "tt_views": 299
+      "stats_at": 1796483304.7290022,
+      "ig_views": 148,
+      "tt_views": 309
     },
     {
       "id": "20261203-120140-star-wars-starfighter-ryan-gos",
@@ -3914,11 +3922,11 @@
       "posted_at": 1796305196.9086256,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796473013.6112835,
+      "stats_at": 1796483304.729003,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4025,8 +4033,8 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796473013.611284,
-      "ig_views": 75,
+      "stats_at": 1796483304.7290037,
+      "ig_views": 110,
       "tt_views": 0
     },
     {
@@ -4118,12 +4126,12 @@
       "posted_at": 1796377498.1986754,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 956,
+        "views": 957,
         "likes": 14,
         "comments": 1
       },
-      "stats_at": 1796473013.6112847,
-      "ig_views": 146,
+      "stats_at": 1796483304.7290046,
+      "ig_views": 160,
       "tt_views": 0
     },
     {
@@ -4214,11 +4222,13 @@
       "posted_at": 1796387792.2993011,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 56,
+        "views": 60,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796473013.6112857
+      "stats_at": 1796483304.7290053,
+      "ig_views": 2,
+      "tt_views": 0
     },
     {
       "id": "20261204-132807-roblox-suzy-says-horror-craze",
@@ -4308,7 +4318,9 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796473013.6112869
+      "stats_at": 1796483304.729006,
+      "ig_views": 107,
+      "tt_views": 173
     },
     {
       "id": "20261204-192139-netflix-the-one-piece-remake-t",
@@ -4395,11 +4407,13 @@
       "posted_at": 1796419347.178211,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 882,
-        "likes": 10,
+        "views": 892,
+        "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796473013.6112878
+      "stats_at": 1796483304.7290068,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261204-221525-avengers-doomsday-dark-magic-b",
@@ -4488,11 +4502,13 @@
       "posted_at": 1796462629.6905503,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 485,
-        "likes": 6,
+        "views": 951,
+        "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796473013.6112883
+      "stats_at": 1796483304.7290077,
+      "ig_views": 144,
+      "tt_views": 0
     },
     {
       "id": "20261205-101951-roblox-punch-the-butter-craze",
@@ -4580,7 +4596,15 @@
       "instagram_url": "https://www.instagram.com/reel/DgkQxcLsfGP/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715793590227619111",
       "posted_at": 1796473229.3332884,
-      "posted_day": "2026-12-05"
+      "posted_day": "2026-12-05",
+      "stats": {
+        "views": 732,
+        "likes": 10,
+        "comments": 1
+      },
+      "stats_at": 1796483304.7290084,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261205-131653-beyond-the-spider-verse-teaser",
@@ -4588,7 +4612,7 @@
       "niche": "movies & tv",
       "seconds": 20,
       "file": "clipping/trends/videos/20261205-131653-beyond-the-spider-verse-teaser/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796473101.2135653,
       "script": {
         "title": "Beyond the Spider-Verse Teaser: The 2027 Secret",
@@ -4662,93 +4686,183 @@
       "woop_media": {
         "198156386503229440": "202760641667137536"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/202760641667137536/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202760641667137536/original",
+      "url": "https://youtube.com/shorts/An4hkDBpziA",
+      "woop_posts": {
+        "instagram": "202805285771804672",
+        "tiktok": "202805498888585216"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgklFkiBGlz/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715839320397008161",
+      "posted_at": 1796483899.9941795,
+      "posted_day": "2026-12-05"
+    },
+    {
+      "id": "20261205-160826-rockstar-gta-6-bonus-union",
+      "topic": "Rockstar Devs Rejected Union Over Fears of Losing GTA 6 Bonuses",
+      "niche": "gaming",
+      "seconds": 14,
+      "file": "clipping/trends/videos/20261205-160826-rockstar-gta-6-bonus-union/short.mp4",
+      "status": "ready",
+      "made_at": 1796483741.9719398,
+      "script": {
+        "title": "GTA 6 Bonuses Forced Devs to Reject Union",
+        "hook_text": "Rockstar Devs Reject Union Push",
+        "narration": "Rockstar employees reportedly rejected a union organizing push. Bloomberg reported that concerns and tensions centered on whether union votes could risk upcoming financial bonuses tied to the launch and sales of GTA 6.",
+        "image_queries": [
+          "Rockstar Games logo",
+          "Grand Theft Auto video game controller",
+          "Video game developers working",
+          "Bloomberg news office exterior"
+        ],
+        "description": "GTA 6 Bonuses reportedly led Rockstar developers to reject union representation.\nEmployees feared organizing ahead of the release could risk huge financial launch payouts.\nBloomberg highlighted deep tensions over timing and massive sales stakes.",
+        "keywords": [
+          "GTA 6 Bonuses",
+          "Rockstar Games union",
+          "GTA 6 developer bonus",
+          "Rockstar union vote",
+          "GTA 6 news Bloomberg"
+        ],
+        "tags": [
+          "GTA 6",
+          "GTA 6 Bonuses",
+          "Rockstar Games",
+          "Rockstar Union",
+          "Gaming News",
+          "Bloomberg Gaming",
+          "GTA VI",
+          "Game Developers",
+          "Video Game Industry",
+          "GTA 6 Release",
+          "Rockstar Devs",
+          "GTA 6 News"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#GTA6",
+          "#GamingNews"
+        ],
+        "ig_keywords": [
+          "GTA 6 Bonuses",
+          "Rockstar Games news",
+          "GTA VI launch",
+          "Gaming industry news"
+        ],
+        "ig_hashtags": [
+          "#gta6news",
+          "#rockstargamesnews",
+          "#gamedevlife",
+          "#gamingnews",
+          "#gta6"
+        ],
+        "tiktok_hashtags": [
+          "#gta6",
+          "#gamingnews",
+          "#rockstargames",
+          "#gta6news"
+        ],
+        "first_comment": "Would you choose a massive GTA 6 bonus over union protection?"
+      },
+      "credits": [
+        "Deni Williams from São Paulo, Brasil / Brazil (CC BY 2.0) https://commons.wikimedia.org/wiki/File:V%C3%ADdeo_component_cable_(video_on_right_side_-_green,_blue,_and_red)_and_analog_stereo_(left_side,_red_and_white)_for_Sony_Playstation_2.jpg",
+        "Red Apple Learning (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:A_typical_game_development_company_in_India.jpg",
+        "The original uploader was Snow storm in Eastern Asia at Engl (CC BY 3.0) https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png"
+      ],
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+        "https://massivelyop.com/2026/12/03/anti-union-propaganda-and-a-threat-to-bonuses-from-gta-6-sales-reportedly-quashed-rockstar-union-efforts/"
+      ],
+      "woop_media": {
+        "198156386503229440": "202805271767023616"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202805271767023616/original"
     }
   ],
-  "scanned_at": 1796462389.7274518,
+  "scanned_at": 1796483303.713665,
   "channel_stats": {
-    "subscribers": 9,
+    "subscribers": 11,
     "views": 26793,
-    "videos": 42,
-    "at": 1796473013.6539974
+    "videos": 44,
+    "at": 1796483304.7833054
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
     "#theapothecarydiaries"
   ],
-  "tiktok_tags_at": 1796462353.0742888,
+  "tiktok_tags_at": 1796483230.328548,
   "tune": {
-    "at": 1796387287.0217297,
+    "at": 1796483305.1654131,
     "platforms": {
       "youtube": {
-        "avg": 754.2,
-        "posts": 33,
-        "best": 6924
+        "avg": 712.5,
+        "posts": 37,
+        "best": 6989
       },
       "instagram": {
-        "avg": 147.7,
-        "posts": 30,
+        "avg": 141.8,
+        "posts": 34,
         "best": 414
       },
       "tiktok": {
-        "avg": 77.1,
-        "posts": 31,
+        "avg": 68.7,
+        "posts": 35,
         "best": 357
       }
     },
-    "posts_measured": 33,
+    "posts_measured": 37,
     "changes": [],
     "status": "tuning",
     "by_length": {
-      "25": 1.12,
-      "22": 1.05,
-      "30": 0.87
+      "25": 1.21,
+      "22": 0.99,
+      "30": 0.93
     },
     "by_niche": {
-      "sports": 1.05,
-      "movies & tv": 1.05,
-      "Gaming": 1.24,
-      "gaming": 0.88,
-      "tech": 0.65,
-      "internet culture": 1.0,
-      "science": 1.97,
-      "roblox": 0.7
+      "sports": 1.12,
+      "movies & tv": 1.02,
+      "Gaming": 1.29,
+      "gaming": 0.94,
+      "tech": 0.72,
+      "internet culture": 1.08,
+      "science": 2.14,
+      "roblox": 0.67,
+      "money & business": 0.03
     },
     "favour": [
       "science",
       "Gaming",
       "sports",
-      "movies & tv"
+      "internet culture"
     ],
     "avoid": [],
     "trend": {
-      "recent": 1.11,
-      "earlier": 0.98
+      "recent": 0.77,
+      "earlier": 1.15
     }
   },
   "health": {
     "youtube": {
-      "at": 1796473107.1382072,
+      "at": 1796483747.8785393,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796473107.1382093
+      "last_ok": 1796483747.8785408
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796473147.9689631,
+      "at": 1796483798.6884747,
       "ok": true,
-      "last_ok": 1796473147.9689643,
+      "last_ok": 1796483798.6884754,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796473229.3299932,
+      "at": 1796483899.9898095,
       "ok": true,
-      "last_ok": 1796473229.329994,
+      "last_ok": 1796483899.98981,
       "error": "",
       "fix": ""
     }
@@ -4769,7 +4883,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796473102.1287563,
+    "at": 1796483742.8119693,
     "did": []
   },
   "growth": {
