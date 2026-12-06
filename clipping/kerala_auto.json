@@ -3057,6 +3057,124 @@
     ]
    },
    "youtube_id": "gIHvOGo0t6A"
+  },
+  {
+   "id": "20261206-165636",
+   "status": "scheduled",
+   "made_at": 1796572596.839669,
+   "topic": "Tax Refund in Germany (Steuererklärung)",
+   "title": "Germany-yil Tax Refund Thirichu Kittumo? 💸 Steuererklärung Malayalam #shorts",
+   "script": {
+    "topic": "Tax Refund in Germany (Steuererklärung)",
+    "title": "Germany-yil Tax Refund Thirichu Kittumo? 💸 Steuererklärung Malayalam #shorts",
+    "desc": "Learn how to claim thousands of Euros back from taxes in Germany. Save this video for tax return time!",
+    "tags": [
+     "GermanyTaxRefund",
+     "Steuererklaerung",
+     "LifeInGermany",
+     "KeralaToGermany",
+     "GermanyMalayalam",
+     "JobsInGermany",
+     "StudyInGermany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY-YIL TAX",
+         "size": 96
+        },
+        {
+         "t": "THIRICHU KITTUM!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ജോലി ചെയ്യുമ്പോൾ അടച്ച ടാക്സ് പൈസ തിരിച്ചു കിട്ടുമെന്ന് അറിയാമോ?",
+      "cap": "Germany-yil joli cheyyumbol adacha tax paisa thirichu kittum ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "STEUERERKLÄRUNG",
+         "size": 110
+        },
+        {
+         "t": "Annual Tax Return",
+         "size": 84
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേരാണ് സ്റ്റൊയർ എർക്ലെറങ്. അതായത് ആനുവൽ ടാക്സ് റിട്ടേൺ.",
+      "cap": "Ithinte peru Steuererklärung. Athayathu annual tax return."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "PUBLIC TRANSPORT",
+        "WORK LAPTOP / PHON",
+        "RELOCATION COST",
+        "GERMAN COURSE FEES"
+       ],
+       "line1": "ITHOKKE CLAIM CHEYYAM",
+       "line1_y": 330
+      },
+      "ml": "ബസ് ടിക്കറ്റ്, ജോലിക്കുള്ള ലാപ്‌ടോപ്പ്, ജർമ്മനിക്ക് വന്ന ചിലവുകൾ, ഭാഷാ പഠന ഫീസ് എന്നിവ ക്ലെയിം ചെയ്യാം.",
+      "cap": "Bus ticket, work laptop, Germany-yilethiya expenses, German course fees – ethoke claim cheyyam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "NO AGENT NEEDED",
+         "size": 96
+        },
+        {
+         "t": "APPS UPAYOGIKKAM",
+         "size": 120
+        },
+        {
+         "t": "Taxfix, WISO Steuer",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ടാക്സ് അഡ്വൈസറുടെ ആവശ്യമില്ല. ടാക്സ്ഫിക്സ്, വിസോ പോലുള്ള ആപ്പുകൾ വഴി ഫയൽ ചെയ്യാം.",
+      "cap": "Tax advisor-ude aavashyamilla. Taxfix, WISO poleyulla apps vazhi file cheyyam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Tax return file cheyyumbol",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്തു വെക്കൂ! ടാക്സ് റിട്ടേൺ ചെയ്യുമ്പോൾ ഉപകരിക്കും. കേരള ടു ജർമ്മനി!",
+      "cap": "Ee video SAVE cheythu vekku! Tax return file cheyyumbol upakarikkum. Kerala to Germany!"
+     }
+    ]
+   },
+   "youtube_id": "ZSThhBFQ9Mg"
   }
  ],
  "analysis": {
