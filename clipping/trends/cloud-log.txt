@@ -146,3 +146,13 @@
 [2026-12-06 13:14:17] Instagram: https://www.instagram.com/reel/Dgm1BtJR6ma/
 [2026-12-06 13:15:58] TikTok: https://www.tiktok.com/@trendpulse3767/video/7716163453462793505
 [2026-12-06 13:15:58] POSTED 20261206-101903-millennials-outpace-gen-x-weal: https://youtube.com/shorts/9QbaSnudo-g
+[2026-12-06 16:10:43] roblox source google news failed: not well-formed (invalid token): line 1, column 252
+[2026-12-06 16:10:44] roblox trends: 4 items
+[2026-12-06 16:13:50] scan: 111 trend items -> 12 topics: Max Verstappen Secures Dramatic Victory at the Abu Dhabi Grand Prix Season Finale; Prime Video Drops Official Trailer for The Boys Prequel Series Vought Rising; New Location Found Teaser Trailer Drops for Spider-Man: Beyond the Spider-Verse; Marvel’s Iron Man Official Reveal Trailer Gives First Look at Powered Armor Combat; Overwatch 2 Drops Official Gameplay Trailer for New Hero Hudson; Minecraft Content Creator Wemmbu Explores Beyond the Nether
+[2026-12-06 16:13:52] 🧠 TrendPulse Daily self-tuning | youtube: avg 745.7 views (41 posts) | instagram: avg 136.7 views (38 posts) | tiktok: avg 74.5 views (39 posts) | Favour: science, Gaming, sports, internet culture · Avoid: - | No setting changes today.
+[2026-12-06 16:20:01] fact-check removed: ['The claim that Verstappen won specifically right at the checkered flag', 'The claim that there were details nobody noticed about the tense final laps of the race']
+[2026-12-06 16:21:04] made 20261206-161352-max-verstappen-abu-dhabi-win (22s): Max Verstappen Abu Dhabi Grand Prix Dramatic Victory
+[2026-12-06 16:21:09] YouTube: https://youtube.com/shorts/4-PxJ2aOynM
+[2026-12-06 16:21:50] Instagram: https://www.instagram.com/reel/DgnKe8ZAD5i/
+[2026-12-06 16:23:41] TikTok: https://www.tiktok.com/@trendpulse3767/video/7716211765859683617
+[2026-12-06 16:23:41] POSTED 20261206-131103-roblox-spongebob-defenders-lau: https://youtube.com/shorts/4-PxJ2aOynM

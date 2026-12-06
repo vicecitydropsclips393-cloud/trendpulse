@@ -1,30 +1,33 @@
 {
   "topics": [
     {
-      "key": "millennials-outpace-gen-x-wealth-morgan-stanley",
-      "topic": "Millennials Are Wealthier Than Gen X at the Same Age",
-      "niche": "money & business",
-      "why_trending": "Trending on Google search with widespread coverage by financial news outlets.",
-      "angle": "The surprising economic data showing millennials accumulating wealth faster than Gen X did.",
+      "key": "max-verstappen-abu-dhabi-win",
+      "topic": "Max Verstappen Secures Dramatic Victory at the Abu Dhabi Grand Prix Season Finale",
+      "niche": "sports",
+      "why_trending": "Massive search traffic and multiple sports headlines following the dramatic 2026 F1 season finale at Yas Marina.",
+      "angle": "Break down how Verstappen pulled off a sensational victory over Piastri right at the checkered flag to close out the year.",
       "facts": [
-        "Morgan Stanley senior economist data shows millennials are outpacing Gen X in wealth at comparable ages.",
-        "The financial report reframes common assumptions regarding millennial wealth accumulation."
+        "Max Verstappen won the final F1 race of the 2026 season at the Abu Dhabi Grand Prix.",
+        "Verstappen secured a sensational victory over Oscar Piastri in the season-finale thriller.",
+        "Abu Dhabi remains on the F1 calendar until 2040 under a new deal."
       ],
       "sources": [
-        "https://finance.yahoo.com/economy/articles/morgan-stanley-senior-economist-millennials-123000426.html"
+        "https://www.bbc.com/sport/formula1/live/cvgk81wl307t",
+        "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+        "https://www.espn.com/f1/story/_/id/50673284/abu-dhabi-grand-prix-formula-1"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "vought-rising-the-boys-prequel-trailer",
-      "topic": "Prime Video Debuts Trailer for 1950s 'The Boys' Prequel",
-      "niche": "movies & tv",
-      "why_trending": "Trending on YouTube US with nearly 4 million views on the official trailer.",
-      "angle": "How 'Vought Rising' explores the secret origins of superheroes in the 1950s.",
+      "key": "vought-rising-trailer-prime",
+      "topic": "Prime Video Drops Official Trailer for The Boys Prequel Series Vought Rising",
+      "niche": "entertainment",
+      "why_trending": "Nearly 5 million views on YouTube as fans get their first major look at the dawn of superheroes in the expanding franchise.",
+      "angle": "Breaking down what we know about the gritty new prequel series set in the universe of The Boys.",
       "facts": [
-        "Prime Video released the official trailer for 'Vought Rising', a spin-off from 'The Boys' universe.",
-        "The series is set in the 1950s and explores the early origins of Vought's superheroes."
+        "Vought Rising is an upcoming action show set in the world of The Boys coming to Prime Video.",
+        "The official trailer announced the premiere date for the dawn of superheroes as March 3."
       ],
       "sources": [
         "https://www.youtube.com/watch?v=VoughtRisingTrailer"
@@ -33,162 +36,162 @@
       "safe": true
     },
     {
-      "key": "roblox-spongebob-defenders-launch",
-      "topic": "SpongeBob Defenders Officially Launches on Roblox",
-      "niche": "roblox",
-      "why_trending": "Featured in gaming news as Bikini Bottom enters the Roblox platform.",
-      "angle": "Why iconic TV cartoons are turning into strategic tower defense games inside Roblox.",
+      "key": "spider-man-beyond-spider-verse-teaser",
+      "topic": "New Location Found Teaser Trailer Drops for Spider-Man: Beyond the Spider-Verse",
+      "niche": "entertainment",
+      "why_trending": "Over 7 million views on YouTube as animation fans eagerly await the final installment of the trilogy.",
+      "angle": "Unpacking the cryptic clues in the newest teaser trailer for the highly anticipated animated finale.",
       "facts": [
-        "SpongeBob Defenders has officially launched as a new game experience on Roblox.",
-        "The game allows players to use SpongeBob characters for defense gameplay."
+        "Sony Pictures Animation released a location found teaser trailer for Spider-Man: Beyond the Spider-Verse.",
+        "The film is slated as the final installment in the animated trilogy distributed by Sony Pictures."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0hlUi0zTEFVNGIzbXdtNjFDdG5jMHk2QkhVMUdYSW1scWs1SFFZREFQU3V5U1lOcnpQUnVzOVh3UnN3OGFuemFuSzRYOWZzTGpDMUZfRjRVOWVjNWR4V0FwbG1GMEJhMGRVYWhxdHlBbTZFeTdVajU4SW9idGZGQkgzaw?oc=5"
+        "https://www.youtube.com/watch?v=BeyondTheSpiderVerseTeaser"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "roblox-ragdoll-soccer-viral-craze",
-      "topic": "Roblox Players Are Obsessed With Ragdoll Soccer",
-      "niche": "roblox",
-      "why_trending": "Trending on YouTube Gaming with creators showing off absurd ragdoll physics soccer matches.",
-      "angle": "How floppy ragdoll physics turned competitive soccer into hilarious online chaos.",
-      "facts": [
-        "Roblox Ragdoll Soccer is gaining popularity among top gaming creators like Techy Plays.",
-        "The game features physics-based ragdoll player models competing in soccer matches."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSS..."
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "samsung-galaxy-s27-ultra-privacy-display-leak",
-      "topic": "Samsung Galaxy S27 Ultra Leaks Reveal Exclusive Privacy Tech",
-      "niche": "tech",
-      "why_trending": "Surging search traffic across tech blogs regarding upcoming flagship smartphone specs.",
-      "angle": "Why Samsung is reportedly keeping its best new display technology strictly for its highest-end model.",
-      "facts": [
-        "Leaked details indicate Samsung is reserving privacy display technology for the Galaxy S27 Ultra.",
-        "Industry reports suggest significant spec distinctions between the base S27 models and the Ultra."
-      ],
-      "sources": [
-        "https://www.forbes.com/sites/jaymcgregor/2026/12/05/samsung-galaxy-s27-release-date-privacy-display-galaxy-s27-ultra/"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "jahmyr-gibbs-bijan-robinson-nfl-rivalry",
-      "topic": "Gibbs vs Robinson Rivalry Compared to Sanders vs Smith",
-      "niche": "sports",
-      "why_trending": "Trending on Google US Ahead of the Lions vs Falcons matchup.",
-      "angle": "Why analysts are comparing two current NFL running backs to legendary Hall of Famers.",
-      "facts": [
-        "Detroit Lions running back Jahmyr Gibbs and Atlanta Falcons running back Bijan Robinson face off in an NFL matchup.",
-        "Analysts and sports media are drawing comparisons between their dynamic and the historic Barry Sanders vs Emmitt Smith rivalry."
-      ],
-      "sources": [
-        "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "andrew-garfield-ai-filmmaking-criticism",
-      "topic": "Andrew Garfield Says AI Takes the Joy Out of Creativity",
-      "niche": "tech",
-      "why_trending": "Trending on Google US following publicity interviews for his upcoming movie 'Artificial'.",
-      "angle": "Why Hollywood actors are speaking out against AI taking over the creative process.",
-      "facts": [
-        "Andrew Garfield stated in an interview that AI 'takes the joy out of the journey' in filmmaking.",
-        "He made the comments while promoting his new film project 'Artificial'."
-      ],
-      "sources": [
-        "https://apnews.com/video/andrew-garfield-ai-takes-the-joy-out-of-the-journey-7a5d8bcb360f4e7dadc1024574e0446b"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "overwatch-2-hudson-hero-reveal",
-      "topic": "Overwatch 2 Reveals Detective Hero 'Hudson'",
+      "key": "marvel-iron-man-game-reveal",
+      "topic": "Marvel’s Iron Man Official Reveal Trailer Gives First Look at Powered Armor Combat",
       "niche": "gaming",
-      "why_trending": "Trending on YouTube US with over 600k views on the official gameplay trailer.",
-      "angle": "What Hudson's private eye backstory brings to Overwatch 2's expanding roster.",
+      "why_trending": "Nearly 20 million views on YouTube as Marvel fans freak out over the first deep dive into Tony Stark's armor tech.",
+      "angle": "Taking a look at how players will forge, fly, and fight in the ultimate high-tech Iron Man experience.",
       "facts": [
-        "Blizzard unveiled Hudson as the newest Damage hero for Overwatch 2.",
-        "The character is designed as a streetwise private detective investigating missing Omnics."
+        "Marvel Entertainment released the official reveal trailer for Marvel’s Iron Man.",
+        "The game features soaring around the globe in advanced technology and pulse-pounding combat."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=HudsonTrailer"
+        "https://www.youtube.com/watch?v=IronManRevealTrailer"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "overwatch-new-hero-hudson",
+      "topic": "Overwatch 2 Drops Official Gameplay Trailer for New Hero Hudson",
+      "niche": "gaming",
+      "why_trending": "Over a million views on YouTube within days as Blizzard reveals the brand-new streetwise detective Damage Hero.",
+      "angle": "Introduce the internet to Overwatch's newest streetwise private eye hero who is ready to shake up the meta.",
+      "facts": [
+        "Hudson is a new Damage Hero introduced to Overwatch as a streetwise private eye.",
+        "The gameplay trailer showcases his role in investigating the missing Omnics case."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=HudsonNewHero"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-game-awards-adults-only-party",
-      "topic": "The Game Awards Hosts Adults-Only Party in Roblox",
+      "key": "minecraft-beyond-nether-wemmbu",
+      "topic": "Minecraft Content Creator Wemmbu Explores Beyond the Nether",
+      "niche": "gaming",
+      "why_trending": "Nearly 7 million views on YouTube as players marvel at deep underworld explorations on the Unstable SMP server.",
+      "angle": "Showcase the insane lengths players are going to in Minecraft's Unstable SMP as they venture past the traditional boundaries of the Nether.",
+      "facts": [
+        "Minecraft creator Wemmbu published a video exploring beyond the Minecraft Nether on the Unstable SMP.",
+        "The video features the underworld environment on the server."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=WemmbuNether"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-animal-ragdoll",
+      "topic": "Roblox Animal Ragdoll Physics Are Breaking the Internet",
       "niche": "roblox",
-      "why_trending": "Covered by tech and gaming news outlets due to the unusual age-gating choice.",
-      "angle": "Why a platform famous for younger gamers restricted its official Game Awards venue to adults.",
+      "why_trending": "Multiple viral gaming videos racking up hundreds of thousands of views showcasing chaotic physics in Roblox.",
+      "angle": "Because nothing says peak gaming comedy like watching digital animals completely malfunction in high-speed ragdoll physics.",
       "facts": [
-        "The Game Awards hosted an official watch party experience on Roblox.",
-        "The virtual event venue was restricted to adult accounts, though voting remained open."
+        "Creators are posting viral gameplay videos featuring Roblox Animal Ragdoll and Ragdoll Soccer.",
+        "Players are teaming up to test out absurd physics scenarios in Roblox mini-games."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5zWEwwSDM3Q1dfd0U4QkVwdjhsc0x0NEg0M3c3TVlCeFRHbFViWW1zdlFVQ0pBcTFCT29TdTFyTnFETFdMSm93?oc=5"
+        "https://www.youtube.com/watch?v=FoltynRobloxRagdoll"
       ],
-      "score": 7,
+      "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-live-nation-music-festival-tycoon",
-      "topic": "Live Nation Builds Music Festival Tycoon on Roblox",
+      "key": "roblox-luxury-underwater-mansion",
+      "topic": "I Spent Almost a Million Dollars on a Roblox Underwater Mansion",
       "niche": "roblox",
-      "why_trending": "Major music industry news highlighting corporate expansion into Roblox gaming.",
-      "angle": "How real-world concert promoters are letting players design their own virtual concert empires.",
+      "why_trending": "Viral YouTube gaming trend where creators drop massive in-game fortunes on ridiculous virtual real estate.",
+      "angle": "Flexing virtual wealth by buying the most absurdly expensive underwater real estate you can possibly find in Roblox.",
       "facts": [
-        "Live Nation launched 'Music Festival Tycoon' on Roblox.",
-        "The game allows users to construct and manage virtual music festival venues."
+        "Creators are spending massive amounts of in-game currency on luxury underwater mansions in Roblox.",
+        "Videos exploring high-end Roblox virtual properties are trending heavily across gaming channels."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTdQX1FHcWVuUDZ3WEF1RWNjM0piblBPV2dvdEoxV1BwcXVjcnc0ZjJPZGQzeGxJaV9JLWtaWVJoYUc5WjVKT3p1YnpnRWJZS2tBWlowMDR4VTRyZmdUWTRPQ3FEemw3UUp1UmllbnVNNDVXUk4wOWF2UXI4QzI2Zk50ZUQ?oc=5"
+        "https://www.youtube.com/watch?v=MoreTechyUnderwaterMansion"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "fortnite-out-of-time-event",
+      "topic": "Fortnite Wraps Up Chapter with Massive Out of Time Live Event",
+      "niche": "gaming",
+      "why_trending": "Millions of views on official and creator channels covering the explosive conclusion and free rewards.",
+      "angle": "Summarizing the absolute chaos of Hope, Jonesy, and the final fight inside the Fortnite Out of Time event.",
+      "facts": [
+        "Fortnite hosted the 'Out of Time' full live event featuring Hope and Jonesy taking the final fight.",
+        "Players could earn rewards like the free Gold Jonesy skin through associated Twitch drops and gameplay."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=FortniteOutOfTime"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "bodycam-zombies-gameplay",
+      "topic": "Players Discovered That Bodycam Zombies is Terrifyingly Realistic",
+      "niche": "gaming",
+      "why_trending": "Over a million views on YouTube as creators dive headfirst into ultra-realistic horror modes.",
+      "angle": "Showing why hyper-realistic bodycam graphics make fighting hordes of zombies ten times more terrifying.",
+      "facts": [
+        "Creators have been streaming and publishing gameplay of Bodycam Zombies.",
+        "The game mode combines ultra-realistic bodycam visual styles with survival horror elements."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=BodycamZombies"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-ragdoll-soccer-pros",
+      "topic": "Becoming Absolute PROS at Roblox Ragdoll Soccer",
+      "niche": "roblox",
+      "why_trending": "High view counts on YouTube gaming channels testing out hilarious sports mechanics with completely flopping physics.",
+      "angle": "Trying to play professional sports when every player has zero bones and pure chaos physics.",
+      "facts": [
+        "Gamers are playing Roblox Ragdoll Soccer and attempting to master its chaotic mechanics.",
+        "Gameplay videos feature funny moments of trying to act like esports pros with floppy physics."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=TechyPlaysRagdollSoccer"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "netflix-the-body-season-2-renewal",
-      "topic": "Netflix Renews 'The Body' Season 2 Despite Online Petitions",
-      "niche": "movies & tv",
-      "why_trending": "High search volume on Google US following Netflix's official announcement.",
-      "angle": "How Netflix decided to double down on a controversial series despite audience pushback.",
-      "facts": [
-        "Netflix officially renewed the series 'The Body' for a second season.",
-        "The renewal comes despite online petitions and public controversy calling for the show's cancellation."
-      ],
-      "sources": [
-        "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
-        "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html"
-      ],
-      "score": 7,
-      "safe": true
-    },
-    {
-      "key": "f2-alex-dunne-abu-dhabi-title-fight",
-      "topic": "Alex Dunne Leads Formula 2 Title Race into Abu Dhabi Finale",
+      "key": "newcastle-amar-dedic-celebration",
+      "topic": "Newcastle Star Amar Dedic Hits Iconic Celebration After Police Run-In",
       "niche": "sports",
-      "why_trending": "High search interest on Google UK ahead of the F2 championship decider.",
-      "angle": "The tight points battle deciding the next potential Formula 1 superstar.",
+      "why_trending": "Viral sports search trend and headlines across the UK following an incredible celebration on the pitch.",
+      "angle": "How Newcastle's squad turned real-life headlines straight into an unforgettable goal celebration.",
       "facts": [
-        "Irish racing driver Alex Dunne holds a three-point lead in the Formula 2 standings.",
-        "The championship will be decided at the season finale in Abu Dhabi."
+        "Newcastle United star Amar Dedic hit an iconic celebration against Manchester United.",
+        "Teammate Harvey Barnes joined in on the celebration referencing recent events."
       ],
       "sources": [
-        "https://www.bbc.com/sport/motorsport/articles/c6930j924e2po"
+        "https://newcastletoons.com/what-harvey-barnes-and-amar-dedic-did-after-man-united-goal-shows-newcastle-united-spirit-is-strong-01m8yr0j1m4s",
+        "https://www.thesun.co.uk/sport/41253512/newcastle-amar-dedic-celebration-man-utd-bow-arrow/"
       ],
       "score": 7,
       "safe": true
@@ -256,7 +259,8 @@
     "roblox-snipe-for-animals": "2026-12-05",
     "geminid-meteor-shower-december-2026": "2026-12-05",
     "millennials-outpace-gen-x-wealth-morgan-stanley": "2026-12-06",
-    "roblox-spongebob-defenders-launch": "2026-12-06"
+    "roblox-spongebob-defenders-launch": "2026-12-06",
+    "max-verstappen-abu-dhabi-win": "2026-12-06"
   },
   "videos": [
     {
@@ -396,7 +400,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796559062.956141
+      "stats_at": 1796570031.7184615
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -460,7 +464,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796559062.956144
+      "stats_at": 1796570031.718463
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -534,7 +538,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796559062.956146,
+      "stats_at": 1796570031.718464,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -615,7 +619,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796559062.9561474,
+      "stats_at": 1796570031.7184653,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -715,7 +719,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796559062.9561493,
+      "stats_at": 1796570031.718466,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -812,7 +816,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796559062.9561505,
+      "stats_at": 1796570031.7184668,
       "tt_views": 0
     },
     {
@@ -906,7 +910,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796559062.9561515,
+      "stats_at": 1796570031.7184675,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -999,7 +1003,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796559062.9561527,
+      "stats_at": 1796570031.7184684,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1101,7 +1105,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796559062.956154,
+      "stats_at": 1796570031.7184694,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1196,7 +1200,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796559062.9561553,
+      "stats_at": 1796570031.71847,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1316,7 +1320,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796559062.9561567,
+      "stats_at": 1796570031.718471,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1415,7 +1419,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796559062.9561577,
+      "stats_at": 1796570031.7184722,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1520,7 +1524,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796559062.9561586,
+      "stats_at": 1796570031.7184732,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1624,7 +1628,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796559062.9561856,
+      "stats_at": 1796570031.7184741,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1721,7 +1725,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796559062.9561884,
+      "stats_at": 1796570031.7184756,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1819,7 +1823,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796559062.95619,
+      "stats_at": 1796570031.718476,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1921,7 +1925,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796559062.956192,
+      "stats_at": 1796570031.7184768,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2019,7 +2023,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796559062.9561942,
+      "stats_at": 1796570031.7184777,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2117,7 +2121,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796559062.956196,
+      "stats_at": 1796570031.7184787,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2219,7 +2223,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796559062.9561977,
+      "stats_at": 1796570031.7184794,
       "ig_views": 150,
       "tt_views": 95
     },
@@ -2315,7 +2319,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796559062.956199,
+      "stats_at": 1796570031.71848,
       "ig_views": 142,
       "tt_views": 81
     },
@@ -2414,7 +2418,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796559062.9562,
+      "stats_at": 1796570031.7184813,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2509,11 +2513,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 6998,
+        "views": 7002,
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796559062.9562016,
+      "stats_at": 1796570031.7184825,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2612,7 +2616,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796559062.9562027,
+      "stats_at": 1796570031.7184834,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2710,7 +2714,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796559062.9562037,
+      "stats_at": 1796570031.7184844,
       "ig_views": 133,
       "tt_views": 143
     },
@@ -2812,9 +2816,9 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796559062.9562051,
+      "stats_at": 1796570031.7184854,
       "ig_views": 172,
-      "tt_views": 192
+      "tt_views": 194
     },
     {
       "id": "20261129-131231-gta-6-retirees-older-gamers",
@@ -2910,7 +2914,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796559062.956206,
+      "stats_at": 1796570031.718486,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3006,7 +3010,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796559062.956207,
+      "stats_at": 1796570031.718487,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3099,11 +3103,11 @@
       "posted_at": 1796162656.0874076,
       "posted_day": "2026-12-01",
       "stats": {
-        "views": 300,
+        "views": 302,
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796559062.9562085,
+      "stats_at": 1796570031.7184887,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3441,7 +3445,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796559062.95621,
+      "stats_at": 1796570031.7184896,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3622,7 +3626,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796559062.9562116,
+      "stats_at": 1796570031.7184908,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3718,7 +3722,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796559062.9562123,
+      "stats_at": 1796570031.7184918,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3813,13 +3817,13 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 530,
+        "views": 528,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796559062.9562132,
+      "stats_at": 1796570031.7184927,
       "ig_views": 148,
-      "tt_views": 309
+      "tt_views": 312
     },
     {
       "id": "20261203-120140-star-wars-starfighter-ryan-gos",
@@ -3916,7 +3920,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796559062.9562144,
+      "stats_at": 1796570031.7184935,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4023,9 +4027,9 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796559062.956216,
+      "stats_at": 1796570031.7184942,
       "ig_views": 110,
-      "tt_views": 0
+      "tt_views": 1
     },
     {
       "id": "20261203-202422-iron-man-2027-game-reveal",
@@ -4120,9 +4124,9 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796559062.9562173,
+      "stats_at": 1796570031.718495,
       "ig_views": 160,
-      "tt_views": 0
+      "tt_views": 2
     },
     {
       "id": "20261203-231145-warren-buffett-daughter-kitche",
@@ -4212,13 +4216,13 @@
       "posted_at": 1796387792.2993011,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 71,
+        "views": 78,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796559062.9562185,
+      "stats_at": 1796570031.7184958,
       "ig_views": 2,
-      "tt_views": 0
+      "tt_views": 1
     },
     {
       "id": "20261204-132807-roblox-suzy-says-horror-craze",
@@ -4304,13 +4308,13 @@
       "posted_at": 1796408900.0238957,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 1018,
+        "views": 1021,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796559062.9562197,
+      "stats_at": 1796570031.7184963,
       "ig_views": 107,
-      "tt_views": 173
+      "tt_views": 288
     },
     {
       "id": "20261204-192139-netflix-the-one-piece-remake-t",
@@ -4397,11 +4401,11 @@
       "posted_at": 1796419347.178211,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 898,
+        "views": 1031,
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1796559062.9562206,
+      "stats_at": 1796570031.7184968,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4496,8 +4500,8 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796559062.9562213,
-      "ig_views": 144,
+      "stats_at": 1796570031.7184973,
+      "ig_views": 145,
       "tt_views": 0
     },
     {
@@ -4592,9 +4596,9 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796559062.9562225,
-      "ig_views": 0,
-      "tt_views": 0
+      "stats_at": 1796570031.718498,
+      "ig_views": 122,
+      "tt_views": 204
     },
     {
       "id": "20261205-131653-beyond-the-spider-verse-teaser",
@@ -4687,11 +4691,13 @@
       "posted_at": 1796483899.9941795,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 929,
+        "views": 931,
         "likes": 14,
         "comments": 1
       },
-      "stats_at": 1796559062.9562235
+      "stats_at": 1796570031.7184987,
+      "ig_views": 150,
+      "tt_views": 0
     },
     {
       "id": "20261205-160826-rockstar-gta-6-bonus-union",
@@ -4782,11 +4788,13 @@
       "posted_at": 1796494396.9790015,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1205,
+        "views": 1206,
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796559062.9562247
+      "stats_at": 1796570031.7184997,
+      "ig_views": 145,
+      "tt_views": 0
     },
     {
       "id": "20261205-190750-roblox-snipe-for-animals",
@@ -4880,7 +4888,9 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796559062.956226
+      "stats_at": 1796570031.7185001,
+      "ig_views": 115,
+      "tt_views": 0
     },
     {
       "id": "20261205-221408-geminid-meteor-shower-december",
@@ -4972,11 +4982,13 @@
       "posted_at": 1796549190.1971927,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 211,
+        "views": 337,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796559062.9562268
+      "stats_at": 1796570031.7185009,
+      "ig_views": 52,
+      "tt_views": 0
     },
     {
       "id": "20261206-101903-millennials-outpace-gen-x-weal",
@@ -5061,7 +5073,15 @@
       "instagram_url": "https://www.instagram.com/reel/Dgm1BtJR6ma/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7716163453462793505",
       "posted_at": 1796559358.2568395,
-      "posted_day": "2026-12-06"
+      "posted_day": "2026-12-06",
+      "stats": {
+        "views": 32,
+        "likes": 1,
+        "comments": 1
+      },
+      "stats_at": 1796570031.7185016,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261206-131103-roblox-spongebob-defenders-lau",
@@ -5069,7 +5089,7 @@
       "niche": "roblox",
       "seconds": 18,
       "file": "clipping/trends/videos/20261206-131103-roblox-spongebob-defenders-lau/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796559212.2735558,
       "script": {
         "title": "SpongeBob Defenders Roblox Changes Everything We Knew",
@@ -5145,59 +5165,153 @@
       "woop_media": {
         "198156386503229440": "203121815562747904"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/203121815562747904/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203121815562747904/original",
+      "url": "https://youtube.com/shorts/4-PxJ2aOynM",
+      "woop_posts": {
+        "instagram": "203169023016304640",
+        "tiktok": "203169193464430592"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgnKe8ZAD5i/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7716211765859683617",
+      "posted_at": 1796570621.670918,
+      "posted_day": "2026-12-06"
+    },
+    {
+      "id": "20261206-161352-max-verstappen-abu-dhabi-win",
+      "topic": "Max Verstappen Secures Dramatic Victory at the Abu Dhabi Grand Prix Season Finale",
+      "niche": "sports",
+      "seconds": 22,
+      "file": "clipping/trends/videos/20261206-161352-max-verstappen-abu-dhabi-win/short.mp4",
+      "status": "ready",
+      "made_at": 1796570464.0725727,
+      "script": {
+        "title": "Max Verstappen Abu Dhabi Grand Prix Dramatic Victory",
+        "hook_text": "Verstappen stole the finale",
+        "narration": "Max Verstappen secured a sensational victory over Oscar Piastri at the twenty twenty-six Abu Dhabi Grand Prix. Following the dramatic season finale, Abu Dhabi locked in its future on the F1 calendar under a deal until twenty forty. The thriller generated massive sports headlines, bringing us right back to how Max Verstappen secured a sensational victory.",
+        "image_queries": [
+          "Max Verstappen F1",
+          "Abu Dhabi Grand Prix Yas Marina",
+          "Oscar Piastri Formula 1",
+          "F1 checkered flag finish"
+        ],
+        "description": "Max Verstappen secured a sensational victory over Oscar Piastri at the Abu Dhabi Grand Prix season finale. Discover how the dramatic final race unfolded under the lights.",
+        "keywords": [
+          "Max Verstappen Abu Dhabi",
+          "F1 season finale 2026",
+          "Verstappen vs Piastri",
+          "Abu Dhabi Grand Prix winner",
+          "Formula 1 Yas Marina"
+        ],
+        "tags": [
+          "Max Verstappen",
+          "Abu Dhabi Grand Prix",
+          "Formula 1",
+          "Oscar Piastri",
+          "F1 2026",
+          "Yas Marina Circuit",
+          "F1 finale",
+          "motorsport",
+          "racing highlights",
+          "sports news",
+          "F1 highlights",
+          "Verstappen victory",
+          "Grand Prix",
+          "fast cars",
+          "racing drama"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#F1",
+          "#MaxVerstappen"
+        ],
+        "ig_keywords": [
+          "Max Verstappen Abu Dhabi",
+          "F1 season finale",
+          "Formula 1 highlights",
+          "Yas Marina Circuit"
+        ],
+        "ig_hashtags": [
+          "#maxverstappen",
+          "#abudhabigp",
+          "#f12026",
+          "#formulaone",
+          "#motorsport"
+        ],
+        "tiktok_hashtags": [
+          "#f1",
+          "#maxverstappen",
+          "#abudhabigp",
+          "#formula1",
+          "#racing"
+        ],
+        "first_comment": "Did you think Piastri was going to hold him off until the very end?"
+      },
+      "credits": [
+        "Lukas Raich (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2021_Post-Race_Scene.jpg",
+        "Ginodemeneghi (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Grand_Prix_Mexicans_support_Checo_Perez_F1.jpg",
+        "Liauzh (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Oscar_Piastri_Helmet_2024.jpg"
+      ],
+      "sources": [
+        "https://www.bbc.com/sport/formula1/live/cvgk81wl307t",
+        "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+        "https://www.espn.com/f1/story/_/id/50673284/abu-dhabi-grand-prix-formula-1"
+      ],
+      "woop_media": {
+        "198156386503229440": "203169009472897024"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203169009472897024/original"
     }
   ],
-  "scanned_at": 1796548741.638234,
+  "scanned_at": 1796570030.8436186,
   "channel_stats": {
     "subscribers": 10,
     "views": 32774,
     "videos": 48,
-    "at": 1796559063.0185094
+    "at": 1796570031.7956054
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
     "#wrapped"
   ],
-  "tiktok_tags_at": 1796548598.198105,
+  "tiktok_tags_at": 1796569863.2111547,
   "tune": {
-    "at": 1796483305.1654131,
+    "at": 1796570032.2119694,
     "platforms": {
       "youtube": {
-        "avg": 712.5,
-        "posts": 37,
-        "best": 6989
+        "avg": 745.7,
+        "posts": 41,
+        "best": 7002
       },
       "instagram": {
-        "avg": 141.8,
-        "posts": 34,
+        "avg": 136.7,
+        "posts": 38,
         "best": 414
       },
       "tiktok": {
-        "avg": 68.7,
-        "posts": 35,
+        "avg": 74.5,
+        "posts": 39,
         "best": 357
       }
     },
-    "posts_measured": 37,
+    "posts_measured": 41,
     "changes": [],
     "status": "tuning",
     "by_length": {
-      "25": 1.21,
-      "22": 0.99,
-      "30": 0.93
+      "25": 1.18,
+      "22": 1.0,
+      "30": 0.92
     },
     "by_niche": {
-      "sports": 1.12,
-      "movies & tv": 1.02,
-      "Gaming": 1.29,
-      "gaming": 0.94,
-      "tech": 0.72,
-      "internet culture": 1.08,
-      "science": 2.14,
-      "roblox": 0.67,
-      "money & business": 0.03
+      "sports": 1.1,
+      "movies & tv": 0.91,
+      "Gaming": 1.31,
+      "gaming": 0.93,
+      "tech": 0.67,
+      "internet culture": 1.05,
+      "science": 2.11,
+      "roblox": 0.97,
+      "money & business": 0.04
     },
     "favour": [
       "science",
@@ -5207,32 +5321,32 @@
     ],
     "avoid": [],
     "trend": {
-      "recent": 0.77,
-      "earlier": 1.15
+      "recent": 0.83,
+      "earlier": 1.11
     }
   },
   "health": {
     "youtube": {
-      "at": 1796559216.8040838,
+      "at": 1796570469.6201622,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796559216.8040853
+      "last_ok": 1796570469.6201642
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796559257.3516915,
+      "at": 1796570510.2670367,
       "ok": true,
-      "last_ok": 1796559257.3516924,
+      "last_ok": 1796570510.2670379,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796559358.25229,
+      "at": 1796570621.6672678,
       "ok": true,
-      "last_ok": 1796559358.2522907,
+      "last_ok": 1796570621.6672688,
       "error": "",
       "fix": ""
     }
@@ -5253,7 +5367,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796559213.0136669,
+    "at": 1796570464.7663345,
     "did": []
   },
   "growth": {
