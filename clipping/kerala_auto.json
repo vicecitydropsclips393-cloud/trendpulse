@@ -2695,6 +2695,133 @@
     ]
    },
    "youtube_id": "Ss8o0WPE1Y8"
+  },
+  {
+   "id": "20261206-083017",
+   "status": "scheduled",
+   "made_at": 1796542217.753167,
+   "topic": "How to Spot Fake Germany Visa Agents and Scams",
+   "title": "Agent-nu Paisa Kodukkalle! 🛑 3 Germany Job Scam Warning Signs #shorts",
+   "script": {
+    "topic": "How to Spot Fake Germany Visa Agents and Scams",
+    "title": "Agent-nu Paisa Kodukkalle! 🛑 3 Germany Job Scam Warning Signs #shorts",
+    "desc": "Germany visa-kku agent-nu lakhs kodukkunna munpu ee 3 karyangal ariyuka. Official Germany visa and recruitment facts in Malayalam.",
+    "tags": [
+     "GermanyMalayalam",
+     "GermanyJobScam",
+     "StudyInGermany",
+     "KeralaToGermany",
+     "GermanyVisaMalayalam",
+     "MalayaliInGermany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "AGENT-NU PAISA",
+         "size": 96
+        },
+        {
+         "t": "KODUKKALLE!",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി വിസയ്ക്ക് ഏജന്റിന് ലക്ഷങ്ങൾ കൊടുക്കാൻ പോകുന്നോ? നിൽക്ക്! അവസാനത്തെ പോയിന്റ് അറിയാതെ ഒരു രൂപ പോലും കൊടുക്കരുത്!",
+      "cap": "Germany visa-kku agent-nu lakhs kodukkaruthu! Avasanathe point ettavum important aanu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "2 DAYS-IL OFFER?",
+         "size": 110
+        },
+        {
+         "t": "Orikkalum nadakkilla",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: രണ്ട് ദിവസം കൊണ്ട് ഓഫർ ലെറ്റർ തരാം എന്ന് പറഞ്ഞാൽ തട്ടിപ്പാണ്. ജർമ്മനിയിൽ പ്രോസസ്സിങ്ങിന് ആഴ്ചകൾ എടുക്കും.",
+      "cap": "Onnu: 2 days-il offer letter tharam ennu paranjal scam aanu. Weeks edukkkum."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "GUARANTEED VISA",
+         "size": 110
+        },
+        {
+         "t": "Embassy maathram theerumaa",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ഗ്യാരണ്ടീഡ് വിസ എന്ന് കേട്ടാൽ വിശ്വസിക്കരുത്. വിസ നൽകാൻ ജർമ്മൻ എംബസിക്ക് മാത്രമേ അധികാരമുള്ളൂ.",
+      "cap": "Randu: 'Guaranteed visa' ennu kettal vishwasikkaruthu. Embassy maathrame theerumaanikku."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "3 IMPORTANT",
+         "size": 76
+        },
+        {
+         "t": "EMPLOYER PAYS FEE",
+         "size": 104
+        },
+        {
+         "t": "Ningal kodukkaruthu",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "മൂന്ന്, ഏറ്റവും പ്രധാനം: ജർമ്മൻ നിയമപ്രകാരം ജെനുവിൻ റിക്രൂട്ട്മെന്റ് ഫീസ് കമ്പനിയാണ് നൽകേണ്ടത്, നിങ്ങളല്ല!",
+      "cap": "Moonnu, ettavum important: Genuine recruitment fee company-aanu kodukkendathu, ningal alla!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 130
+        },
+        {
+         "t": "Friend-nu share cheyyu",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ ഇപ്പോൾ തന്നെ ഷെയർ ചെയ്യൂ. ജർമ്മനി പ്ലാൻ ചെയ്യുന്ന ഒരു സുഹൃത്തിന്റെ ലക്ഷങ്ങൾ രക്ഷിക്കാം!",
+      "cap": "Ee video share cheyyu – Germany plan ulla friend-inte lakhs rakshikkaam!"
+     }
+    ]
+   },
+   "youtube_id": "a7NBvH25rYs"
   }
  ],
  "analysis": {
