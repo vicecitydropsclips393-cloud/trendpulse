@@ -2822,6 +2822,115 @@
     ]
    },
    "youtube_id": "a7NBvH25rYs"
+  },
+  {
+   "id": "20261206-113933",
+   "status": "scheduled",
+   "made_at": 1796553573.004498,
+   "topic": "Indian Driving License in Germany Rules",
+   "title": "Indian Driving License Germany-yil Valid Aano? 🚗 6 Months Rule #shorts",
+   "script": {
+    "topic": "Indian Driving License in Germany Rules",
+    "title": "Indian Driving License Germany-yil Valid Aano? 🚗 6 Months Rule #shorts",
+    "desc": "Indian driving license Germany-yil ethra naal upayogikkam? Rules and conversion steps explained in Malayalam. #germany #malayalam",
+    "tags": [
+     "GermanyMalayalam",
+     "DrivingLicenseGermany",
+     "KeralaToGermany",
+     "GermanyRulesMalayalam",
+     "StudyInGermany",
+     "GermanyLifeMalayalam"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "INDIAN LICENSE",
+         "size": 100
+        },
+        {
+         "t": "GERMANY-YIL VALID?",
+         "size": 96
+        }
+       ]
+      },
+      "ml": "ഇന്ത്യൻ ഡ്രൈവിങ് ലൈസൻസ് വെച്ച് ജർമ്മനിയിൽ വണ്ടി ഓടിക്കാൻ പറ്റുമോ? ശ്രദ്ധിക്കുക!",
+      "cap": "Indian driving license vechu Germany-yil vandi odikkan pattumo? Sradhikkuka!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "6 MONTHS ONLY!",
+         "size": 110
+        },
+        {
+         "t": "Anmeldung muthal",
+         "size": 80
+        },
+        {
+         "t": "German translation venam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ എത്തി അൻമെൽഡുങ് കഴിഞ്ഞ് കൃത്യം ആറു മാസം മാത്രമേ ഓടിക്കാൻ പറ്റൂ. ഒഫീഷ്യൽ ട്രാൻസ്ലേഷനും വേണം.",
+      "cap": "Germany-yil ethi Anmeldung kazhinju 6 maasam mathrame odikkan pattoo."
+     },
+     {
+      "scene": {
+       "type": "stop",
+       "y": 520,
+       "line1": "6 MAASAM KAZHINJAAL?",
+       "line1_y": 960,
+       "line1_size": 84
+      },
+      "ml": "ആറു മാസം കഴിഞ്ഞും ഓടിച്ചാൽ അത് ലൈസൻസ് ഇല്ലാതെ ഓടിക്കുന്ന കുറ്റമാണ്. വലിയ ഫൈനും കോർട്ട് കേസും വരും!",
+      "cap": "6 maasam kazhinjum odichal license illathe odikkunna kuttam aanu. Heavy fine!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "UMSCHREIBUNG",
+        "THEORY TEST",
+        "PRACTICAL TEST",
+        "LAKHS LAABHIKKAAM"
+       ],
+       "line1": "GERMAN LICENSE AAKKAAM",
+       "line1_y": 330
+      },
+      "ml": "അവസാനത്തെ കാര്യം. നിങ്ങളുടെ ഇന്ത്യൻ ലൈസൻസ് ജർമ്മൻ ലൈസൻസാക്കി മാറ്റാം. പുതിയതായി പഠിക്കുന്നതിനേക്കാൾ ലക്ഷങ്ങൾ ലാഭിക്കാം!",
+      "cap": "Avasanathe karyam: Indian license German license aakki convert cheyyam. Umschreibung!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ വണ്ടി ഓടിക്കാൻ പ്ലാൻ ഉണ്ടെങ്കിൽ ഈ വീഡിയോ ഇപ്പോൾ തന്നെ സേവ് ചെയ്യൂ!",
+      "cap": "Germany-yil vandi odikkan plan undengil video SAVE cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "KCy5fYGau38"
   }
  ],
  "analysis": {
