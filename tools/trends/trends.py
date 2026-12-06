@@ -100,11 +100,27 @@ funny things players are into right now - from the news-roblox and youtube-gamin
 (absurd game ideas, relatable gamer humour, ironic twists), still only using facts from the sources. NEVER pick for
 this lane: child safety, abuse, lawsuits, crime, scams, malware, cheats/exploits, 'free robux' or codes lists, or
 stock/finance news - those are not comedy topics. Never mock real children or named players."""
-ROBLOX_TONE = """ TONE FOR THIS ONE: a comedy Short about Roblox. Deadpan, playful narrator, relatable gamer jokes, a funny
-twist or punchline every 2-3 sentences, ending on a joke that loops into the first line. Keep every factual claim from
-the sources; the jokes are about the situation, never about real kids. The 3-second hook must be the funniest or most
-absurd fact. Image search terms: use generic gaming images (e.g. 'video game controller', 'gaming setup', 'kids playing
-video games', 'blocky toy figures'); do not request Roblox logos or screenshots."""
+ROBLOX_TONE = """ TONE FOR THIS ONE: a COMEDY Short about Roblox (comedy lane - its goal is SHARES + COMMENTS: people send
+funny Shorts to friends). Comedy craft, use at least three of these:
+- RELATABLE SETUP: open on a situation every player knows ('You join a Roblox game for 5 minutes. It is now 3 AM.')
+  or the single most absurd fact from the sources, said dead-serious. Hook still <= 9 words, funniest word early.
+- MISDIRECTION: set up an expectation, then flip it on the last word of the sentence (the punchline word goes LAST).
+- RULE OF THREE: two normal items, the third absurd ('a sword, a shield, and emotional damage').
+- DEADPAN UNDERSTATEMENT / over-specific exaggeration ('exactly 4,000 hours, give or take a childhood').
+- ESCALATION: each beat more ridiculous than the last; a joke or twist every 2 sentences, no flat info sentences.
+- CALLBACK ENDING: the last line calls back the first joke so the loop restarts on a laugh.
+Narrator persona: a calm, slightly tired documentary voice treating silly gaming news like serious world events.
+End with a light comment bait the audience can answer in one word or a game name (it goes in first_comment too).
+Keep it 18-24 seconds. Keep every factual claim from the sources; jokes are about the situation and gamers in general,
+never about real kids or named players, never mean. Title: funny and searchable ('Roblox' in the first 3 words).
+Image search terms: generic gaming images (e.g. 'video game controller', 'gaming setup', 'blocky toy figures',
+'surprised gamer', 'esports arena'); do not request Roblox logos or screenshots."""
+
+# Personality for every video (comedy upgrade, owner 2026-12-05): faceless channels that grow have a voice.
+PERSONALITY = """ CHANNEL VOICE: confident, quick, a little witty - like a friend who always knows what's going on.
+Add exactly one light witty aside or wry observation per video (never a joke about victims, tragedies, health or
+real people's looks). Speak TO the viewer ('you'), not about 'people'. The second-to-last line may be a 5-word
+follow nudge that still flows into the loop, e.g. 'One trend a day, right here.'"""
 
 
 # ---------------------------------------------------------------- basics
@@ -171,8 +187,24 @@ def telegram(text: str) -> None:
             pass
 
 
+def as_obj(res) -> dict:
+    """The AI sometimes answers a bare JSON list (e.g. the topics array) instead of the object asked for.
+    That crashed the cloud scan 5 times (2-4 Dec): normalise every answer to a dict."""
+    if isinstance(res, dict):
+        return res
+    if isinstance(res, list):
+        if len(res) == 1 and isinstance(res[0], dict) and not {"key", "topic"} & set(res[0]):
+            return res[0]
+        return {"topics": [x for x in res if isinstance(x, dict)], "items": res}
+    return {}
+
+
 def ai_json(system: str, prompt: str) -> dict:
-    """Claude if ANTHROPIC_API_KEY is set, else Gemini."""
+    """Claude if ANTHROPIC_API_KEY is set, else Gemini. Always returns a dict."""
+    return as_obj(_ai_json(system, prompt))
+
+
+def _ai_json(system: str, prompt: str):
     key = os.environ.get("ANTHROPIC_API_KEY")
     if key:
         try:
@@ -343,6 +375,18 @@ def scan() -> list[dict]:
         log(f"trend source tiktok_trending failed (skipped): {str(e)[:120]}")
     if not raw:
         raise RuntimeError("no trend sources worked")
+    # trending hashtag pool from REAL data: tags + #hashtags on today's YouTube trending videos (counted, most used first)
+    from collections import Counter
+    pool = Counter()
+    for it in raw:
+        if str(it.get("from", "")).startswith("youtube"):
+            for tg in (it.get("tags") or []) + re.findall(r"#(\w{3,30})", f"{it.get('title', '')} {it.get('desc', '')}"):
+                tg = re.sub(r"[^\w]", "", str(tg))
+                if 3 <= len(tg) <= 30 and tg.lower() not in {"shorts", "short", "viral", "fyp", "trending"}:
+                    pool["#" + tg] += 1
+    s1 = state()
+    s1["trend_tags"], s1["trend_tags_at"] = [t for t, _ in pool.most_common(60)], time.time()
+    write_json(STATE, s1)
     s = state()
     recent = [k for k, d in s["used"].items() if d >= (date.today() - timedelta(days=4)).isoformat()]
     # learn from our own results (YouTube stats + niche): what our audience actually watched
@@ -372,7 +416,9 @@ Prefer: rising interest, broad appeal, a clear 'why is everyone talking about th
 Return JSON: {{"topics": [{{"key": "short-slug", "topic": "...", "niche": "one of the niches", "why_trending": "...",
 "angle": "the specific curiosity angle for a Short", "facts": ["only facts visible in the sources above"],
 "sources": ["news urls from above"], "score": 1-10, "safe": true}}]}}""")
-    topics = [t for t in res.get("topics", []) if t.get("safe") and t.get("key")]
+    topics = [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("safe") and t.get("key")]
+    for t in topics:  # 'Gaming' and 'gaming' were counted as two niches in the self-tuning
+        t["niche"] = str(t.get("niche") or "").strip().lower()
     topics.sort(key=lambda t: -float(t.get("score", 0)))
     s["topics"], s["scanned_at"] = topics, time.time()
     write_json(STATE, s)
@@ -384,8 +430,32 @@ Return JSON: {{"topics": [{{"key": "short-slug", "topic": "...", "niche": "one o
 
 # ---------------------------------------------------------------- 2. script
 
+def comedy_check(t: dict, sc: dict) -> dict:
+    """Comedy lane: a full rewrite pass deletes every joke (seen 2026-12-05), so only cut sentences that state a
+    false or unsupported FACT and keep the rest of the script word for word."""
+    parts = [p for p in re.split(r"(?<=[.!?])\s+", str(sc.get("narration", "")).strip()) if p]
+    res = ai_json(
+        "You check comedy Shorts for false facts. Jokes, hyperbole and relatable 'you' situations are NOT facts.",
+        f"""SOURCES: {json.dumps(t.get('facts', []) + [t.get('why_trending', '')], ensure_ascii=False)}
+SENTENCES: {json.dumps(dict(enumerate(parts)), ensure_ascii=False)}
+List only the sentence numbers that state a concrete fact (numbers, what a company/person did, records, dates) that
+the sources do NOT support, or that mock a real person or child. Obvious jokes and exaggeration are fine.
+{SAFE_RULES}
+Return JSON: {{"bad": [sentence numbers], "why": ["short reason per number"]}}""")
+    bad = {int(i) for i in res.get("bad", []) if str(i).isdigit()}
+    keep = [p for i, p in enumerate(parts) if i not in bad]
+    if bad:
+        log(f"comedy check removed {len(bad)} sentence(s): {res.get('why')}")
+    if len(" ".join(keep).split()) < 0.5 * len(" ".join(parts).split()):
+        raise RuntimeError("comedy script had too many unsupported facts")
+    sc["narration"] = " ".join(keep)
+    return sc
+
+
 def fact_check(t: dict, sc: dict) -> dict:
     """Second AI pass: drop or soften every claim the sources don't directly support (no defamation, no inventions)."""
+    if str(t.get("niche", "")).lower() == "roblox":
+        return comedy_check(t, sc)
     res = ai_json(
         "You are a strict fact-checker for a news-style YouTube Short. You only trust the SOURCES given.",
         f"""SOURCES (trend data, headlines, video titles): {json.dumps(t.get('facts', []) + [t.get('why_trending', '')], ensure_ascii=False)}
@@ -397,6 +467,11 @@ Rewrite the narration so that EVERY concrete claim (names doing things, numbers,
 is directly supported by the sources. Remove or soften anything that is not ('reportedly', 'fans are saying'
 only if the sources say fans are talking). Keep the hook first sentence strong, keep it about the same length,
 keep a looping last line. {SAFE_RULES}
+{"COMEDY SHORT: obvious jokes, hyperbole, relatable gamer situations addressed to 'you' and absurd comparisons are NOT"
+ " factual claims - KEEP them word for word (the humour is the point). Only fix statements that present a fact about"
+ " the game, a company, numbers or real people. If a joke could be mistaken for a fact, rephrase it so it is clearly"
+ " a joke (e.g. 'probably', 'basically', 'in gamer terms') instead of deleting it." if str(t.get("niche", "")).lower() == "roblox"
+ else "Keep the one witty aside if it states no fact."}
 Return JSON: {{"narration": "...", "removed": ["claims you removed"]}}""")
     new = (res.get("narration") or "").strip()
     if len(new.split()) >= 0.5 * len(sc["narration"].split()):  # never accept an empty/gutted rewrite
@@ -415,7 +490,7 @@ def write_script(t: dict, seconds: int) -> dict:
     words = int(seconds * 2.4)  # edge-tts speaks ~2.5 words/s: keep videos at the length asked
     sc = ai_json(
         "You write viral, factual YouTube Shorts scripts for a faceless trend channel. " + SHORTS_RULES
-        + (ROBLOX_TONE if t.get("niche") == "roblox" else "") + growth_rules(),
+        + (ROBLOX_TONE if str(t.get("niche", "")).lower() == "roblox" else PERSONALITY) + growth_rules(),
         f"""TOPIC: {t['topic']}  (niche: {t.get('niche')})
 WHY TRENDING: {t.get('why_trending')}
 ANGLE: {t.get('angle')}
@@ -433,11 +508,14 @@ Return JSON:
 "ig_keywords": ["3-4 phrases people type into Instagram search for this topic, main one first"],
 "ig_hashtags": ["exactly 5 Instagram hashtags sized for a small account: 2-3 niche (<50k posts, specific to this topic),
 1-2 mid (50k-500k), at most 1 broad; all must describe THIS video; no #follow4follow/#like4like style tags"],
-"tiktok_hashtags": ["4-5 TikTok hashtags: the topic's own tag first, plus any of TODAY'S TIKTOK TRENDING TAGS below
+"tiktok_hashtags": ["4-5 TikTok hashtags: the topic's own tag first, plus any of TODAY'S TRENDING TAGS below
 that truly match this video (never an unrelated trending tag)"],
-"first_comment": "a short question that invites comments"}}
+"first_comment": "a short question that invites comments (answerable in one word)"}}
 
-TODAY'S TIKTOK TRENDING TAGS (use only if they match): {state().get('tiktok_tags', [])[:25]}""")
+TODAY'S TRENDING TAGS (TikTok Creative Center + tags on today's YouTube trending videos; use in ig_hashtags,
+tiktok_hashtags and hashtags ONLY if the tag's subject is literally in this video - e.g. never #spotifywrapped on a
+game video; a matching trending tag is worth a lot, an unrelated one gets the post suppressed):
+{(state().get('tiktok_tags', [])[:25] + state().get('trend_tags', [])[:40])}""")
     sc = fact_check(t, sc)
     # the narration is SPOKEN: drop stage directions / on-screen notes the AI sometimes writes ([Visual: ...], (cut to ...))
     sc["narration"] = re.sub(r"\s{2,}", " ", re.sub(r"\[[^\]]*\]|\((?:visual|cut|b-roll|on-screen|text)[^)]*\)", " ",
@@ -693,8 +771,20 @@ def description(v: dict) -> str:
     if v.get("credits"):
         lines += ["Images:"] + [f"• {c}" for c in v["credits"]] + [""]
     lines += [f"{cfg()['channel_name']}: the internet's biggest trends, explained in under a minute.",
+              cross_promo("youtube"),
               " ".join(dict.fromkeys(["#Shorts"] + [h for h in sc.get("hashtags", []) if h.startswith("#")][:3]))]
     return "\n".join(lines)[:4900]
+
+
+def cross_promo(platform: str) -> str:
+    """Send followers between our own accounts (IG/TikTok had 0 followers while YouTube grows). Handles come from
+    config 'handles' {youtube, instagram, tiktok}; empty = no line."""
+    h = {"youtube": "@trendpulse070", "instagram": "@trendpulse.now", "tiktok": "@trendpulse3767",
+         **(cfg().get("handles") or {})}
+    others = {"youtube": f"Also on Instagram {h['instagram']} and TikTok {h['tiktok']}",
+              "instagram": f"Daily trend Shorts on YouTube {h['youtube']} · TikTok {h['tiktok']}",
+              "tiktok": f"More on YouTube {h['youtube']} + IG {h['instagram']}"}
+    return others.get(platform, "")
 
 
 def clean_tags(tags) -> list[str]:
@@ -717,8 +807,8 @@ def instagram_caption(v: dict) -> str:
     tags = clean_tags(sc.get("ig_hashtags")) or clean_tags(sc.get("hashtags"))[:2]
     tags = list(dict.fromkeys(tags + ["#TrendingNow", "#Explained"]))[:5]
     kw = sc.get("ig_keywords") or sc.get("keywords", [])
-    parts = [title, sc.get("description", "").split("\n")[0], " · ".join(kw[:4]),
-             "Follow for the internet's biggest trends, explained daily 📈", " ".join(tags)]
+    parts = [title, sc.get("description", "").split("\n")[0], sc.get("first_comment", ""), " · ".join(kw[:4]),
+             "Follow for the internet's biggest trends, explained daily 📈", cross_promo("instagram"), " ".join(tags)]
     if v.get("credits"):
         parts.insert(-1, "Images: " + "; ".join(c.split(" http")[0] for c in v["credits"]))
     return "\n\n".join(p for p in parts if p)[:2200]
@@ -730,8 +820,8 @@ def tiktok_caption(v: dict) -> str:
     title = re.sub(r"\s*#shorts\b", "", sc.get("title", v["topic"]), flags=re.I).strip()
     tags = clean_tags(sc.get("tiktok_hashtags")) or clean_tags(sc.get("hashtags"))[:2]
     tags = list(dict.fromkeys(tags + ["#trending", "#explained"]))[:5]
-    return "\n\n".join(p for p in [title, sc.get("description", "").split("\n")[0],
-                                   "Follow for tomorrow's trend 👀", " ".join(tags)] if p)[:2200]
+    return "\n\n".join(p for p in [title, sc.get("description", "").split("\n")[0], sc.get("first_comment", ""),
+                                   "Follow for tomorrow's trend 👀", cross_promo("tiktok"), " ".join(tags)] if p)[:2200]
 
 
 def post_woop(platform: str, v: dict) -> str | None:
@@ -1236,11 +1326,11 @@ def tune() -> dict:
             t["changes"].append(f"lengths {c['durations']} -> {new} ({best}s videos do best)")
             set_cfg(durations=new, base_durations=base)
     t["by_length"] = by_len
-    by_niche = group(lambda v: v.get("niche"))
+    by_niche = group(lambda v: str(v.get("niche") or "").lower())
     ranked = sorted(by_niche, key=by_niche.get, reverse=True)
     t["by_niche"] = by_niche
     t["favour"] = [n for n in ranked if by_niche[n] >= 1.0][:4]
-    t["avoid"] = [n for n in ranked if by_niche[n] < 0.5 and len([1 for v, _ in scored if v.get("niche") == n]) >= 2]
+    t["avoid"] = [n for n in ranked if by_niche[n] < 0.5 and len([1 for v, _ in scored if str(v.get("niche") or "").lower() == n]) >= 2]
     # posts per day: compare the newest third with the rest
     scored.sort(key=lambda vx: vx[0].get("posted_at", 0))
     k = max(2, len(scored) // 3)
