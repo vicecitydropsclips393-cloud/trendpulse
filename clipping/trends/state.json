@@ -1,197 +1,208 @@
 {
   "topics": [
     {
-      "key": "max-verstappen-abu-dhabi-win",
-      "topic": "Max Verstappen Secures Dramatic Victory at the Abu Dhabi Grand Prix Season Finale",
+      "key": "youtube-tv-price-increase",
+      "topic": "YouTube TV Increases Base Plan Price to $90 Per Month",
+      "niche": "tech",
+      "why_trending": "Google searches spiked after subscribers received notices that YouTube TV is raising its monthly price yet again.",
+      "angle": "Why streaming live TV now costs as much as the cable packages people originally cut the cord to escape.",
+      "facts": [
+        "YouTube TV is raising its base subscription plan by $7 per month.",
+        "The new base plan rate is set at $89.99 per month.",
+        "The platform cited the rising cost of content licensing as the primary driver for the increase."
+      ],
+      "sources": [
+        "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/",
+        "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "overwatch-hero-hudson-reveal",
+      "topic": "Overwatch Reveals New Detective Damage Hero Hudson",
+      "niche": "gaming",
+      "why_trending": "Overwatch dropped the official gameplay reveal trailer for its newest hero Hudson, pulling over 1.2 million views rapidly.",
+      "angle": "How Blizzard turned a gritty 1940s-style private investigator into a high-powered damage dealer investigating missing Omnics.",
+      "facts": [
+        "Overwatch officially unveiled Hudson as their newest Damage Hero.",
+        "Hudson is characterized as a streetwise private eye investigating missing Omnics.",
+        "His primary weapon featured in the gameplay trailer is called the Interrogator."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=HudsonGameplayTrailer"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "the-boys-vought-rising-trailer",
+      "topic": "Prime Video Unveils 'Vought Rising' Official Prequel Trailer",
+      "niche": "entertainment",
+      "why_trending": "The official trailer for Vought Rising, the prequel series to The Boys, racked up over 5.3 million views on YouTube within days.",
+      "angle": "What the early days of corporate superheroes looked like before Homelander took over the Seven.",
+      "facts": [
+        "Prime Video released the official trailer for Vought Rising from the world of The Boys.",
+        "The series is set for a March 3 release date.",
+        "The story explores the dawn of corporate-engineered superheroes in the mid-20th century."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=VoughtRisingPrimeTrailer"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "fortnite-out-of-time-finale",
+      "topic": "Fortnite Concludes Storyline With 'Out of Time' Live Event",
+      "niche": "gaming",
+      "why_trending": "Fortnite's official full event video pulled over 1.6 million views alongside millions of live stream viewers watching the mystery of Captain X unfold.",
+      "angle": "How Fortnite just closed out its storyline with a giant Mega Chest and an unmasking twist.",
+      "facts": [
+        "Fortnite hosted its major seasonal live event titled 'Out of Time'.",
+        "The narrative showdown centered on Hope and Jonesy fighting to protect the Mega Chest.",
+        "The event teased the mystery surrounding the identity of Captain X."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=FortniteOutOfTimeFullEvent"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "bodycam-zombies-viral-gameplay",
+      "topic": "Hyper-Realistic Shooter 'Bodycam' Launches Horrifying Zombie Mode",
+      "niche": "gaming",
+      "why_trending": "Gameplay of Bodycam's new zombie mode crossed 1.4 million views on YouTube as viewers reacted to the uncanny photorealism.",
+      "angle": "What happens when you take ultra-realistic bodycam graphics and drop players into a pitch-black zombie outbreak.",
+      "facts": [
+        "The ultra-realistic tactical shooter Bodycam introduced a zombie survival mode.",
+        "The game mimics real-life body-worn camera perspective and lighting to enhance tension.",
+        "Gameplay videos of content creators playing the mode quickly gathered over 1.4 million views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=BodycamZombiesSMii7Y"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "curt-cignetti-byu-cfp-seed",
+      "topic": "Indiana Football Gets No. 9 Playoff Seed to Face BYU as Cignetti Reacts",
       "niche": "sports",
-      "why_trending": "Massive search traffic and multiple sports headlines following the dramatic 2026 F1 season finale at Yas Marina.",
-      "angle": "Break down how Verstappen pulled off a sensational victory over Piastri right at the checkered flag to close out the year.",
+      "why_trending": "Searches for BYU football passed 100,000 after the College Football Playoff bracket revealed Indiana will travel to Provo for the first round.",
+      "angle": "Why Indiana head coach Curt Cignetti is already fired up about traveling to BYU after winning the Big Ten title.",
       "facts": [
-        "Max Verstappen won the final F1 race of the 2026 season at the Abu Dhabi Grand Prix.",
-        "Verstappen secured a sensational victory over Oscar Piastri in the season-finale thriller.",
-        "Abu Dhabi remains on the F1 calendar until 2040 under a new deal."
+        "Indiana was seeded No. 9 in the College Football Playoff bracket.",
+        "Indiana will play a first-round road game against BYU in Provo.",
+        "Coach Curt Cignetti publicly called out the selection committee's seeding in a video following Indiana's conference championship win."
       ],
       "sources": [
-        "https://www.bbc.com/sport/formula1/live/cvgk81wl307t",
-        "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
-        "https://www.espn.com/f1/story/_/id/50673284/abu-dhabi-grand-prix-formula-1"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "vought-rising-trailer-prime",
-      "topic": "Prime Video Drops Official Trailer for The Boys Prequel Series Vought Rising",
-      "niche": "entertainment",
-      "why_trending": "Nearly 5 million views on YouTube as fans get their first major look at the dawn of superheroes in the expanding franchise.",
-      "angle": "Breaking down what we know about the gritty new prequel series set in the universe of The Boys.",
-      "facts": [
-        "Vought Rising is an upcoming action show set in the world of The Boys coming to Prime Video.",
-        "The official trailer announced the premiere date for the dawn of superheroes as March 3."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=VoughtRisingTrailer"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "spider-man-beyond-spider-verse-teaser",
-      "topic": "New Location Found Teaser Trailer Drops for Spider-Man: Beyond the Spider-Verse",
-      "niche": "entertainment",
-      "why_trending": "Over 7 million views on YouTube as animation fans eagerly await the final installment of the trilogy.",
-      "angle": "Unpacking the cryptic clues in the newest teaser trailer for the highly anticipated animated finale.",
-      "facts": [
-        "Sony Pictures Animation released a location found teaser trailer for Spider-Man: Beyond the Spider-Verse.",
-        "The film is slated as the final installment in the animated trilogy distributed by Sony Pictures."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=BeyondTheSpiderVerseTeaser"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "marvel-iron-man-game-reveal",
-      "topic": "Marvel’s Iron Man Official Reveal Trailer Gives First Look at Powered Armor Combat",
-      "niche": "gaming",
-      "why_trending": "Nearly 20 million views on YouTube as Marvel fans freak out over the first deep dive into Tony Stark's armor tech.",
-      "angle": "Taking a look at how players will forge, fly, and fight in the ultimate high-tech Iron Man experience.",
-      "facts": [
-        "Marvel Entertainment released the official reveal trailer for Marvel’s Iron Man.",
-        "The game features soaring around the globe in advanced technology and pulse-pounding combat."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=IronManRevealTrailer"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "overwatch-new-hero-hudson",
-      "topic": "Overwatch 2 Drops Official Gameplay Trailer for New Hero Hudson",
-      "niche": "gaming",
-      "why_trending": "Over a million views on YouTube within days as Blizzard reveals the brand-new streetwise detective Damage Hero.",
-      "angle": "Introduce the internet to Overwatch's newest streetwise private eye hero who is ready to shake up the meta.",
-      "facts": [
-        "Hudson is a new Damage Hero introduced to Overwatch as a streetwise private eye.",
-        "The gameplay trailer showcases his role in investigating the missing Omnics case."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=HudsonNewHero"
+        "https://247sports.com/college/indiana/article/indiana-iu-football-ranked-no-9-in-college-football-playoff-will-play-road-game-at-byu-in-first-round-294000114/",
+        "https://bleacherreport.com/articles/25541885-indianas-curt-cignetti-calls-out-cfp-bracket-selection-committee-video-after-big-ten-title-win"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "minecraft-beyond-nether-wemmbu",
-      "topic": "Minecraft Content Creator Wemmbu Explores Beyond the Nether",
-      "niche": "gaming",
-      "why_trending": "Nearly 7 million views on YouTube as players marvel at deep underworld explorations on the Unstable SMP server.",
-      "angle": "Showcase the insane lengths players are going to in Minecraft's Unstable SMP as they venture past the traditional boundaries of the Nether.",
-      "facts": [
-        "Minecraft creator Wemmbu published a video exploring beyond the Minecraft Nether on the Unstable SMP.",
-        "The video features the underworld environment on the server."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=WemmbuNether"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-animal-ragdoll",
-      "topic": "Roblox Animal Ragdoll Physics Are Breaking the Internet",
+      "key": "roblox-ragdoll-soccer-chaos",
+      "topic": "Roblox Players Attempt Serious Competition in 'Ragdoll Soccer'",
       "niche": "roblox",
-      "why_trending": "Multiple viral gaming videos racking up hundreds of thousands of views showcasing chaotic physics in Roblox.",
-      "angle": "Because nothing says peak gaming comedy like watching digital animals completely malfunction in high-speed ragdoll physics.",
+      "why_trending": "Videos of Roblox players attempting to play coordinated soccer while their characters violently flop like cooked noodles reached hundreds of thousands of views.",
+      "angle": "The comedy of trying to play World Cup-level soccer when your Roblox avatar has no bones.",
       "facts": [
-        "Creators are posting viral gameplay videos featuring Roblox Animal Ragdoll and Ragdoll Soccer.",
-        "Players are teaming up to test out absurd physics scenarios in Roblox mini-games."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=FoltynRobloxRagdoll"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-luxury-underwater-mansion",
-      "topic": "I Spent Almost a Million Dollars on a Roblox Underwater Mansion",
-      "niche": "roblox",
-      "why_trending": "Viral YouTube gaming trend where creators drop massive in-game fortunes on ridiculous virtual real estate.",
-      "angle": "Flexing virtual wealth by buying the most absurdly expensive underwater real estate you can possibly find in Roblox.",
-      "facts": [
-        "Creators are spending massive amounts of in-game currency on luxury underwater mansions in Roblox.",
-        "Videos exploring high-end Roblox virtual properties are trending heavily across gaming channels."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=MoreTechyUnderwaterMansion"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "fortnite-out-of-time-event",
-      "topic": "Fortnite Wraps Up Chapter with Massive Out of Time Live Event",
-      "niche": "gaming",
-      "why_trending": "Millions of views on official and creator channels covering the explosive conclusion and free rewards.",
-      "angle": "Summarizing the absolute chaos of Hope, Jonesy, and the final fight inside the Fortnite Out of Time event.",
-      "facts": [
-        "Fortnite hosted the 'Out of Time' full live event featuring Hope and Jonesy taking the final fight.",
-        "Players could earn rewards like the free Gold Jonesy skin through associated Twitch drops and gameplay."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=FortniteOutOfTime"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "bodycam-zombies-gameplay",
-      "topic": "Players Discovered That Bodycam Zombies is Terrifyingly Realistic",
-      "niche": "gaming",
-      "why_trending": "Over a million views on YouTube as creators dive headfirst into ultra-realistic horror modes.",
-      "angle": "Showing why hyper-realistic bodycam graphics make fighting hordes of zombies ten times more terrifying.",
-      "facts": [
-        "Creators have been streaming and publishing gameplay of Bodycam Zombies.",
-        "The game mode combines ultra-realistic bodycam visual styles with survival horror elements."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=BodycamZombies"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-ragdoll-soccer-pros",
-      "topic": "Becoming Absolute PROS at Roblox Ragdoll Soccer",
-      "niche": "roblox",
-      "why_trending": "High view counts on YouTube gaming channels testing out hilarious sports mechanics with completely flopping physics.",
-      "angle": "Trying to play professional sports when every player has zero bones and pure chaos physics.",
-      "facts": [
-        "Gamers are playing Roblox Ragdoll Soccer and attempting to master its chaotic mechanics.",
-        "Gameplay videos feature funny moments of trying to act like esports pros with floppy physics."
+        "The Roblox game 'Ragdoll Soccer' combines standard soccer rules with erratic ragdoll physics.",
+        "Top YouTube creators scored nearly 500,000 views trying to coordinate plays while avatars continuously collapse and flip.",
+        "Players cannot control balance, causing every tackle and header to trigger uncontrolled airborne ragdoll spins."
       ],
       "sources": [
         "https://www.youtube.com/watch?v=TechyPlaysRagdollSoccer"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-animal-ragdoll-craze",
+      "topic": "Roblox 'Animal Ragdoll' Turns Obstacle Courses Into Total Mayhem",
+      "niche": "roblox",
+      "why_trending": "Viral clips of players swapping humanoid avatars for floppy ragdoll animals have racked up over 650,000 views on YouTube.",
+      "angle": "Why turning into an uncoordinated ragdoll farm animal is the newest meta for Roblox obstacle courses.",
+      "facts": [
+        "Roblox Animal Ragdoll replaces human avatars with physics-driven animal models.",
+        "Players must launch themselves through complex obstacle courses despite having no rigid limbs.",
+        "Videos of the chaos quickly reached over 650,000 views within days."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=FoltynAnimalRagdoll"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "pedro-porro-var-disallowance",
+      "topic": "Pedro Porro's Spectacular Spurs Goal Overturned by VAR Against Fulham",
+      "niche": "sports",
+      "why_trending": "Over 500 Google searches and widespread debate erupted in the UK after Tottenham defender Pedro Porro had a crucial goal ruled out by VAR.",
+      "angle": "The controversial millimeter-tight VAR call that had Tottenham fans in total disbelief against Fulham.",
+      "facts": [
+        "Pedro Porro had an apparent goal disallowed following a VAR review in Tottenham's match against Fulham.",
+        "Former referees and analysts publicly debated the technical interpretation behind the disallowed strike.",
+        "The call heavily impacted the outcome of the Premier League fixture."
+      ],
+      "sources": [
+        "https://uk.sports.yahoo.com/news/keith-hackett-immediately-reacts-pedro-205716194.html",
+        "https://www.standard.co.uk/sport/football/var-porro-tottenham-disallowed-fulham-b1307623.html"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "newcastle-amar-dedic-celebration",
-      "topic": "Newcastle Star Amar Dedic Hits Iconic Celebration After Police Run-In",
+      "key": "de-zerbi-spurs-derby-challenge",
+      "topic": "Roberto De Zerbi Faces Critical North London Derby Test",
       "niche": "sports",
-      "why_trending": "Viral sports search trend and headlines across the UK following an incredible celebration on the pitch.",
-      "angle": "How Newcastle's squad turned real-life headlines straight into an unforgettable goal celebration.",
+      "why_trending": "Searches for Tottenham's managerial outlook surged in the UK ahead of Roberto De Zerbi taking Spurs into the North London Derby against Arsenal.",
+      "angle": "How Roberto De Zerbi is balancing tactical aggression with demanding January transfer reinforcements before facing Arsenal.",
       "facts": [
-        "Newcastle United star Amar Dedic hit an iconic celebration against Manchester United.",
-        "Teammate Harvey Barnes joined in on the celebration referencing recent events."
+        "Roberto De Zerbi leads Tottenham into the high-stakes North London Derby against rivals Arsenal.",
+        "De Zerbi publicly acknowledged that Tottenham need January transfer reinforcements to bridge the gap with league leaders.",
+        "The match marks a pivotal test of his tactical identity at Spurs."
       ],
       "sources": [
-        "https://newcastletoons.com/what-harvey-barnes-and-amar-dedic-did-after-man-united-goal-shows-newcastle-united-spirit-is-strong-01m8yr0j1m4s",
-        "https://www.thesun.co.uk/sport/41253512/newcastle-amar-dedic-celebration-man-utd-bow-arrow/"
+        "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league"
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "roblox-luxury-underwater-mansion",
+      "topic": "Roblox Players Spend $1 Million In-Game on Absurd Underwater Mansions",
+      "niche": "roblox",
+      "why_trending": "A trend of players grinding nearly $1,000,000 in virtual cash just to live underwater in Roblox hit over half a million views.",
+      "angle": "The ridiculous flex of spending a fortune on an underwater mega-mansion that ignores all laws of ocean pressure.",
+      "facts": [
+        "Roblox creators are showcasing underwater mega-mansions costing up to $986,457 in in-game currency.",
+        "The virtual builds feature glass domes, luxury car garages, and swimming pools completely submerged in the ocean.",
+        "Showcase videos of the extravagant builds passed 500,000 views on YouTube."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=MoreTechyUnderwaterMansion"
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "roblox-100-days-at-sea",
+      "topic": "Roblox '100 Days at Sea' Tests Players on Tiny Wooden Rafts",
+      "niche": "roblox",
+      "why_trending": "The ocean survival experience '100 Days at Sea' is seeing a surge in active players and redemption activity across gaming media.",
+      "angle": "Surviving a century of days marooned on a two-plank raft where your biggest enemy is your own crew pushing you into the water.",
+      "facts": [
+        "Roblox 100 Days at Sea challenges players to survive 100 in-game days stranded on open water.",
+        "Players gather drifting resources, expand crude wooden platforms, and fend off ocean threats.",
+        "Gaming news outlets published active update codes as server traffic surged in December."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBraWxwcVBQWEIxb0xKNFctUGpqWHVidUFPc2puMEVhY2N1cVRCLXdzRGktcjdZQlF6RmpGdGRRR0hBT3Npd2R4T21DYmVEMFdDdHRGYWFibnNRTmNzbU9YVU9zX1hucXJmeDhfRXJzckNiV3JpOGQzSTdWbzQ?oc=5"
       ],
       "score": 7,
       "safe": true
@@ -5355,7 +5366,7 @@
       "preview_url": "https://cdn.woopsocial.com/VIDEO/203211625904209920/original"
     }
   ],
-  "scanned_at": 1796570030.8436186,
+  "scanned_at": 1796580978.04581,
   "channel_stats": {
     "subscribers": 10,
     "views": 34144,
@@ -5367,7 +5378,7 @@
     "#lunchinmycity",
     "#wrapped"
   ],
-  "tiktok_tags_at": 1796569863.2111547,
+  "tiktok_tags_at": 1796580873.295608,
   "tune": {
     "at": 1796570032.2119694,
     "platforms": {
@@ -5566,5 +5577,68 @@
         }
       }
     }
-  ]
+  ],
+  "trend_tags": [
+    "#Animation",
+    "#comicverse",
+    "#Action",
+    "#SonyPicturesAnimation",
+    "#SonyPicturesEntertainment",
+    "#SpiderMan",
+    "#SpiderManBeyondtheSpiderVerse",
+    "#2027",
+    "#new",
+    "#Overwatch2",
+    "#Overwatch",
+    "#wemmbu",
+    "#unstablesmp",
+    "#wembu",
+    "#wenbu",
+    "#wemmbuunstablesmp",
+    "#eggchan",
+    "#ytccon",
+    "#PesoPluma",
+    "#action",
+    "#actionshow",
+    "#actionshowprime",
+    "#antonystarr",
+    "#antonystarrhomelander",
+    "#billybutcher",
+    "#AcrosstheSpiderVerse",
+    "#Beyond",
+    "#BeyondtheSpiderVerse",
+    "#HaileeSteinfeld",
+    "#trailer",
+    "#movie",
+    "#2026",
+    "#moviegasm",
+    "#avengersdoomsday",
+    "#horrorskunx",
+    "#skunxhorror",
+    "#horrorskunks",
+    "#horrorskunxmusic",
+    "#horrorskunxchoochoocharles",
+    "#greenyuri",
+    "#crunchyroll",
+    "#anime",
+    "#animepv",
+    "#smii7y",
+    "#smii7yplus",
+    "#lazar",
+    "#gta6",
+    "#florinsalam",
+    "#manele",
+    "#Cash",
+    "#Minecraft",
+    "#comicversemarvel",
+    "#manele2026",
+    "#easportsfc27",
+    "#GTA6",
+    "#kaka",
+    "#Pawan",
+    "#TeluguFilmStars",
+    "#TeluguNews",
+    "#APPolitics"
+  ],
+  "trend_tags_at": 1796580873.302964
 }
