@@ -1,181 +1,195 @@
 {
   "topics": [
     {
-      "key": "geminid-meteor-shower-december-2026",
-      "topic": "The Geminid Meteor Shower and Sky Show Peaking in December",
-      "niche": "science",
-      "why_trending": "Trending on Google UK with over 200+ searches as skywatchers prepare for December celestial events.",
-      "angle": "Why December stargazers are getting a double celestial feature with the Geminid meteor shower alongside Mars and Venus lighting up the sky.",
+      "key": "millennials-outpace-gen-x-wealth-morgan-stanley",
+      "topic": "Millennials Are Wealthier Than Gen X at the Same Age",
+      "niche": "money & business",
+      "why_trending": "Trending on Google search with widespread coverage by financial news outlets.",
+      "angle": "The surprising economic data showing millennials accumulating wealth faster than Gen X did.",
       "facts": [
-        "The 2026 Geminid meteor shower is set to peak in December.",
-        "Venus is dazzling in the night sky while Mars is doubling in brightness alongside the shower."
+        "Morgan Stanley senior economist data shows millennials are outpacing Gen X in wealth at comparable ages.",
+        "The financial report reframes common assumptions regarding millennial wealth accumulation."
       ],
       "sources": [
-        "https://www.space.com/stargaz",
-        "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o"
+        "https://finance.yahoo.com/economy/articles/morgan-stanley-senior-economist-millennials-123000426.html"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "fortnite-infinite-stormbreaker-update",
-      "topic": "Fortnite Infinite Launches With Stormbreaker and Mid-Match Drops",
-      "niche": "gaming",
-      "why_trending": "Official launch trailer on YouTube Trending US with over 766,000 views in hours.",
-      "angle": "The huge mechanical overhaul in Fortnite Infinite that drops winning players straight into active matches with mythical weapons.",
-      "facts": [
-        "Fortnite launched its 'Infinite' update featuring Stormbreaker.",
-        "Winning a Battle Royale match allows players to start a 'Run' and drop directly into the middle of a live match."
-      ],
-      "sources": [],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "roblox-drink-the-entire-ocean",
-      "topic": "Roblox Players Try to Drink the Entire Ocean in Absurd Viral Game",
-      "niche": "roblox",
-      "why_trending": "Trending on YouTube Gaming US with over 127,000 views highlighting the latest bizarre simulator trend.",
-      "angle": "The sheer absurdity of Roblox simulators escalating to players casually consuming trillion-gallon bodies of water for fun.",
-      "facts": [
-        "A viral Roblox game requires players to progressively consume water until they can drink the entire ocean.",
-        "Gaming creators like Techys showcased the ridiculous upgrade path needed to swallow entire seas."
-      ],
-      "sources": [],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "barcelona-champions-league-playstations",
-      "topic": "Barcelona Players Pack PlayStations for Downtime on European Trip",
-      "niche": "sports",
-      "why_trending": "Trending on Google US with 500+ searches and reported by The New York Times Athletic.",
-      "angle": "How professional footballers pass time between massive Champions League fixtures by hauling gaming consoles across Europe.",
-      "facts": [
-        "Barcelona players packed PlayStations for downtime during their Champions League away trip.",
-        "Team members like Lamine Yamal balance elite European football schedules with competitive gaming."
-      ],
-      "sources": [
-        "https://www.nytimes.com/athletic/7836820/2026/12/05/barcelona-gta-champions-league-lamine-yamal/"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "gunner-stockton-georgia-quarterback",
-      "topic": "Gunner Stockton Steps Into the Spotlight as Georgia's Starting Quarterback",
-      "niche": "sports",
-      "why_trending": "Trending on Google US with over 2,000 searches ahead of the SEC Championship.",
-      "angle": "How backup quarterback Gunner Stockton stayed patient at Georgia and finally earned the starting role for college football's biggest stage.",
-      "facts": [
-        "Gunner Stockton has taken over as the starting quarterback for the Georgia Bulldogs.",
-        "ESPN and SEC Network profiled his long journey and persistence to become the 'Top Dawg'."
-      ],
-      "sources": [
-        "https://www.espn.com/video/clip/_/id/50693371/gunner-stockton-always-wanted-top-dawg",
-        "https://www.si.com/onsi/athlete-lifestyle/who-is-gunner-stockton-all-about-the-georgia-bulldogs-star-quarterback"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "overwatch-hudson-hero-trailer",
-      "topic": "Overwatch Reveals Detective Hero Hudson in 'Shot in the Dark'",
-      "niche": "gaming",
-      "why_trending": "Overwatch 2's new hero trailer surged to over 2 million views on YouTube Trending US.",
-      "angle": "The tragic backstory and neo-noir lore behind Hudson, the newest hero entering Overwatch.",
-      "facts": [
-        "PlayOverwatch released the 'Shot in the Dark' animated hero trailer introducing Hudson.",
-        "Hudson is a detective hero reflecting on the post-invasion fallout and the disappearance of his partner, Rigby."
-      ],
-      "sources": [],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "mrbeast-gta-pacifist-challenge",
-      "topic": "MrBeast Gaming Attempts to Play GTA Without Breaking Any Laws",
-      "niche": "internet culture",
-      "why_trending": "YouTube Trending US with over 3.1 million views in under 24 hours.",
-      "angle": "What happens when you treat one of gaming's most chaotic open worlds as a strict law-abiding citizen simulator.",
-      "facts": [
-        "MrBeast Gaming released a video challenging players to play GTA without breaking a single legal code.",
-        "The video racked up over 3.1 million views as players attempted mundane and legal ways to make money in-game."
-      ],
-      "sources": [],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-heat-knife-challenge",
-      "topic": "The +1 Heat Knife Meta Taking Over Roblox Simulators",
-      "niche": "roblox",
-      "why_trending": "Trending on YouTube Gaming US with over 349,000 views on CashBlox.",
-      "angle": "How an old 2016 YouTube trend of glowing 1000-degree knives reincarnated into an addictive Roblox progression game.",
-      "facts": [
-        "The Roblox game '+1 Heat a Knife' grants players stacking heat increments every second to melt through game barriers.",
-        "Content creator CashBlox gained over 340,000 views demonstrating the chaotic late-game overpowered blades."
-      ],
-      "sources": [],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-ragdoll-soccer-trend",
-      "topic": "Roblox Ragdoll Soccer Turns the Beautiful Game Into Pure Physics Chaos",
-      "niche": "roblox",
-      "why_trending": "Trending on YouTube Gaming US with over 226,000 views on Techy Plays.",
-      "angle": "Why Roblox players are abandoning normal sports games to flop helplessly around a pitch in Ragdoll Soccer.",
-      "facts": [
-        "Roblox Ragdoll Soccer strips out traditional controls and replaces them with unpredictable ragdoll physics.",
-        "Creators documented the hilarious difficulty of trying to play 'pro' soccer when characters collapse on every kick."
-      ],
-      "sources": [],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "georgia-vs-texas-sec-clash",
-      "topic": "Texas vs. Georgia Showdown in the SEC Championship Game",
-      "niche": "sports",
-      "why_trending": "Trending on Google US and UK as fans prepare to watch the titanic conference title battle.",
-      "angle": "The stakes surrounding the SEC Championship game between Texas and Georgia and its massive implications on the College Football Playoff field.",
-      "facts": [
-        "Georgia and Texas are facing off in the 2026 SEC Championship game.",
-        "The conference title matchup carries critical seeding implications for the College Football Playoff selection committee."
-      ],
-      "sources": [
-        "https://www.hollywoodreporter.com/tv/tv-news/watch-texas-georgia-sec-championship-game-2026-free-streams-1236769292/",
-        "https://www.espn.com/college-football/story/_/page/gamedayfinal120426/live-cfp-takeaways"
-      ],
-      "score": 7,
-      "safe": true
-    },
-    {
-      "key": "panic-carefully-teaser-trailer",
-      "topic": "Sam Esmail and Julia Roberts Team Up for Thriller 'Panic Carefully'",
+      "key": "vought-rising-the-boys-prequel-trailer",
+      "topic": "Prime Video Debuts Trailer for 1950s 'The Boys' Prequel",
       "niche": "movies & tv",
-      "why_trending": "Teaser trailer pulled over 2.5 million views on Warner Bros YouTube channel within days.",
-      "angle": "Director Sam Esmail's signature paranoia meets an all-star ensemble in the first look at psychological thriller Panic Carefully.",
+      "why_trending": "Trending on YouTube US with nearly 4 million views on the official trailer.",
+      "angle": "How 'Vought Rising' explores the secret origins of superheroes in the 1950s.",
       "facts": [
-        "Warner Bros released the official teaser trailer for the thriller 'Panic Carefully', directed and written by Sam Esmail.",
-        "The film stars Julia Roberts alongside Brian Tyree Henry, Daisy Ridley, and Domhnall Gleeson."
+        "Prime Video released the official trailer for 'Vought Rising', a spin-off from 'The Boys' universe.",
+        "The series is set in the 1950s and explores the early origins of Vought's superheroes."
       ],
-      "sources": [],
+      "sources": [
+        "https://www.youtube.com/watch?v=VoughtRisingTrailer"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-spongebob-defenders-launch",
+      "topic": "SpongeBob Defenders Officially Launches on Roblox",
+      "niche": "roblox",
+      "why_trending": "Featured in gaming news as Bikini Bottom enters the Roblox platform.",
+      "angle": "Why iconic TV cartoons are turning into strategic tower defense games inside Roblox.",
+      "facts": [
+        "SpongeBob Defenders has officially launched as a new game experience on Roblox.",
+        "The game allows players to use SpongeBob characters for defense gameplay."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0hlUi0zTEFVNGIzbXdtNjFDdG5jMHk2QkhVMUdYSW1scWs1SFFZREFQU3V5U1lOcnpQUnVzOVh3UnN3OGFuemFuSzRYOWZzTGpDMUZfRjRVOWVjNWR4V0FwbG1GMEJhMGRVYWhxdHlBbTZFeTdVajU4SW9idGZGQkgzaw?oc=5"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-ragdoll-soccer-viral-craze",
+      "topic": "Roblox Players Are Obsessed With Ragdoll Soccer",
+      "niche": "roblox",
+      "why_trending": "Trending on YouTube Gaming with creators showing off absurd ragdoll physics soccer matches.",
+      "angle": "How floppy ragdoll physics turned competitive soccer into hilarious online chaos.",
+      "facts": [
+        "Roblox Ragdoll Soccer is gaining popularity among top gaming creators like Techy Plays.",
+        "The game features physics-based ragdoll player models competing in soccer matches."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSS..."
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "samsung-galaxy-s27-ultra-privacy-display-leak",
+      "topic": "Samsung Galaxy S27 Ultra Leaks Reveal Exclusive Privacy Tech",
+      "niche": "tech",
+      "why_trending": "Surging search traffic across tech blogs regarding upcoming flagship smartphone specs.",
+      "angle": "Why Samsung is reportedly keeping its best new display technology strictly for its highest-end model.",
+      "facts": [
+        "Leaked details indicate Samsung is reserving privacy display technology for the Galaxy S27 Ultra.",
+        "Industry reports suggest significant spec distinctions between the base S27 models and the Ultra."
+      ],
+      "sources": [
+        "https://www.forbes.com/sites/jaymcgregor/2026/12/05/samsung-galaxy-s27-release-date-privacy-display-galaxy-s27-ultra/"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "jahmyr-gibbs-bijan-robinson-nfl-rivalry",
+      "topic": "Gibbs vs Robinson Rivalry Compared to Sanders vs Smith",
+      "niche": "sports",
+      "why_trending": "Trending on Google US Ahead of the Lions vs Falcons matchup.",
+      "angle": "Why analysts are comparing two current NFL running backs to legendary Hall of Famers.",
+      "facts": [
+        "Detroit Lions running back Jahmyr Gibbs and Atlanta Falcons running back Bijan Robinson face off in an NFL matchup.",
+        "Analysts and sports media are drawing comparisons between their dynamic and the historic Barry Sanders vs Emmitt Smith rivalry."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "andrew-garfield-ai-filmmaking-criticism",
+      "topic": "Andrew Garfield Says AI Takes the Joy Out of Creativity",
+      "niche": "tech",
+      "why_trending": "Trending on Google US following publicity interviews for his upcoming movie 'Artificial'.",
+      "angle": "Why Hollywood actors are speaking out against AI taking over the creative process.",
+      "facts": [
+        "Andrew Garfield stated in an interview that AI 'takes the joy out of the journey' in filmmaking.",
+        "He made the comments while promoting his new film project 'Artificial'."
+      ],
+      "sources": [
+        "https://apnews.com/video/andrew-garfield-ai-takes-the-joy-out-of-the-journey-7a5d8bcb360f4e7dadc1024574e0446b"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "overwatch-2-hudson-hero-reveal",
+      "topic": "Overwatch 2 Reveals Detective Hero 'Hudson'",
+      "niche": "gaming",
+      "why_trending": "Trending on YouTube US with over 600k views on the official gameplay trailer.",
+      "angle": "What Hudson's private eye backstory brings to Overwatch 2's expanding roster.",
+      "facts": [
+        "Blizzard unveiled Hudson as the newest Damage hero for Overwatch 2.",
+        "The character is designed as a streetwise private detective investigating missing Omnics."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=HudsonTrailer"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-game-awards-adults-only-party",
+      "topic": "The Game Awards Hosts Adults-Only Party in Roblox",
+      "niche": "roblox",
+      "why_trending": "Covered by tech and gaming news outlets due to the unusual age-gating choice.",
+      "angle": "Why a platform famous for younger gamers restricted its official Game Awards venue to adults.",
+      "facts": [
+        "The Game Awards hosted an official watch party experience on Roblox.",
+        "The virtual event venue was restricted to adult accounts, though voting remained open."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5zWEwwSDM3Q1dfd0U4QkVwdjhsc0x0NEg0M3c3TVlCeFRHbFViWW1zdlFVQ0pBcTFCT29TdTFyTnFETFdMSm93?oc=5"
+      ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "roblox-underwater-mansion-flex",
-      "topic": "Spending a Million Robux on a Deep-Sea Luxury Estate",
+      "key": "roblox-live-nation-music-festival-tycoon",
+      "topic": "Live Nation Builds Music Festival Tycoon on Roblox",
       "niche": "roblox",
-      "why_trending": "YouTube Gaming US hit with 173,000 views documenting high-roller mansion builds underwater.",
-      "angle": "The ridiculous extremes of luxury roleplay flexing as Roblox players build million-dollar underwater mansions.",
+      "why_trending": "Major music industry news highlighting corporate expansion into Roblox gaming.",
+      "angle": "How real-world concert promoters are letting players design their own virtual concert empires.",
       "facts": [
-        "A viral video by More Techy documented spending an in-game value of $986,457 to complete an underwater luxury mansion.",
-        "The build features extravagant sub-aquatic rooms, glass ceilings, and ultra-expensive underwater decorations."
+        "Live Nation launched 'Music Festival Tycoon' on Roblox.",
+        "The game allows users to construct and manage virtual music festival venues."
       ],
-      "sources": [],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTdQX1FHcWVuUDZ3WEF1RWNjM0piblBPV2dvdEoxV1BwcXVjcnc0ZjJPZGQzeGxJaV9JLWtaWVJoYUc5WjVKT3p1YnpnRWJZS2tBWlowMDR4VTRyZmdUWTRPQ3FEemw3UUp1UmllbnVNNDVXUk4wOWF2UXI4QzI2Zk50ZUQ?oc=5"
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "netflix-the-body-season-2-renewal",
+      "topic": "Netflix Renews 'The Body' Season 2 Despite Online Petitions",
+      "niche": "movies & tv",
+      "why_trending": "High search volume on Google US following Netflix's official announcement.",
+      "angle": "How Netflix decided to double down on a controversial series despite audience pushback.",
+      "facts": [
+        "Netflix officially renewed the series 'The Body' for a second season.",
+        "The renewal comes despite online petitions and public controversy calling for the show's cancellation."
+      ],
+      "sources": [
+        "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
+        "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html"
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "f2-alex-dunne-abu-dhabi-title-fight",
+      "topic": "Alex Dunne Leads Formula 2 Title Race into Abu Dhabi Finale",
+      "niche": "sports",
+      "why_trending": "High search interest on Google UK ahead of the F2 championship decider.",
+      "angle": "The tight points battle deciding the next potential Formula 1 superstar.",
+      "facts": [
+        "Irish racing driver Alex Dunne holds a three-point lead in the Formula 2 standings.",
+        "The championship will be decided at the season finale in Abu Dhabi."
+      ],
+      "sources": [
+        "https://www.bbc.com/sport/motorsport/articles/c6930j924e2po"
+      ],
       "score": 7,
       "safe": true
     }
@@ -240,7 +254,8 @@
     "beyond-the-spider-verse-teaser-reveal": "2026-12-05",
     "rockstar-gta-6-bonus-union": "2026-12-05",
     "roblox-snipe-for-animals": "2026-12-05",
-    "geminid-meteor-shower-december-2026": "2026-12-05"
+    "geminid-meteor-shower-december-2026": "2026-12-05",
+    "millennials-outpace-gen-x-wealth-morgan-stanley": "2026-12-06"
   },
   "videos": [
     {
@@ -380,7 +395,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796505247.738236
+      "stats_at": 1796548742.6570911
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -444,7 +459,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796505247.7382386
+      "stats_at": 1796548742.6570954
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -518,7 +533,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796505247.7382398,
+      "stats_at": 1796548742.6570985,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -599,7 +614,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796505247.7382407,
+      "stats_at": 1796548742.6571004,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -699,7 +714,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796505247.7382421,
+      "stats_at": 1796548742.6571026,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -796,7 +811,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796505247.7382433,
+      "stats_at": 1796548742.657104,
       "tt_views": 0
     },
     {
@@ -890,7 +905,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796505247.7382443,
+      "stats_at": 1796548742.6571057,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -983,7 +998,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796505247.7382457,
+      "stats_at": 1796548742.657107,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1085,7 +1100,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796505247.7382464,
+      "stats_at": 1796548742.6571095,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1180,7 +1195,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796505247.7382474,
+      "stats_at": 1796548742.657111,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1300,7 +1315,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796505247.738248,
+      "stats_at": 1796548742.6571136,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1399,7 +1414,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796505247.7382498,
+      "stats_at": 1796548742.6571152,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1504,7 +1519,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796505247.738251,
+      "stats_at": 1796548742.657117,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1608,7 +1623,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796505247.7382517,
+      "stats_at": 1796548742.6571188,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1705,7 +1720,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796505247.7382526,
+      "stats_at": 1796548742.65712,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1803,7 +1818,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796505247.7382536,
+      "stats_at": 1796548742.6571214,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1905,7 +1920,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796505247.7382545,
+      "stats_at": 1796548742.657123,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2003,7 +2018,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796505247.738256,
+      "stats_at": 1796548742.6571248,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2101,7 +2116,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796505247.7382572,
+      "stats_at": 1796548742.6571264,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2199,11 +2214,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 530,
+        "views": 535,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796505247.738258,
+      "stats_at": 1796548742.657128,
       "ig_views": 150,
       "tt_views": 95
     },
@@ -2295,11 +2310,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQWaL3sCuz/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712923961952062759",
       "stats": {
-        "views": 390,
+        "views": 391,
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796505247.7382588,
+      "stats_at": 1796548742.65713,
       "ig_views": 142,
       "tt_views": 81
     },
@@ -2398,7 +2413,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796505247.73826,
+      "stats_at": 1796548742.6571329,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2493,11 +2508,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 6992,
+        "views": 6998,
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796505247.7382612,
+      "stats_at": 1796548742.6571348,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2596,7 +2611,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796505247.7382622,
+      "stats_at": 1796548742.6571364,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2694,7 +2709,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796505247.7382634,
+      "stats_at": 1796548742.657138,
       "ig_views": 133,
       "tt_views": 143
     },
@@ -2796,7 +2811,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796505247.738264,
+      "stats_at": 1796548742.65714,
       "ig_views": 172,
       "tt_views": 192
     },
@@ -2894,7 +2909,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796505247.738265,
+      "stats_at": 1796548742.6571426,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -2986,11 +3001,11 @@
       "fix_tries": 1,
       "url": "https://youtube.com/shorts/LMT0RIV3de8",
       "stats": {
-        "views": 52,
+        "views": 55,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796505247.7382658,
+      "stats_at": 1796548742.6571445,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3083,11 +3098,11 @@
       "posted_at": 1796162656.0874076,
       "posted_day": "2026-12-01",
       "stats": {
-        "views": 292,
+        "views": 299,
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796505247.738267,
+      "stats_at": 1796548742.6571465,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3425,7 +3440,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796505247.7382681,
+      "stats_at": 1796548742.657148,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3602,11 +3617,11 @@
       "posted_at": 1796230074.263734,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 381,
+        "views": 379,
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796505247.7382693,
+      "stats_at": 1796548742.6571498,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3698,11 +3713,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 668,
+        "views": 673,
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796505247.7382703,
+      "stats_at": 1796548742.6571517,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3797,11 +3812,11 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 513,
+        "views": 527,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796505247.7382712,
+      "stats_at": 1796548742.6571538,
       "ig_views": 148,
       "tt_views": 309
     },
@@ -3900,7 +3915,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796505247.7382724,
+      "stats_at": 1796548742.6571553,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4003,11 +4018,11 @@
       "posted_at": 1796326200.6477861,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 126,
+        "views": 128,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796505247.7382739,
+      "stats_at": 1796548742.6571574,
       "ig_views": 110,
       "tt_views": 0
     },
@@ -4100,11 +4115,11 @@
       "posted_at": 1796377498.1986754,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 952,
-        "likes": 14,
+        "views": 1055,
+        "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796505247.738275,
+      "stats_at": 1796548742.657159,
       "ig_views": 160,
       "tt_views": 0
     },
@@ -4196,11 +4211,11 @@
       "posted_at": 1796387792.2993011,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 60,
+        "views": 66,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796505247.7382767,
+      "stats_at": 1796548742.6571605,
       "ig_views": 2,
       "tt_views": 0
     },
@@ -4288,11 +4303,11 @@
       "posted_at": 1796408900.0238957,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 904,
+        "views": 950,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796505247.7382774,
+      "stats_at": 1796548742.657162,
       "ig_views": 107,
       "tt_views": 173
     },
@@ -4381,11 +4396,11 @@
       "posted_at": 1796419347.178211,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 891,
+        "views": 898,
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796505247.7382782,
+      "stats_at": 1796548742.657164,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4476,11 +4491,11 @@
       "posted_at": 1796462629.6905503,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1009,
+        "views": 1011,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796505247.738279,
+      "stats_at": 1796548742.657166,
       "ig_views": 144,
       "tt_views": 0
     },
@@ -4572,11 +4587,11 @@
       "posted_at": 1796473229.3332884,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 940,
+        "views": 960,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796505247.7382796,
+      "stats_at": 1796548742.6571684,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4671,11 +4686,11 @@
       "posted_at": 1796483899.9941795,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 900,
+        "views": 930,
         "likes": 14,
         "comments": 1
       },
-      "stats_at": 1796505247.7382812
+      "stats_at": 1796548742.6571705
     },
     {
       "id": "20261205-160826-rockstar-gta-6-bonus-union",
@@ -4766,11 +4781,11 @@
       "posted_at": 1796494396.9790015,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 708,
-        "likes": 12,
+        "views": 1183,
+        "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796505247.738282
+      "stats_at": 1796548742.657173
     },
     {
       "id": "20261205-190750-roblox-snipe-for-animals",
@@ -4858,7 +4873,13 @@
       "instagram_url": "https://www.instagram.com/reel/DglOcTfsi45/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7715932408943529255",
       "posted_at": 1796505568.8765159,
-      "posted_day": "2026-12-05"
+      "posted_day": "2026-12-05",
+      "stats": {
+        "views": 923,
+        "likes": 2,
+        "comments": 1
+      },
+      "stats_at": 1796548742.6571746
     },
     {
       "id": "20261205-221408-geminid-meteor-shower-december",
@@ -4866,7 +4887,7 @@
       "niche": "science",
       "seconds": 24,
       "file": "clipping/trends/videos/20261205-221408-geminid-meteor-shower-december/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796505431.7278352,
       "script": {
         "title": "Geminid Meteor Shower Sky Show Is Hiding Something Wild",
@@ -4939,22 +4960,107 @@
       "woop_media": {
         "198156386503229440": "202896245109293056"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/202896245109293056/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/202896245109293056/original",
+      "url": "https://youtube.com/shorts/Ww7M5vSUgss",
+      "woop_posts": {
+        "instagram": "203079173340659712",
+        "tiktok": "203079472147070976"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgmhrK7qXxR/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7716119849746828583",
+      "posted_at": 1796549190.1971927,
+      "posted_day": "2026-12-06"
+    },
+    {
+      "id": "20261206-101903-millennials-outpace-gen-x-weal",
+      "topic": "Millennials Are Wealthier Than Gen X at the Same Age",
+      "niche": "money & business",
+      "seconds": 24,
+      "file": "clipping/trends/videos/20261206-101903-millennials-outpace-gen-x-weal/short.mp4",
+      "status": "ready",
+      "made_at": 1796549041.2072506,
+      "script": {
+        "title": "Millennial Wealth Outpaces Gen X New Report Finds",
+        "hook_text": "Millennials Richer Than Gen X?",
+        "narration": "New Morgan Stanley economic data reveals that millennials are outpacing Gen X in wealth at comparable ages. This financial report reframes common assumptions regarding millennial wealth accumulation, leading to widespread coverage by financial news outlets and trending Google search results. It reframes the entire conversation around generational money, which is why so many people are reading that...",
+        "image_queries": [
+          "Morgan Stanley headquarters exterior finance",
+          "wealth growth chart stock market graph",
+          "millennial professionals working in city",
+          "financial growth money stacked graphics"
+        ],
+        "description": "Millennial wealth is growing faster than previously assumed. New economic report from Morgan Stanley reveals millennials are accumulating wealth faster than Gen X did at the exact same age.",
+        "keywords": [
+          "millennial wealth",
+          "millennials wealthier than gen x",
+          "morgan stanley millennial wealth report",
+          "generational wealth comparison",
+          "gen x wealth vs millennials"
+        ],
+        "tags": [
+          "millennial wealth",
+          "gen x wealth",
+          "millennials vs gen x",
+          "morgan stanley report",
+          "generational wealth",
+          "wealth accumulation",
+          "economic data",
+          "financial trends",
+          "millennial money",
+          "gen x finance",
+          "wealth comparison",
+          "us economy trends",
+          "money stats"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#MillennialWealth",
+          "#GenX"
+        ],
+        "ig_keywords": [
+          "millennial wealth",
+          "millennials vs gen x",
+          "wealth accumulation data",
+          "financial news trends"
+        ],
+        "ig_hashtags": [
+          "#millennialwealth",
+          "#genxwealth",
+          "#wealthdata",
+          "#financialtrends",
+          "#moneytok"
+        ],
+        "tiktok_hashtags": [
+          "#millennialwealth",
+          "#genx",
+          "#moneytok",
+          "#wealth"
+        ],
+        "first_comment": "Are you surprised that millennials are building wealth faster than Gen X did?"
+      },
+      "credits": [],
+      "sources": [
+        "https://finance.yahoo.com/economy/articles/morgan-stanley-senior-economist-millennials-123000426.html"
+      ],
+      "woop_media": {
+        "198156386503229440": "203079159516233728"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203079159516233728/original"
     }
   ],
-  "scanned_at": 1796505247.1111238,
+  "scanned_at": 1796548741.638234,
   "channel_stats": {
-    "subscribers": 11,
-    "views": 28700,
-    "videos": 46,
-    "at": 1796505247.8359962
+    "subscribers": 10,
+    "views": 32774,
+    "videos": 47,
+    "at": 1796548742.7456076
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
     "#wrapped"
   ],
-  "tiktok_tags_at": 1796505163.233789,
+  "tiktok_tags_at": 1796548598.198105,
   "tune": {
     "at": 1796483305.1654131,
     "platforms": {
@@ -5007,26 +5113,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796505437.0555606,
+      "at": 1796549047.6949186,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796505437.0555634
+      "last_ok": 1796549047.6949205
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796505477.7715333,
+      "at": 1796549118.9633312,
       "ok": true,
-      "last_ok": 1796505477.7715344,
+      "last_ok": 1796549118.9633324,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796505568.8717747,
+      "at": 1796549190.1920366,
       "ok": true,
-      "last_ok": 1796505568.8717756,
+      "last_ok": 1796549190.1920376,
       "error": "",
       "fix": ""
     }
@@ -5047,7 +5153,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796505432.4575033,
+    "at": 1796549042.381412,
     "did": []
   },
   "growth": {
