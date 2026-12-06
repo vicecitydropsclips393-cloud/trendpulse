@@ -2931,6 +2931,132 @@
     ]
    },
    "youtube_id": "KCy5fYGau38"
+  },
+  {
+   "id": "20261206-144422",
+   "status": "scheduled",
+   "made_at": 1796564662.727564,
+   "topic": "3 Best Websites to Find Jobs in Germany",
+   "title": "Germany-yil Job Nokkaan Ee 3 Websites Mathi! 🇩🇪 | Find Jobs in Germany Malayalam #shorts",
+   "script": {
+    "topic": "3 Best Websites to Find Jobs in Germany",
+    "title": "Germany-yil Job Nokkaan Ee 3 Websites Mathi! 🇩🇪 | Find Jobs in Germany Malayalam #shorts",
+    "desc": "Germany-yil direct job nokkan 3 official websites. Save this short for your Germany job search!",
+    "tags": [
+     "germanyjobs",
+     "malayalam",
+     "keralatogermany",
+     "jobsearch",
+     "workingermany",
+     "germanyvisa"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "AGENT-NU PAISA VENDA!",
+         "size": 90
+        },
+        {
+         "t": "3 BEST JOB WEBSITES",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ജോലി കണ്ടെത്താൻ ഏജന്റിന് പണം കൊടുക്കേണ്ട! ഈ മൂന്ന് വെബ്സൈറ്റുകൾ മാത്രം മതി!",
+      "cap": "Germany-yil joli kandethan agent-nu paisa kodokkenda! Ee 3 websites mathram mathi!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1 OFFICIAL GOVT PORTAL",
+         "size": 76
+        },
+        {
+         "t": "make-it-in-germany.com",
+         "size": 84
+        },
+        {
+         "t": "Official jobs + visa detai",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: മേക് ഇറ്റ് ഇൻ ജർമ്മനി ഡോട്ട് കോം. ജർമ്മൻ ഗവൺമെന്റിന്റെ ഒഫീഷ്യൽ പോർട്ടൽ ആണ് ഇത്.",
+      "cap": "Onnu: make-it-in-germany.com. German government-inte official portal aanu ithu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2 FEDERAL EMPLOYMENT AGENC",
+         "size": 70
+        },
+        {
+         "t": "arbeitsagentur.de",
+         "size": 90
+        },
+        {
+         "t": "Germany's biggest job boar",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ആർബൈറ്റ്സ് ആഗെന്തൂർ ഡോട്ട് ഡിഇ. ജർമ്മനിയിലെ ഗവൺമെന്റ് എംപ്ലോയ്മെന്റ് ഏജൻസി വെബ്സൈറ്റ്.",
+      "cap": "Randu: arbeitsagentur.de. Germany-yile government employment agency website."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3 DIRECT COMPANY PORTALS",
+         "size": 74
+        },
+        {
+         "t": "STEPSTONE & LINKEDIN",
+         "size": 90
+        },
+        {
+         "t": "Avasanathe point ettavum m",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: സ്റ്റെപ്പ് സ്റ്റോണും ലിങ്ക്ഡ് ഇന്നും. കമ്പനികൾ നേരിട്ട് വിസ സ്പോൺസർഷിപ്പ് ഉള്ള ജോലികൾ ഇടുന്ന സ്ഥലം.",
+      "cap": "Moonnu: StepStone-um LinkedIn-um. Company-kal neritte visa sponsorship jobs idunna sthalam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany job search-nu vena",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "പിന്നീട് ജോലികൾ അപ്ലൈ ചെയ്യാൻ ഈ വീഡിയോ സേവ് ചെയ്തു വെക്കൂ! കേരള ടു ജർമ്മനി!",
+      "cap": "Pinneedu jobs apply cheyyan ee video SAVE cheyyu! Kerala to Germany!"
+     }
+    ]
+   },
+   "youtube_id": "gIHvOGo0t6A"
   }
  ],
  "analysis": {
