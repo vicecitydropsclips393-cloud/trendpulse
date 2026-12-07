@@ -137,11 +137,16 @@ never copy titles): {json.dumps([f"{x['views']} views: {x['title']}" for x in an
 Format = exactly like these existing Shorts (scene dict, Malayalam line spoken by the voice, Manglish caption):
 {examples()}
 
-Rules: 4-6 scenes, 20-35 seconds total spoken. Scene 1 = hook (a surprising fact or a question, with "shake": true).
+Rules: 4-6 scenes, 20-35 seconds total spoken. Scene 1 = THE HOOK, it decides if people keep watching: on screen
+max 6 words, spoken line under 3 seconds, the most surprising word first (a money number, a costly mistake, a
+'nobody tells you' secret or a direct question to the viewer), with "shake": true. Then a curiosity line in scene 2
+('pakshe oru problem und...'). Title must start with the same hook.
 Last scene type "end" with ONE CTA: SAVE CHEYYU or SHARE CHEYYU (see virality rules). Allowed scene types: lines, list, end, stop.
 On-screen text = short CAPS Manglish (max ~22 chars per line). Malayalam line = Malayalam script only, short sentences.
 Return JSON: {{"topic": "short English topic", "title": "YouTube title, Manglish hook + English keyword + #shorts, max 90 chars",
  "desc": "2 lines Manglish + English keywords", "tags": ["5-8 tags"],
+ "broll": ["3-4 short ENGLISH search terms for REAL-LIFE background footage that matches the scenes, concrete places/things,
+           e.g. 'Frankfurt train station', 'German supermarket', 'hospital corridor', 'Kerala backwaters', 'airport departure'"],
  "scenes": [{{"scene": {{...scene dict...}}, "ml": "Malayalam line", "cap": "Manglish caption"}}]}}""")
     scenes = [x for x in sc.get("scenes", []) if isinstance(x, dict) and (x.get("scene") or {}).get("type") in TYPES
               and x.get("ml") and x.get("cap")]
@@ -195,6 +200,15 @@ def fix_scene(sc: dict) -> dict | None:
     return out
 
 
+def pick_clips(lines: list[str]) -> list[int]:
+    """AI check of footage candidates: on-topic + safe for a friendly info channel."""
+    r = ai_json("You choose background footage for a friendly Malayalam info Short about moving to Germany.",
+                "Candidates:\n" + "\n".join(lines) + "\nKeep only clips that clearly fit everyday life, cities, travel, "
+                "study, work, hospitals/nursing, food or Kerala/Germany scenery. REJECT war, attacks, accidents, protests, "
+                "politics, religion, ads/brands, sports events, anything sad or violent. Return JSON {\"keep\": [numbers, best first]}")
+    return [int(i) for i in r.get("keep", []) if str(i).isdigit()]
+
+
 def build(sc: dict, vid: str) -> Path:
     from piper import PiperVoice, SynthesisConfig
     voice = PiperVoice.load(VOICE)
@@ -224,6 +238,15 @@ def build(sc: dict, vid: str) -> Path:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(filt), "-map", "[v]", str(vo)], check=True)
     spec = {"duration": dur, "logo": str(BRAND / "profile-picture.png"), "voice": str(vo), "scenes": scenes, "captions": caps,
             "presenter": str(BRAND / "meera-ai-host.png"), "stills": []}
+    try:  # real-life footage behind the scenes (falls back to the animated background)
+        import broll
+        bgv, credits = broll.fetch(sc.get("broll") or [sc.get("topic", "Germany city")], dur, work / "broll", pick_clips)
+        if bgv:
+            spec["bg_video"] = bgv
+            sc["credits"] = credits
+            log(f"real footage: {len(credits)} clips")
+    except Exception as e:  # noqa: BLE001
+        log(f"real footage skipped: {str(e)[:120]}")
     (work / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
     out = work / "short.mp4"
     r = subprocess.run([sys.executable, str(VID / "make_short.py"), str(work / "spec.json"), str(out)],
@@ -244,7 +267,8 @@ def upload(sc: dict, mp4: Path, vid: str) -> str:
     if dup:
         log(f"'{sc['title']}' is already on the channel ({dup}) - not uploading twice")
         return dup
-    body = {"snippet": {"title": sc["title"][:100], "description": sc.get("desc", "") + kp.FOOT,
+    credit = ("\n\nFootage: " + "; ".join(sc["credits"])) if sc.get("credits") else ""
+    body = {"snippet": {"title": sc["title"][:100], "description": sc.get("desc", "") + kp.FOOT + credit,
                         "tags": (sc.get("tags") or [])[:10] + kp.BASE_TAGS, "categoryId": "27",
                         "defaultLanguage": "ml", "defaultAudioLanguage": "ml"},
             "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,

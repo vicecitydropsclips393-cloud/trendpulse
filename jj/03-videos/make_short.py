@@ -38,12 +38,32 @@ for y in range(H):
 glow = Image.new("RGB", (W, H), (0, 0, 0)); ImageDraw.Draw(glow).ellipse((-200, 300, 1280, 1500), fill=(40, 60, 120)); glow = glow.filter(ImageFilter.GaussianBlur(220))
 bg = Image.blend(bg, Image.eval(glow, lambda v: v), 0.35)
 
+# real-life footage behind everything (spec["bg_video"], made by tools/kerala/broll.py), else the animated gradient
+BGV = None
+if spec.get("bg_video"):
+    BGV = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", spec["bg_video"], "-t", str(DUR),
+                            "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+                            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    # darker band behind the text area + soft top/bottom fade so captions stay readable on any footage
+    SHADE = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(SHADE)
+    for y in range(H):
+        k = abs(y - H * 0.42) / (H * 0.58)
+        sd.line([(0, y), (W, y)], fill=(5, 8, 15, int(150 - 60 * min(1, k) + (70 if y < 200 or y > H - 260 else 0))))
+_last_bg = [None]
+
 def frame_bg(t):
-    im = bg.copy(); d = ImageDraw.Draw(im, "RGBA")
-    off = (t * 60) % 240  # slow drifting flag stripes
-    for i in range(-2, 12):
-        x = i * 240 - off
-        d.polygon([(x, H), (x + 60, H), (x + 60 + 700, 0), (x + 700, 0)], fill=FLAG[i % 6] + (10,))
+    if BGV:
+        raw = BGV.stdout.read(W * H * 3)
+        if len(raw) == W * H * 3:
+            _last_bg[0] = Image.frombytes("RGB", (W, H), raw)
+        im = (_last_bg[0] or bg).copy().convert("RGBA"); im.alpha_composite(SHADE); im = im.convert("RGB")
+        d = ImageDraw.Draw(im, "RGBA")
+    else:
+        im = bg.copy(); d = ImageDraw.Draw(im, "RGBA")
+        off = (t * 60) % 240  # slow drifting flag stripes
+        for i in range(-2, 12):
+            x = i * 240 - off
+            d.polygon([(x, H), (x + 60, H), (x + 60 + 700, 0), (x + 700, 0)], fill=FLAG[i % 6] + (10,))
     # top bar
     d.rectangle((0, 0, W, 150), fill=(5, 8, 15, 230))
     for i, c in enumerate(FLAG): d.rectangle((60 + i * 22, 62, 60 + i * 22 + 20, 88), fill=c)
@@ -228,6 +248,7 @@ for i in range(N):
     ff.stdin.write(im.convert("RGB").tobytes())
     if i in spec.get("stills", []): im.convert("RGB").save(OUT + f".still{i}.jpg", quality=80)
 ff.stdin.close(); ff.wait()
+if BGV: BGV.kill()
 
 # soft beat: low kick every 0.5s + quiet pad, kept low so a voiceover sits on top
 beat = (f"aevalsrc='0.35*sin(2*PI*55*t)*exp(-12*mod(t,0.5))+0.05*sin(2*PI*220*t)*sin(2*PI*0.25*t)+0.04*sin(2*PI*329.6*t)*sin(2*PI*0.25*t)':s=44100:d={DUR}")
