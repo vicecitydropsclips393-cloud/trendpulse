@@ -3306,6 +3306,138 @@
      }
     ]
    }
+  },
+  {
+   "id": "20261207-062820",
+   "status": "scheduled",
+   "made_at": 1796621300.962326,
+   "topic": "German Work Culture and Work-Life Balance",
+   "title": "Germany-yil Office Kazhinjal Boss Call Cheyyilla! 🇩🇪 Work Culture Malayalam #shorts",
+   "script": {
+    "topic": "German Work Culture and Work-Life Balance",
+    "title": "Germany-yil Office Kazhinjal Boss Call Cheyyilla! 🇩🇪 Work Culture Malayalam #shorts",
+    "desc": "German work culture features 30 days paid leave and no work calls after 5 PM. Germany jobs work life balance explained in Malayalam.",
+    "tags": [
+     "Germany Malayalam",
+     "Germany Work Culture",
+     "Jobs in Germany",
+     "Kerala to Germany",
+     "Germany Life",
+     "Life in Germany"
+    ],
+    "broll": [
+     "German modern office building exterior",
+     "Person shutting laptop at 5 pm smiling",
+     "Frankfurt city park relax sunny day",
+     "German train station clock sharp time"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "WORK AFTER 5 PM?",
+         "size": 90
+        },
+        {
+         "t": "BOSS CALL CHEYYILLA!",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ വർക്ക് കഴിഞ്ഞാൽ ബോസ് വിളിച്ച് ശല്യം ചെയ്യില്ല എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil work kazhinjal boss vilichu shalyam cheyyilla ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "30 DAYS PAID LEAVE",
+         "size": 110
+        },
+        {
+         "t": "Paisa kittum, leave edukka",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: വർഷത്തിൽ സർക്കാര് 30 ദിവസം പെയ്ഡ് ലീവ് തരും. പേടിക്കാതെ നാട്ടിൽ പോകാം!",
+      "cap": "Onnu: Varshathil sarkkar 30 days paid leave tharum. Pedikkathe naattil pokam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "SICK LEAVE",
+         "size": 130
+        },
+        {
+         "t": "Aadya 3 days doctor note v",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "രണ്ട്: സുഖമില്ലെങ്കിൽ റെസ്റ്റ് എടുക്കാം. ആദ്യ മൂന്ന് ദിവസം ഡോക്ടർ ലെറ്റർ പോലും വേണ്ട!",
+      "cap": "Randu: Sukhamillengil rest edukkam. Aadya 3 days doctor letter polum venda!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "PUNCTUALITY",
+         "size": 120
+        },
+        {
+         "t": "Time-nu varanam, Time-nu p",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: കൃത്യ സമയത്ത് ജോലിക്ക് എത്തണം. അഞ്ച് മണിയായാൽ കൃത്യമായി ഇറങ്ങാം!",
+      "cap": "Moonnu: Krithya samayathu jolikku ethanam. 5 o clock aayaal erangam!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Kerala-yile friend-nu ayai",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ നാട്ടിലെ സുഹൃത്തുക്കൾക്ക് ഷെയർ ചെയ്യൂ! കൂടുതൽ വിവരങ്ങൾക്ക് ഫോളോ ചെയ്യൂ!",
+      "cap": "Ee video naattile friends-nu share cheyyu! Kooduthal details-nu follow cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "OH2R3VOkuPI"
   }
  ],
  "analysis": {
