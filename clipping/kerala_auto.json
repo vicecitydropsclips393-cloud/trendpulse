@@ -3698,6 +3698,133 @@
     ]
    },
    "youtube_id": "E_K4KbcAi4o"
+  },
+  {
+   "id": "20261207-150006",
+   "status": "scheduled",
+   "made_at": 1796652006.624338,
+   "topic": "WG Room Rent Scam in Germany",
+   "title": "ROOM KITTYKKAN PAADU ANNU! 🏠 Germany WG Room Scam #shorts",
+   "script": {
+    "topic": "WG Room Rent Scam in Germany",
+    "title": "ROOM KITTYKKAN PAADU ANNU! 🏠 Germany WG Room Scam #shorts",
+    "desc": "Germany-yil room kittuvan nalla paadannu. Ee 3 room scam thettukal ozhivakku! Kerala to Germany.",
+    "tags": [
+     "germany",
+     "malayalam",
+     "wg",
+     "roomrent",
+     "keralatogermany",
+     "germanytips",
+     "shorts"
+    ],
+    "broll": [
+     "German apartment interior room",
+     "student typing laptop frustrated",
+     "keys handed over apartment",
+     "Berlin street walking"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "ROOM KITTAN",
+         "size": 100
+        },
+        {
+         "t": "SCAM AAKALLE!",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ റൂം തപ്പിയെടുക്കുമ്പോൾ പണം നഷ്ടപ്പെടാൻ വലിയ ചാൻസ് ഉണ്ട്!",
+      "cap": "Germany-yil room thappiyedkkumbol panam nashtappedan chance undu!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "MUNPU PAISA",
+         "size": 120
+        },
+        {
+         "t": "Kodukkalle!",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: നേരിട്ട് കാണാതെ അഡ്വാൻസ് പൈസ ഒരുകാരണവശാലും അയക്കരുത്.",
+      "cap": "Onnu: Neritte kaanathe advance paisa orukaaranavashalum ayakkaruthu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "FAKE LANDLORD",
+         "size": 110
+        },
+        {
+         "t": "Key anaykkum",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "രണ്ട്: നാട്ടിലിരുന്ന് താക്കോൽ കൊറിയർ അയക്കാം എന്ന് പറഞ്ഞാൽ ഫേക്ക് ആണ്.",
+      "cap": "Randu: Naattilirunnu thaakkol courier ayakkam ennu paranjaal fake aanu."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "WG-GESUCHT",
+        "IMMOBILIEN",
+        "EBAY KLEIN"
+       ],
+       "line1": "SAFE WEBSITES",
+       "line1_y": 330,
+       "footer": "Ivide mathram nokku"
+      },
+      "ml": "മൂന്ന്: വിശ്വസ്തമായ വെബ്‌സൈറ്റുകൾ മാത്രം ഉപയോഗിക്കുക. അവകാശപ്പെട്ട അവസാനത്തെ പോയിന്റ് ഇതാണ്.",
+      "cap": "Moonnu: Vishwasthamaya websites mathram upayogikkuka. Avasanathe point ithan."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Germany varunna friend-nu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിലേക്ക് വരുന്ന നിങ്ങളുടെ സുഹൃത്തിന് ഈ വീഡിയോ ഉടൻ ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany-lekku varunna ningalude suhruthinu ee video udan share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "B-3ZYie-V2I"
   }
  ],
  "analysis": {
