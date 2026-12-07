@@ -1,208 +1,197 @@
 {
   "topics": [
     {
-      "key": "youtube-tv-price-increase",
-      "topic": "YouTube TV Increases Base Plan Price to $90 Per Month",
-      "niche": "tech",
-      "why_trending": "Google searches spiked after subscribers received notices that YouTube TV is raising its monthly price yet again.",
-      "angle": "Why streaming live TV now costs as much as the cable packages people originally cut the cord to escape.",
-      "facts": [
-        "YouTube TV is raising its base subscription plan by $7 per month.",
-        "The new base plan rate is set at $89.99 per month.",
-        "The platform cited the rising cost of content licensing as the primary driver for the increase."
-      ],
-      "sources": [
-        "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/",
-        "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "overwatch-hero-hudson-reveal",
-      "topic": "Overwatch Reveals New Detective Damage Hero Hudson",
+      "key": "minecraft-exploring-beyond-nether",
+      "topic": "Minecraft Player Pushes Beyond the Boundaries of the Nether",
       "niche": "gaming",
-      "why_trending": "Overwatch dropped the official gameplay reveal trailer for its newest hero Hudson, pulling over 1.2 million views rapidly.",
-      "angle": "How Blizzard turned a gritty 1940s-style private investigator into a high-powered damage dealer investigating missing Omnics.",
+      "why_trending": "Wemmbu's epic Nether boundary exploration video exploded with nearly 9 million views on YouTube.",
+      "angle": "What happens when a player breaks game world borders to explore uncharted void space beyond the Nether.",
       "facts": [
-        "Overwatch officially unveiled Hudson as their newest Damage Hero.",
-        "Hudson is characterized as a streetwise private eye investigating missing Omnics.",
-        "His primary weapon featured in the gameplay trailer is called the Interrogator."
+        "Minecraft creator Wemmbu explored beyond the Nether dimension boundaries on the Unstable SMP server.",
+        "The video garnered over 8.9 million views on YouTube."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=HudsonGameplayTrailer"
+        "https://www.youtube.com/watch?v=Wemmbu"
+      ],
+      "score": 10,
+      "safe": true
+    },
+    {
+      "key": "roblox-admin-horror-game-takeover",
+      "topic": "What Happens When a Player Gets Admin Powers in a Roblox Horror Game",
+      "niche": "roblox",
+      "why_trending": "Flamingo's viral video reaching over 549k views shows how getting admin tools turns a terrifying Roblox horror game into pure comedy.",
+      "angle": "The comedy of destroying a horror game's scary atmosphere by abusing god-mode admin tools.",
+      "facts": [
+        "Roblox YouTuber Flamingo gained admin privileges inside a Roblox horror game.",
+        "The gameplay video received over 549,000 views as admin commands were used to break the horror game mechanics."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Flamingo"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "the-boys-vought-rising-trailer",
-      "topic": "Prime Video Unveils 'Vought Rising' Official Prequel Trailer",
+      "key": "minecraft-kane204-vanishing-mystery",
+      "topic": "The Mysterious Disappearance of Minecraft Player Kane204",
+      "niche": "gaming",
+      "why_trending": "Wifies' deep-dive video into Kane204's 2:47 AM cryptic server messages pulled over 770k views.",
+      "angle": "The eerie internet mystery behind three final messages left on a server before a player disappeared.",
+      "facts": [
+        "At 2:47 AM on the Copper Creek server, a Minecraft player named Kane204 sent three cryptic messages.",
+        "Kane204 was never seen on the server again after sending those messages.",
+        "Gaming investigator Wifies released 'The Vanishing of Kane204', accumulating over 776,000 views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Wifies"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "fury-vs-joshua-cardiff-heavyweight-showdown",
+      "topic": "Tyson Fury vs Anthony Joshua Mega-Fight in Cardiff",
+      "niche": "sports",
+      "why_trending": "UK search interest spiked as fight predictions broke for the all-British heavyweight clash in Cardiff.",
+      "angle": "The strategic breakdown and boxing legacy on the line as Britain's biggest heavyweights collide.",
+      "facts": [
+        "Tyson Fury and Anthony Joshua are scheduled to face off in an all-British heavyweight clash in Cardiff, Wales.",
+        "Promoter Eddie Hearn stated Anthony Joshua has a specific game plan prepared alongside trainer Ben Davison.",
+        "Former heavyweight champion Lennox Lewis publicly weighed in on whether either fighter will surpass his heavyweight legacy."
+      ],
+      "sources": [
+        "https://www.skysports.com/boxing/news/13620701/tyson-fury-vs-anthony-joshua-big-fight-predictions-who-will-win-all-british-heavyweight-megafight-in-cardiff"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "rats-on-deck-viral-game",
+      "topic": "Three Clueless Rats Try to Sail a Boat in 'All Rats On Deck'",
+      "niche": "gaming",
+      "why_trending": "SMii7Y's video playing the rat boating simulator gained over 1.37 million views.",
+      "angle": "The sheer chaos of a co-op indie game where three rats navigate a river on a boat they don't know how to operate.",
+      "facts": [
+        "Indie game 'All Rats On Deck' tasks three rat characters with sailing a boat downstream without knowing how to steer it.",
+        "YouTuber SMii7Y published gameplay titled 'YAY RAT BOAT GAME', drawing over 1.37 million views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=SMii7Y"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-squishy-simulator-trend",
+      "topic": "Playing as a Soft Squishy Stress Toy in Roblox",
+      "niche": "roblox",
+      "why_trending": "Gaming creator Techy Plays earned over 365,000 views exploring the goofy experience of turning into a squishy toy.",
+      "angle": "The absurd physical humor of playing as an inanimate squishy stress toy inside Roblox.",
+      "facts": [
+        "Roblox gameplay content features players transforming their avatars into squishy toys.",
+        "Creator Techy Plays posted a video titled 'WE BECAME A SQUISHY in ROBLOX...' which gained over 365,000 views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=TechyPlays"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-bobbys-daycare-nightmare",
+      "topic": "Players Try to Survive the Nightmare of Roblox Bobby's Daycare",
+      "niche": "roblox",
+      "why_trending": "Clooless Gaming's video reached nearly 190k views highlighting the bizarre horror daycare trend on Roblox.",
+      "angle": "Why Roblox players love cute environments like daycares suddenly turning into chaotic survival horror.",
+      "facts": [
+        "Roblox creators are playing 'Bobby's Daycare', a horror game centered around a daycare scenario.",
+        "Clooless Gaming published a video titled 'ROBLOX BOBBY’S DAYCARE IS A NIGHTMARE' pulling over 186,000 views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=CloolessGaming"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-jupiter-2011-incident",
+      "topic": "Roblox Players Revisit the Bizarre 'Jupiter 2011 Incident'",
+      "niche": "roblox",
+      "why_trending": "More Techy captured over 500k views diving into the lore and chaos of Roblox's Jupiter 2011 Incident.",
+      "angle": "Exploring the funny retro incident roleplay games that trigger nostalgia and chaos for Roblox fans.",
+      "facts": [
+        "Roblox content creators are featuring the 'Jupiter 2011 Incident' game experience.",
+        "YouTuber More Techy released a video on the event that garnered over 505,000 views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=MoreTechy"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "overwatch-new-hero-hudson",
+      "topic": "Overwatch 2 Unveils Detective Damage Hero Hudson",
+      "niche": "gaming",
+      "why_trending": "Overwatch's gameplay reveal trailer for Hudson gained over 1.5 million views within hours.",
+      "angle": "How Overwatch 2 is bringing a noir private eye aesthetic to high-speed hero shooter mechanics.",
+      "facts": [
+        "Blizzard revealed Hudson, a streetwise private eye detective who serves as the newest Damage Hero in Overwatch 2.",
+        "Hudson's storyline revolves around solving a case involving missing Omnics.",
+        "The official gameplay trailer hit over 1.53 million views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PlayOverwatch"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "ffxiv-evercold-benchmark-announcement",
+      "topic": "Square Enix Releases Final Fantasy XIV Evercold Benchmark",
+      "niche": "gaming",
+      "why_trending": "Square Enix officially revealed the Evercold benchmark software alongside major expansion announcements.",
+      "angle": "How FFXIV players are benchmarking their PC performance ahead of the new Evercold expansion.",
+      "facts": [
+        "Square Enix announced the official benchmark software for 'Final Fantasy XIV: Evercold'.",
+        "Updates for FFXIV include the Beastmaster job going live, the unveiling of Zephyr, and a 2027 release window for Evercold."
+      ],
+      "sources": [
+        "https://press.na.square-enix.com/FINAL-FANTASY-XIV-EVERCOLD-BENCHMARK-SOFTWARE-REVEALED"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "the-guy-she-was-interested-in-anime",
+      "topic": "Viral Music-Store Manga Gets Official Anime Adaptation",
+      "niche": "movies & tv",
+      "why_trending": "Crunchyroll's main trailer for the popular manga adaptation crossed 890,000 views.",
+      "angle": "Why anime fans are thrilled about the adaptation of the stylish green-tinted music store manga.",
+      "facts": [
+        "Crunchyroll released the main trailer for 'The Guy She Was Interested In Wasn't a Guy at All'.",
+        "The story follows high schooler Aya, who loves listening to music at a rock music store.",
+        "The anime is set to premiere on Crunchyroll on January 8th."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Crunchyroll"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "harrison-ford-25-years-calista-flockhart",
+      "topic": "Harrison Ford Speaks on 25-Year Relationship with Calista Flockhart",
       "niche": "entertainment",
-      "why_trending": "The official trailer for Vought Rising, the prequel series to The Boys, racked up over 5.3 million views on YouTube within days.",
-      "angle": "What the early days of corporate superheroes looked like before Homelander took over the Seven.",
+      "why_trending": "Harrison Ford's rare personal reflection on his marriage sparked search trends across Google.",
+      "angle": "A rare glimpse into one of Hollywood's most enduring low-key long-term marriages.",
       "facts": [
-        "Prime Video released the official trailer for Vought Rising from the world of The Boys.",
-        "The series is set for a March 3 release date.",
-        "The story explores the dawn of corporate-engineered superheroes in the mid-20th century."
+        "Harrison Ford made rare public comments regarding his 16-year marriage and nearly 25-year relationship with actress Calista Flockhart.",
+        "The couple has been together for almost a quarter of a century."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=VoughtRisingPrimeTrailer"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "fortnite-out-of-time-finale",
-      "topic": "Fortnite Concludes Storyline With 'Out of Time' Live Event",
-      "niche": "gaming",
-      "why_trending": "Fortnite's official full event video pulled over 1.6 million views alongside millions of live stream viewers watching the mystery of Captain X unfold.",
-      "angle": "How Fortnite just closed out its storyline with a giant Mega Chest and an unmasking twist.",
-      "facts": [
-        "Fortnite hosted its major seasonal live event titled 'Out of Time'.",
-        "The narrative showdown centered on Hope and Jonesy fighting to protect the Mega Chest.",
-        "The event teased the mystery surrounding the identity of Captain X."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=FortniteOutOfTimeFullEvent"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "bodycam-zombies-viral-gameplay",
-      "topic": "Hyper-Realistic Shooter 'Bodycam' Launches Horrifying Zombie Mode",
-      "niche": "gaming",
-      "why_trending": "Gameplay of Bodycam's new zombie mode crossed 1.4 million views on YouTube as viewers reacted to the uncanny photorealism.",
-      "angle": "What happens when you take ultra-realistic bodycam graphics and drop players into a pitch-black zombie outbreak.",
-      "facts": [
-        "The ultra-realistic tactical shooter Bodycam introduced a zombie survival mode.",
-        "The game mimics real-life body-worn camera perspective and lighting to enhance tension.",
-        "Gameplay videos of content creators playing the mode quickly gathered over 1.4 million views."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=BodycamZombiesSMii7Y"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "curt-cignetti-byu-cfp-seed",
-      "topic": "Indiana Football Gets No. 9 Playoff Seed to Face BYU as Cignetti Reacts",
-      "niche": "sports",
-      "why_trending": "Searches for BYU football passed 100,000 after the College Football Playoff bracket revealed Indiana will travel to Provo for the first round.",
-      "angle": "Why Indiana head coach Curt Cignetti is already fired up about traveling to BYU after winning the Big Ten title.",
-      "facts": [
-        "Indiana was seeded No. 9 in the College Football Playoff bracket.",
-        "Indiana will play a first-round road game against BYU in Provo.",
-        "Coach Curt Cignetti publicly called out the selection committee's seeding in a video following Indiana's conference championship win."
-      ],
-      "sources": [
-        "https://247sports.com/college/indiana/article/indiana-iu-football-ranked-no-9-in-college-football-playoff-will-play-road-game-at-byu-in-first-round-294000114/",
-        "https://bleacherreport.com/articles/25541885-indianas-curt-cignetti-calls-out-cfp-bracket-selection-committee-video-after-big-ten-title-win"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-ragdoll-soccer-chaos",
-      "topic": "Roblox Players Attempt Serious Competition in 'Ragdoll Soccer'",
-      "niche": "roblox",
-      "why_trending": "Videos of Roblox players attempting to play coordinated soccer while their characters violently flop like cooked noodles reached hundreds of thousands of views.",
-      "angle": "The comedy of trying to play World Cup-level soccer when your Roblox avatar has no bones.",
-      "facts": [
-        "The Roblox game 'Ragdoll Soccer' combines standard soccer rules with erratic ragdoll physics.",
-        "Top YouTube creators scored nearly 500,000 views trying to coordinate plays while avatars continuously collapse and flip.",
-        "Players cannot control balance, causing every tackle and header to trigger uncontrolled airborne ragdoll spins."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=TechyPlaysRagdollSoccer"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-animal-ragdoll-craze",
-      "topic": "Roblox 'Animal Ragdoll' Turns Obstacle Courses Into Total Mayhem",
-      "niche": "roblox",
-      "why_trending": "Viral clips of players swapping humanoid avatars for floppy ragdoll animals have racked up over 650,000 views on YouTube.",
-      "angle": "Why turning into an uncoordinated ragdoll farm animal is the newest meta for Roblox obstacle courses.",
-      "facts": [
-        "Roblox Animal Ragdoll replaces human avatars with physics-driven animal models.",
-        "Players must launch themselves through complex obstacle courses despite having no rigid limbs.",
-        "Videos of the chaos quickly reached over 650,000 views within days."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=FoltynAnimalRagdoll"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "pedro-porro-var-disallowance",
-      "topic": "Pedro Porro's Spectacular Spurs Goal Overturned by VAR Against Fulham",
-      "niche": "sports",
-      "why_trending": "Over 500 Google searches and widespread debate erupted in the UK after Tottenham defender Pedro Porro had a crucial goal ruled out by VAR.",
-      "angle": "The controversial millimeter-tight VAR call that had Tottenham fans in total disbelief against Fulham.",
-      "facts": [
-        "Pedro Porro had an apparent goal disallowed following a VAR review in Tottenham's match against Fulham.",
-        "Former referees and analysts publicly debated the technical interpretation behind the disallowed strike.",
-        "The call heavily impacted the outcome of the Premier League fixture."
-      ],
-      "sources": [
-        "https://uk.sports.yahoo.com/news/keith-hackett-immediately-reacts-pedro-205716194.html",
-        "https://www.standard.co.uk/sport/football/var-porro-tottenham-disallowed-fulham-b1307623.html"
-      ],
-      "score": 7,
-      "safe": true
-    },
-    {
-      "key": "de-zerbi-spurs-derby-challenge",
-      "topic": "Roberto De Zerbi Faces Critical North London Derby Test",
-      "niche": "sports",
-      "why_trending": "Searches for Tottenham's managerial outlook surged in the UK ahead of Roberto De Zerbi taking Spurs into the North London Derby against Arsenal.",
-      "angle": "How Roberto De Zerbi is balancing tactical aggression with demanding January transfer reinforcements before facing Arsenal.",
-      "facts": [
-        "Roberto De Zerbi leads Tottenham into the high-stakes North London Derby against rivals Arsenal.",
-        "De Zerbi publicly acknowledged that Tottenham need January transfer reinforcements to bridge the gap with league leaders.",
-        "The match marks a pivotal test of his tactical identity at Spurs."
-      ],
-      "sources": [
-        "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league"
-      ],
-      "score": 7,
-      "safe": true
-    },
-    {
-      "key": "roblox-luxury-underwater-mansion",
-      "topic": "Roblox Players Spend $1 Million In-Game on Absurd Underwater Mansions",
-      "niche": "roblox",
-      "why_trending": "A trend of players grinding nearly $1,000,000 in virtual cash just to live underwater in Roblox hit over half a million views.",
-      "angle": "The ridiculous flex of spending a fortune on an underwater mega-mansion that ignores all laws of ocean pressure.",
-      "facts": [
-        "Roblox creators are showcasing underwater mega-mansions costing up to $986,457 in in-game currency.",
-        "The virtual builds feature glass domes, luxury car garages, and swimming pools completely submerged in the ocean.",
-        "Showcase videos of the extravagant builds passed 500,000 views on YouTube."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=MoreTechyUnderwaterMansion"
-      ],
-      "score": 7,
-      "safe": true
-    },
-    {
-      "key": "roblox-100-days-at-sea",
-      "topic": "Roblox '100 Days at Sea' Tests Players on Tiny Wooden Rafts",
-      "niche": "roblox",
-      "why_trending": "The ocean survival experience '100 Days at Sea' is seeing a surge in active players and redemption activity across gaming media.",
-      "angle": "Surviving a century of days marooned on a two-plank raft where your biggest enemy is your own crew pushing you into the water.",
-      "facts": [
-        "Roblox 100 Days at Sea challenges players to survive 100 in-game days stranded on open water.",
-        "Players gather drifting resources, expand crude wooden platforms, and fend off ocean threats.",
-        "Gaming news outlets published active update codes as server traffic surged in December."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBraWxwcVBQWEIxb0xKNFctUGpqWHVidUFPc2puMEVhY2N1cVRCLXdzRGktcjdZQlF6RmpGdGRRR0hBT3Npd2R4T21DYmVEMFdDdHRGYWFibnNRTmNzbU9YVU9zX1hucXJmeDhfRXJzckNiV3JpOGQzSTdWbzQ?oc=5"
+        "https://people.com/harrison-ford-s-makes-rare-comments-about-nearly-25-year-relationship-with-calista-flockhart-12337645"
       ],
       "score": 7,
       "safe": true
@@ -273,7 +262,8 @@
     "roblox-spongebob-defenders-launch": "2026-12-06",
     "max-verstappen-abu-dhabi-win": "2026-12-06",
     "vought-rising-trailer-prime": "2026-12-06",
-    "roblox-ragdoll-soccer-chaos": "2026-12-06"
+    "roblox-ragdoll-soccer-chaos": "2026-12-06",
+    "minecraft-exploring-beyond-nether": "2026-12-07"
   },
   "videos": [
     {
@@ -413,7 +403,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796591650.493375
+      "stats_at": 1796637008.965091
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -477,7 +467,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796591650.4933777
+      "stats_at": 1796637008.9650946
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -551,7 +541,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796591650.4933794,
+      "stats_at": 1796637008.9650965,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -632,7 +622,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796591650.493381,
+      "stats_at": 1796637008.9650984,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -728,11 +718,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgFagDynHuo/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7711347905143033121",
       "stats": {
-        "views": 225,
+        "views": 226,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796591650.4933827,
+      "stats_at": 1796637008.9651,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -829,7 +819,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796591650.493384,
+      "stats_at": 1796637008.9651012,
       "tt_views": 0
     },
     {
@@ -923,7 +913,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796591650.4933846,
+      "stats_at": 1796637008.965103,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1016,7 +1006,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796591650.493386,
+      "stats_at": 1796637008.9651043,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1118,7 +1108,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796591650.4933872,
+      "stats_at": 1796637008.965106,
       "ig_views": 146,
       "tt_views": 357
     },
@@ -1213,7 +1203,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796591650.4933882,
+      "stats_at": 1796637008.9651074,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1333,7 +1323,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796591650.4933894,
+      "stats_at": 1796637008.965109,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1432,7 +1422,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796591650.49339,
+      "stats_at": 1796637008.9651105,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1537,7 +1527,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796591650.4933913,
+      "stats_at": 1796637008.9651117,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1641,7 +1631,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796591650.4933927,
+      "stats_at": 1796637008.9651132,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1738,7 +1728,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796591650.493394,
+      "stats_at": 1796637008.9651148,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1836,7 +1826,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796591650.4933946,
+      "stats_at": 1796637008.9651158,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1938,7 +1928,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796591650.4933958,
+      "stats_at": 1796637008.9651175,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2036,7 +2026,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796591650.4933965,
+      "stats_at": 1796637008.9651186,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2134,7 +2124,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796591650.4933977,
+      "stats_at": 1796637008.9651203,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2236,7 +2226,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796591650.4933984,
+      "stats_at": 1796637008.9651217,
       "ig_views": 150,
       "tt_views": 95
     },
@@ -2328,11 +2318,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQWaL3sCuz/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712923961952062759",
       "stats": {
-        "views": 391,
+        "views": 392,
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796591650.4933996,
+      "stats_at": 1796637008.9651232,
       "ig_views": 142,
       "tt_views": 81
     },
@@ -2431,7 +2421,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796591650.493401,
+      "stats_at": 1796637008.9651246,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2526,11 +2516,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgSMPlPBurd/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713189261255675169",
       "stats": {
-        "views": 7009,
+        "views": 7011,
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796591650.493402,
+      "stats_at": 1796637008.9651256,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2629,7 +2619,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796591650.4934034,
+      "stats_at": 1796637008.965127,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2727,7 +2717,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796591650.493404,
+      "stats_at": 1796637008.9651282,
       "ig_views": 133,
       "tt_views": 143
     },
@@ -2829,7 +2819,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796591650.493405,
+      "stats_at": 1796637008.9651294,
       "ig_views": 172,
       "tt_views": 194
     },
@@ -2927,7 +2917,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796591650.4934063,
+      "stats_at": 1796637008.9651306,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3023,7 +3013,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796591650.4934077,
+      "stats_at": 1796637008.965132,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3120,7 +3110,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796591650.4934087,
+      "stats_at": 1796637008.9651334,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3458,7 +3448,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796591650.49341,
+      "stats_at": 1796637008.965135,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3639,7 +3629,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796591650.4934113,
+      "stats_at": 1796637008.9651372,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3731,11 +3721,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 673,
+        "views": 675,
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796591650.4934123,
+      "stats_at": 1796637008.9651387,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3830,11 +3820,11 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 532,
+        "views": 533,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796591650.4934137,
+      "stats_at": 1796637008.9651399,
       "ig_views": 148,
       "tt_views": 312
     },
@@ -3933,7 +3923,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796591650.4934149,
+      "stats_at": 1796637008.9651415,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4040,7 +4030,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796591650.4934158,
+      "stats_at": 1796637008.9651434,
       "ig_views": 110,
       "tt_views": 1
     },
@@ -4137,7 +4127,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796591650.493417,
+      "stats_at": 1796637008.9651456,
       "ig_views": 160,
       "tt_views": 2
     },
@@ -4229,11 +4219,11 @@
       "posted_at": 1796387792.2993011,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 79,
+        "views": 81,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796591650.4934182,
+      "stats_at": 1796637008.965147,
       "ig_views": 2,
       "tt_views": 1
     },
@@ -4321,11 +4311,11 @@
       "posted_at": 1796408900.0238957,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 1019,
+        "views": 1023,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796591650.49342,
+      "stats_at": 1796637008.9651487,
       "ig_views": 107,
       "tt_views": 288
     },
@@ -4414,11 +4404,11 @@
       "posted_at": 1796419347.178211,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 1031,
+        "views": 1032,
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1796591650.4934206,
+      "stats_at": 1796637008.9651504,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4513,7 +4503,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796591650.4934213,
+      "stats_at": 1796637008.9651518,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4605,11 +4595,11 @@
       "posted_at": 1796473229.3332884,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 965,
+        "views": 979,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796591650.4934225,
+      "stats_at": 1796637008.9651535,
       "ig_views": 122,
       "tt_views": 204
     },
@@ -4704,11 +4694,11 @@
       "posted_at": 1796483899.9941795,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 932,
-        "likes": 14,
+        "views": 1001,
+        "likes": 17,
         "comments": 1
       },
-      "stats_at": 1796591650.4934237,
+      "stats_at": 1796637008.9651554,
       "ig_views": 150,
       "tt_views": 0
     },
@@ -4801,11 +4791,11 @@
       "posted_at": 1796494396.9790015,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1256,
+        "views": 1290,
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796591650.4934244,
+      "stats_at": 1796637008.9651568,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4897,11 +4887,11 @@
       "posted_at": 1796505568.8765159,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 921,
+        "views": 925,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796591650.4934258,
+      "stats_at": 1796637008.9651582,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4995,11 +4985,11 @@
       "posted_at": 1796549190.1971927,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 467,
+        "views": 501,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796591650.4934275,
+      "stats_at": 1796637008.9651597,
       "ig_views": 52,
       "tt_views": 0
     },
@@ -5088,11 +5078,11 @@
       "posted_at": 1796559358.2568395,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 52,
+        "views": 60,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796591650.4934282,
+      "stats_at": 1796637008.9651604,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -5189,11 +5179,11 @@
       "posted_at": 1796570621.670918,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 261,
+        "views": 317,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796591650.4934297
+      "stats_at": 1796637008.9651623
     },
     {
       "id": "20261206-161352-max-verstappen-abu-dhabi-win",
@@ -5289,11 +5279,11 @@
       "posted_at": 1796580802.88098,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 217,
-        "likes": 4,
+        "views": 926,
+        "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796591650.4934309
+      "stats_at": 1796637008.965164
     },
     {
       "id": "20261206-190746-vought-rising-trailer-prime",
@@ -5379,7 +5369,13 @@
       "instagram_url": "https://www.instagram.com/reel/Dgnz5FUMIK1/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7716304923247398177",
       "posted_at": 1796592282.9406438,
-      "posted_day": "2026-12-06"
+      "posted_day": "2026-12-06",
+      "stats": {
+        "views": 23,
+        "likes": 2,
+        "comments": 1
+      },
+      "stats_at": 1796637008.9651651
     },
     {
       "id": "20261206-221410-roblox-ragdoll-soccer-chaos",
@@ -5387,7 +5383,7 @@
       "niche": "roblox",
       "seconds": 18,
       "file": "clipping/trends/videos/20261206-221410-roblox-ragdoll-soccer-chaos/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796592114.4952345,
       "script": {
         "title": "Roblox Ragdoll Soccer Is Pure Chaos",
@@ -5462,22 +5458,106 @@
       "woop_media": {
         "198156386503229440": "203259821468680192"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/203259821468680192/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203259821468680192/original",
+      "url": "https://youtube.com/shorts/lw0aQprFRKU",
+      "woop_posts": {
+        "instagram": "203449159095681024",
+        "tiktok": "203449457629462528"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgpJ7u_B08i/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7716498664469859623",
+      "posted_at": 1796637391.4047396,
+      "posted_day": "2026-12-07"
+    },
+    {
+      "id": "20261207-105009-minecraft-exploring-beyond-net",
+      "topic": "Minecraft Player Pushes Beyond the Boundaries of the Nether",
+      "niche": "gaming",
+      "seconds": 19,
+      "file": "clipping/trends/videos/20261207-105009-minecraft-exploring-beyond-net/short.mp4",
+      "status": "ready",
+      "made_at": 1796637253.6989412,
+      "script": {
+        "title": "Minecraft Player Breaks Nether Boundary on Unstable SMP",
+        "hook_text": "Breaking Beyond The Nether",
+        "narration": "Minecraft creator Wemmbu explored beyond the Nether dimension boundaries on the Unstable SMP server. Most gamers struggle surviving lava, yet he treated game limits like optional suggestions. Nearly nine million people watched his video on YouTube. One trend a day here. You will not believe how...",
+        "image_queries": [
+          "Minecraft Nether dimension world border screenshot",
+          "Minecraft Unstable SMP server gameplay footage",
+          "Minecraft player exploring void beyond border",
+          "Minecraft obsidian portal nether dimension view"
+        ],
+        "description": "Minecraft player Wemmbu pushed past the Nether boundary on the Unstable SMP server, breaking world limits for over 8 million viewers.",
+        "keywords": [
+          "Minecraft Nether boundary",
+          "Wemmbu Unstable SMP",
+          "Minecraft world border",
+          "Minecraft void space",
+          "Unstable SMP server",
+          "Minecraft Nether exploration"
+        ],
+        "tags": [
+          "Minecraft",
+          "Minecraft Nether",
+          "Wemmbu",
+          "Unstable SMP",
+          "Nether Boundary",
+          "Minecraft Void",
+          "Minecraft World Border",
+          "Gaming Trends",
+          "Minecraft Server",
+          "Minecraft Glitch"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#Minecraft",
+          "#Gaming"
+        ],
+        "ig_keywords": [
+          "Minecraft Nether boundary",
+          "Wemmbu Unstable SMP",
+          "Minecraft void space exploration",
+          "Minecraft trends"
+        ],
+        "ig_hashtags": [
+          "#unstablesmp",
+          "#wemmbu",
+          "#netherdimension",
+          "#minecraftgaming",
+          "#gamingnews"
+        ],
+        "tiktok_hashtags": [
+          "#wemmbu",
+          "#unstablesmp",
+          "#wemmbuunstablesmp",
+          "#indiegames",
+          "#action"
+        ],
+        "first_comment": "Have you ever escaped the Nether's border?"
+      },
+      "credits": [],
+      "sources": [
+        "https://www.youtube.com/watch?v=Wemmbu"
+      ],
+      "woop_media": {
+        "198156386503229440": "203449146974142464"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203449146974142464/original"
     }
   ],
-  "scanned_at": 1796580978.04581,
+  "scanned_at": 1796637007.7404332,
   "channel_stats": {
     "subscribers": 10,
-    "views": 34144,
-    "videos": 51,
-    "at": 1796591650.5615594
+    "views": 35651,
+    "videos": 52,
+    "at": 1796637009.0860417
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
     "#wrapped"
   ],
-  "tiktok_tags_at": 1796580873.295608,
+  "tiktok_tags_at": 1796636953.0817757,
   "tune": {
     "at": 1796570032.2119694,
     "platforms": {
@@ -5530,26 +5610,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796592120.5813134,
+      "at": 1796637259.0246468,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796592120.5813153
+      "last_ok": 1796637259.0246482
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796592221.95208,
+      "at": 1796637330.375318,
       "ok": true,
-      "last_ok": 1796592221.952081,
+      "last_ok": 1796637330.375319,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796592282.9370503,
+      "at": 1796637391.4003904,
       "ok": true,
-      "last_ok": 1796592282.9370508,
+      "last_ok": 1796637391.400391,
       "error": "",
       "fix": ""
     }
@@ -5570,7 +5650,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796592115.6088076,
+    "at": 1796637254.7749062,
     "did": []
   },
   "growth": {
@@ -5678,66 +5758,66 @@
     }
   ],
   "trend_tags": [
-    "#Animation",
-    "#comicverse",
-    "#Action",
-    "#SonyPicturesAnimation",
-    "#SonyPicturesEntertainment",
-    "#SpiderMan",
-    "#SpiderManBeyondtheSpiderVerse",
-    "#2027",
-    "#new",
+    "#smii7y",
+    "#smii7yplus",
+    "#marvel",
+    "#comics",
+    "#SpiderVerse",
+    "#ratsondeck",
+    "#indiegames",
     "#Overwatch2",
     "#Overwatch",
-    "#wemmbu",
-    "#unstablesmp",
-    "#wembu",
-    "#wenbu",
-    "#wemmbuunstablesmp",
-    "#eggchan",
-    "#ytccon",
-    "#PesoPluma",
     "#action",
     "#actionshow",
     "#actionshowprime",
     "#antonystarr",
     "#antonystarrhomelander",
     "#billybutcher",
-    "#AcrosstheSpiderVerse",
-    "#Beyond",
-    "#BeyondtheSpiderVerse",
-    "#HaileeSteinfeld",
+    "#lukasgraham",
+    "#7years",
+    "#7yearslukasgraham",
+    "#lukasgraham7years",
+    "#7yearslyrics",
+    "#lyrics7years",
     "#trailer",
     "#movie",
     "#2026",
     "#moviegasm",
+    "#new",
     "#avengersdoomsday",
-    "#horrorskunx",
-    "#skunxhorror",
-    "#horrorskunks",
-    "#horrorskunxmusic",
-    "#horrorskunxchoochoocharles",
     "#greenyuri",
     "#crunchyroll",
     "#anime",
     "#animepv",
-    "#smii7y",
-    "#smii7yplus",
-    "#lazar",
-    "#gta6",
+    "#wemmbu",
+    "#unstablesmp",
+    "#wembu",
+    "#wenbu",
+    "#wemmbuunstablesmp",
+    "#eggchan",
+    "#bestchristmassongs",
+    "#christmassongs2027",
+    "#christmasmusic2027",
+    "#bestchristmassongsplaylist",
+    "#christmasplaylist2027",
+    "#topchristmassongs",
+    "#gaming",
     "#florinsalam",
     "#manele",
     "#Cash",
     "#Minecraft",
-    "#comicversemarvel",
     "#manele2026",
-    "#easportsfc27",
+    "#Video",
+    "#Khesari",
+    "#comicverse",
     "#GTA6",
     "#kaka",
-    "#Pawan",
+    "#dhwanimusic",
     "#TeluguFilmStars",
     "#TeluguNews",
-    "#APPolitics"
+    "#APPolitics",
+    "#shortslive",
+    "#SeanRii"
   ],
-  "trend_tags_at": 1796580873.302964
+  "trend_tags_at": 1796636953.088404
 }
