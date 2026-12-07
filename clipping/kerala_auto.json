@@ -3175,106 +3175,230 @@
     ]
    },
    "youtube_id": "ZSThhBFQ9Mg"
+  },
+  {
+   "id": "20261207-030016",
+   "status": "made",
+   "made_at": 1796608816.935719,
+   "topic": "Learn German for free online official websites",
+   "title": "German പഠിക്കാൻ 50,000 കൊടുക്കല്ലേ! 🇩🇪 Learn German Free #shorts",
+   "script": {
+    "topic": "Learn German for free online official websites",
+    "title": "German പഠിക്കാൻ 50,000 കൊടുക്കല്ലേ! 🇩🇪 Learn German Free #shorts",
+    "desc": "Learn German for free from A1 to B2 using official German government portals and Goethe materials. Top 3 free resources for Malayalis moving to Germany.",
+    "tags": [
+     "German Language Malayalam",
+     "Learn German Free",
+     "Study in Germany Malayalam",
+     "Kerala to Germany",
+     "DW Nicos Weg Malayalam",
+     "Goethe Exam Malayalam"
+    ],
+    "broll": [
+     "student studying on laptop with notebook",
+     "German language book close up",
+     "Frankfurt city library",
+     "person writing German notes with pen"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "50,000 KODUKKALLE!",
+         "size": 96
+        },
+        {
+         "t": "GERMAN FREE!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മൻ പഠിക്കാൻ അമ്പതിനായിരം രൂപ കൊടുക്കുന്നതിന് മുൻപ് ഇത് കാണൂ!",
+      "cap": "German padikkan 50,000 kodukkunna munpu ithu kaanoo!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "1 DW LEARN GERMAN",
+         "size": 84
+        },
+        {
+         "t": "Nicos Weg Series",
+         "size": 80
+        },
+        {
+         "t": "A1 muthal B1 vare FREE",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ഡോയ്ച്ചെ വെല്ലെയുടെ നിക്കോസ് വേഗ്. എ വൺ മുതൽ ബി വൺ വരെ സിനിമ പോലെ ഫ്രീയായി പഠിക്കാം!",
+      "cap": "Onnu: DW Nicos Weg. A1 muthal B1 vare cinema pole free aayi padikkam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "2 VHS LERNPORTAL",
+         "size": 86
+        },
+        {
+         "t": "GERMAN GOVT PORTAL",
+         "size": 76
+        },
+        {
+         "t": "A1 muthal B2 vare",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "രണ്ട്: വി എച്ച് എസ് ലേൺപോർട്ടൽ. ജർമ്മൻ സർക്കാരിന്റെ ഒഫീഷ്യൽ സൈറ്റാണ്, എ വൺ മുതൽ ബി ടു വരെ സൗജന്യം!",
+      "cap": "Randu: VHS Lernportal. German Govt official site aanu, A1 to B2 free!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "3 GOETHE MATERIALS",
+         "size": 80
+        },
+        {
+         "t": "FREE MODEL EXAMS",
+         "size": 84
+        },
+        {
+         "t": "Official practice sets",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: ഗൊയ്ഥെയുടെ ഒഫീഷ്യൽ മോക്ക് എക്സാം പേപ്പറുകൾ. പരീക്ഷക്ക് മുൻപ് ഇത് തീർച്ചയായും ചെയ്യണം!",
+      "cap": "Moonnu: Goethe official mock exam papers. Exam-nu munpu ithu practice cheyyണം!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Free German Checklist",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "പൈസ ലാഭിക്കാം! ഈ ലിസ്റ്റ് ഇപ്പോൾ തന്നെ സേവ് ചെയ്തു വെച്ചോളൂ. കേരള ടു ജർമ്മനി!",
+      "cap": "Paisa laabhikkaam! Ee list ippol thanne SAVE cheythu vecholoo. Kerala to Germany!"
+     }
+    ]
+   }
   }
  ],
  "analysis": {
-  "at": 1796534153.234771,
+  "at": 1796608821.631139,
   "top": [
    {
     "title": "ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!",
     "channel": "Mathew Samuel official",
-    "views": 254238,
+    "views": 255213,
     "id": "47vGG1MAqGQ",
     "short": true
    },
    {
     "title": "German Car's Reliable ആണോ.? #malayalam #german #japanese #cars #reliability #germancars #toyota #bmw",
     "channel": "DUDES WITH DREAM",
-    "views": 136359,
+    "views": 139307,
     "id": "C9YAJw11B20",
     "short": true
    },
    {
     "title": "ആദ്യമായിട്ടാണ് ഇങ്ങനെ വരുന്നത് | Kerala to Germany ￼Courier |#germany #germanymalayalam",
     "channel": "Cloudline Cargo & International Courier",
-    "views": 129743,
+    "views": 129794,
     "id": "zDfwKM3ohLQ",
     "short": true
    },
    {
     "title": "പാവം ബ്രസീലുകാർ #brazil #football #germany #goals #netherlands #malayalam #ayammouiii",
     "channel": "Ayammouiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
-    "views": 105481,
+    "views": 105746,
     "id": "IJ9SXGk3lfs",
-    "short": true
-   },
-   {
-    "title": "Mutta Puffs🥚story #germany #cooking #muttapuffs#malayalam",
-    "channel": "wayfarers2gether",
-    "views": 82776,
-    "id": "_Cqr2pch5SQ",
     "short": true
    },
    {
     "title": "ജർമ്മനി വിടുന്ന ഇന്ത്യക്കാർ കൂടുന്നു! യഥാർത്ഥ കാരണം ഇതാണ് | Germany Malayalam |  SafeHome Germany",
     "channel": "SafeHome Germany",
-    "views": 82279,
+    "views": 82836,
     "id": "fq_zdgY7c9c",
     "short": true
    },
    {
     "title": "Ausbildung in Germany vs MBBS – Which Is Better for Your Future? 🇩🇪 | Study Abroad Malayalam",
     "channel": "EDUFLAIR",
-    "views": 65186,
+    "views": 69154,
     "id": "w7nmgD8gkC4",
     "short": true
    },
    {
     "title": "ജർമ്മനിയിലെ ഹൈ-ടെക് കൃഷി",
     "channel": "Discover Something ",
-    "views": 56995,
+    "views": 57268,
     "id": "zAaNLP2Cr2Y",
     "short": true
    },
    {
     "title": "ഏജൻസിക്ക് പണം കൊടുക്കാതെ Germany-ലേക്ക് പോകാം! 🇩🇪 NORKA Free Recruitment",
     "channel": "CurlyDE",
-    "views": 49335,
+    "views": 50927,
     "id": "9SjO4lNcey4",
     "short": true
    },
    {
     "title": "ഒട്ടും ചിലവു ചെയ്യാതെ എങ്ങനെ Germany-ൽ പഠിക്കാം? ROSAMMA JOSE | DHANYA VARMA | STUDY ABROAD ",
     "channel": "I AM with Dhanya Varma",
-    "views": 44949,
+    "views": 46838,
     "id": "WKdFEICYu20",
     "short": true
    },
    {
     "title": "Daily vlog|യൂറോ കിട്ടിയിട്ടും ബുദ്ധിമുട്ടോ? Reality #germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 38455,
+    "views": 40826,
     "id": "DjX4jY-zrDo",
     "short": true
    },
    {
     "title": "നെതെർലന്റിനെ (0-5) തൊൽപിച്ച്‌ ജർമ്മനി  |#footballshorts #footballnews #germanfootball",
     "channel": "Mimee Football ",
-    "views": 29720,
+    "views": 29755,
     "id": "aYntgtezU5c",
     "short": true
    },
    {
     "title": "ജപ്പാൻ or  ജർമ്മനി",
     "channel": "Tech Travel By Sony Jincy",
-    "views": 26231,
+    "views": 26312,
     "id": "t7OiGmx8IlU",
     "short": true
    },
    {
     "title": "ജർമ്മനി എല്ലാ ചെലവുകളും വഹിക്കും",
     "channel": "Victor George",
-    "views": 25076,
+    "views": 25111,
     "id": "BdfPJoaecQY",
     "short": true
    },
@@ -3288,7 +3412,7 @@
    {
     "title": "ഇന്ന് ജർമ്മനി തോൽക്കും #football #malayalam #germany #netherlands #uefanationsleague",
     "channel": "Ayammouiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
-    "views": 21592,
+    "views": 21615,
     "id": "Ov3zdiu6LYk",
     "short": true
    },
@@ -3302,57 +3426,64 @@
    {
     "title": "വിധിയുടെ നിക്കാഹ് |  ഫർഹയുടെ മനസ്സിലെ ആ ജർമ്മനി രഹസ്യം അറിഞ്ഞാൽ എന്ത് സംഭവിക്കും? 👀💔#shorts",
     "channel": "Nɪsʜɪ Vɪʙᴇs",
-    "views": 17291,
+    "views": 17420,
     "id": "Mb0uh8yAi8Q",
     "short": false
    },
    {
     "title": "ജർമ്മൻ ഓഫീസ് ക്രിസ്തുമസ് പാർട്ടി | German Office Christmas Party | Germany Daily Life | Malayalam",
     "channel": "European Sanchari",
-    "views": 13207,
+    "views": 13862,
     "id": "9K4hp5z5z5A",
-    "short": true
-   },
-   {
-    "title": "Daily vlog|ജർമൻയില്ലോട്ടു 🇩🇪വരുന്നത് worth ആണോ? #germany ",
-    "channel": "Sherin Robin",
-    "views": 12203,
-    "id": "JdOsVkS0AK4",
-    "short": true
-   },
-   {
-    "title": "ഞാൻ ജർമ്മനിയിൽ ചെയ്ത കോഴ്സ് | The course i did in Germany #ausbildung #erzieherin #germany #b2",
-    "channel": "Lazy Life Germany",
-    "views": 9120,
-    "id": "j07pEx2NeTY",
     "short": true
    },
    {
     "title": "Daily vlog| ഒറ്റയ്ക്ക് ഇരുന്നിരുന്നു ഇപ്പോൾ ആൾക്കാരെ കണ്ടൂടാനായി🙂#germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 6861,
+    "views": 10567,
     "id": "BQVynLE6vGU",
     "short": true
    },
    {
-    "title": "ഇന്ത്യക്കാർ ജർമ്മനി വിട്ടുപോകുന്നുണ്ടോ? വ്യാജപ്രചാരണങ്ങളും യഥാർത്ഥ കണക്കുകളും! | Germany",
-    "channel": "Pravasionline",
-    "views": 6647,
-    "id": "mQkj5ywuShk",
+    "title": "pluck pluck ft.my luxembourg friend 😂#germany #malayalam #comedy #trending #shorts",
+    "channel": "Riya Jensaj",
+    "views": 9438,
+    "id": "hsHst91vnrc",
+    "short": true
+   },
+   {
+    "title": "ജർമ്മനിയിലെ ക്രിസ്തുമസ് വിസ്മയം 🎄| German Christmas market | Malayalam | Frankfurt Rooftop Market",
+    "channel": "European Sanchari",
+    "views": 9105,
+    "id": "Wan2bUjEoWo",
     "short": true
    },
    {
     "title": "മലയാളികളുടെ പ്രതീക്ഷകൾ ജർമ്മനിയിൽ സഫലമാവുമോ? സത്യവും മിഥ്യയും! | Germany Today Special",
     "channel": "Pravasionline",
-    "views": 6116,
+    "views": 6125,
     "id": "UsFcT_0EtXc",
     "short": true
    },
    {
     "title": "എങ്ങനെ Germany-ൽ free ആയിട്ട് പഠിക്കാം…#shorts  #rosammajose #dhanyavarma #nursing",
     "channel": "I AM with Dhanya Varma",
-    "views": 5826,
+    "views": 5948,
     "id": "wzS8bNIEMj4",
+    "short": false
+   },
+   {
+    "title": "My Room in Germany 🇩🇪 | Room Tour |Rent🤔😱 | Warme Miete vs Kalte Miete? MALAYALAM ",
+    "channel": "Shabna Sulthana",
+    "views": 5651,
+    "id": "nV6GfsMd8CM",
+    "short": true
+   },
+   {
+    "title": "🇩🇪 നിങ്ങൾ പോകുമോ ഇതുപോലെ?!👍👎| നീണ്ട യാത്രയാണേ!!😬 #ashortaday #lifeingermany",
+    "channel": "AMRUTHA CHANDRAN",
+    "views": 4626,
+    "id": "STdzBlfjjPY",
     "short": false
    }
   ]
