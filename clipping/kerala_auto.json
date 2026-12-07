@@ -3438,6 +3438,142 @@
     ]
    },
    "youtube_id": "OH2R3VOkuPI"
+  },
+  {
+   "id": "20261207-085458",
+   "status": "scheduled",
+   "made_at": 1796630098.577375,
+   "topic": "4 Essential Apps for Life in Germany",
+   "title": "GERMANY-yil Land Cheyyum Munpu Ee 4 Apps Phone-il Venam! 📲 Germany Malayalam #shorts",
+   "script": {
+    "topic": "4 Essential Apps for Life in Germany",
+    "title": "GERMANY-yil Land Cheyyum Munpu Ee 4 Apps Phone-il Venam! 📲 Germany Malayalam #shorts",
+    "desc": "Germany-yilekku pokunnavarkku travel, room, language tension illathirikkan 4 must-have apps! Save this reel now.",
+    "tags": [
+     "Study in Germany",
+     "Germany Malayalam",
+     "Life in Germany",
+     "Germany Apps",
+     "Kerala to Germany",
+     "Ausbildung Germany"
+    ],
+    "broll": [
+     "person holding smartphone outside German train station",
+     "DB high speed train arriving at platform",
+     "cozy furnished apartment room in Germany",
+     "hands typing on mobile phone screen close up"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY-YIL LAND",
+         "size": 90
+        },
+        {
+         "t": "CHEYYUM MUNPU...",
+         "size": 90
+        },
+        {
+         "t": "MUST HAVE 4 APPS!",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ലാൻഡ് ചെയ്യും മുൻപ് ഈ നാല് ആപ്പുകൾ ഫോണിൽ വേണം!",
+      "cap": "Germany-yil land cheyyum munpu ee 4 apps phone-il venam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "DB NAVIGATOR",
+         "size": 120
+        },
+        {
+         "t": "Train & Bus live timings",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ഡിബി നാവിഗേറ്റർ. ട്രെയിനും ബസ്സും സമയം തെറ്റാതെ യാത്ര ചെയ്യാൻ ഇത് വേണം.",
+      "cap": "Onnu: DB Navigator. Train-um bus-um samayam thettathe travel cheyyan ithu venam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 450,
+       "lines": [
+        {
+         "t": "2 WG-GESUCHT",
+         "size": 100
+        },
+        {
+         "t": "Room kandupidikkan",
+         "size": 68
+        },
+        {
+         "t": "3 DEEPL",
+         "size": 100
+        }
+       ]
+      },
+      "ml": "രണ്ട്: റൂം കണ്ടുപിടിക്കാൻ ഡബ്ല്യു ജി ഗെസുഷ്റ്റ്. മൂന്ന്: ജർമ്മൻ ലെറ്ററുകൾ വായിക്കാൻ ഡീപ്പ് എൽ.",
+      "cap": "Randu: Room kandupidikkan WG-Gesucht. Moonnu: German letters vaayikkan DeepL."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "4",
+         "size": 80
+        },
+        {
+         "t": "KLEINANZEIGEN",
+         "size": 110
+        },
+        {
+         "t": "Saamanangal FREE-aayi kitt",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ ആപ്പ് ആണ് ഏറ്റവും പ്രധാനം: ക്ലൈൻ അൻസെയ്ഗൻ. വീട്ടിലേക്കുള്ള സാധനങ്ങൾ ഫ്രീയായി വരെ കിട്ടും!",
+      "cap": "Avasanathe app aanu ettavum important: Kleinanzeigen. Veettilekku ulla saamanangal free-aayi vare kittum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU!",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "ഇത് ഇപ്പോൾ തന്നെ സേവ് ചെയ്യൂ. ജർമ്മനി പ്ലാൻ ഉള്ള കൂട്ടുകാർക്ക് ഷെയർ ചെയ്യൂ!",
+      "cap": "Ithu ippol thanne SAVE cheyyu. Germany plan ulla koottukaarkku share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "f9upaazqEyc"
   }
  ],
  "analysis": {
