@@ -1,199 +1,192 @@
 {
   "topics": [
     {
-      "key": "minecraft-exploring-beyond-nether",
-      "topic": "Minecraft Player Pushes Beyond the Boundaries of the Nether",
-      "niche": "gaming",
-      "why_trending": "Wemmbu's epic Nether boundary exploration video exploded with nearly 9 million views on YouTube.",
-      "angle": "What happens when a player breaks game world borders to explore uncharted void space beyond the Nether.",
+      "key": "spider-man-beyond-the-spider-verse-trailer",
+      "topic": "Spider-Man: Beyond the Spider-Verse First Official Trailer Drops",
+      "niche": "movies & tv",
+      "why_trending": "The official trailer for the highly anticipated animated film has accumulated millions of views on YouTube and sparked massive online reaction and breakdown videos.",
+      "angle": "Break down the visual choices and what fans need to know about the final chapter of the trilogy.",
       "facts": [
-        "Minecraft creator Wemmbu explored beyond the Nether dimension boundaries on the Unstable SMP server.",
-        "The video garnered over 8.9 million views on YouTube."
+        "Sony Pictures Entertainment released the official trailer for Spider-Man: Beyond the Spider-Verse.",
+        "The movie is the first animated film filmed for IMAX.",
+        "It is scheduled to be in theatres on June 18, 2027."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=Wemmbu"
+        "https://www.youtube.com/watch?v=beyond-the-spider-verse"
       ],
       "score": 10,
       "safe": true
     },
     {
-      "key": "roblox-admin-horror-game-takeover",
-      "topic": "What Happens When a Player Gets Admin Powers in a Roblox Horror Game",
-      "niche": "roblox",
-      "why_trending": "Flamingo's viral video reaching over 549k views shows how getting admin tools turns a terrifying Roblox horror game into pure comedy.",
-      "angle": "The comedy of destroying a horror game's scary atmosphere by abusing god-mode admin tools.",
+      "key": "playstation-portal-new-model",
+      "topic": "Sony Announces New PlayStation Hardware Releasing December 10",
+      "niche": "tech",
+      "why_trending": "Gaming news channels and search trends are surging around Sony's newly revealed hardware and upgraded PlayStation Portal release.",
+      "angle": "What upgrades are actually coming to the new PlayStation handheld ecosystem this week?",
       "facts": [
-        "Roblox YouTuber Flamingo gained admin privileges inside a Roblox horror game.",
-        "The gameplay video received over 549,000 views as admin commands were used to break the horror game mechanics."
+        "Sony is set to release an upgraded PlayStation Portal and new hardware on December 10, 2026."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=Flamingo"
+        "https://screenrant.com/playstation-new-hardware-december-10-2026/",
+        "https://www.thenews.com.pk/latest/1426713-sony-set-to-release-upgraded-playstation-portal-on-december-10-games-more"
       ],
       "score": 9,
-      "safe": true
-    },
-    {
-      "key": "minecraft-kane204-vanishing-mystery",
-      "topic": "The Mysterious Disappearance of Minecraft Player Kane204",
-      "niche": "gaming",
-      "why_trending": "Wifies' deep-dive video into Kane204's 2:47 AM cryptic server messages pulled over 770k views.",
-      "angle": "The eerie internet mystery behind three final messages left on a server before a player disappeared.",
-      "facts": [
-        "At 2:47 AM on the Copper Creek server, a Minecraft player named Kane204 sent three cryptic messages.",
-        "Kane204 was never seen on the server again after sending those messages.",
-        "Gaming investigator Wifies released 'The Vanishing of Kane204', accumulating over 776,000 views."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=Wifies"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "fury-vs-joshua-cardiff-heavyweight-showdown",
-      "topic": "Tyson Fury vs Anthony Joshua Mega-Fight in Cardiff",
-      "niche": "sports",
-      "why_trending": "UK search interest spiked as fight predictions broke for the all-British heavyweight clash in Cardiff.",
-      "angle": "The strategic breakdown and boxing legacy on the line as Britain's biggest heavyweights collide.",
-      "facts": [
-        "Tyson Fury and Anthony Joshua are scheduled to face off in an all-British heavyweight clash in Cardiff, Wales.",
-        "Promoter Eddie Hearn stated Anthony Joshua has a specific game plan prepared alongside trainer Ben Davison.",
-        "Former heavyweight champion Lennox Lewis publicly weighed in on whether either fighter will surpass his heavyweight legacy."
-      ],
-      "sources": [
-        "https://www.skysports.com/boxing/news/13620701/tyson-fury-vs-anthony-joshua-big-fight-predictions-who-will-win-all-british-heavyweight-megafight-in-cardiff"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "rats-on-deck-viral-game",
-      "topic": "Three Clueless Rats Try to Sail a Boat in 'All Rats On Deck'",
-      "niche": "gaming",
-      "why_trending": "SMii7Y's video playing the rat boating simulator gained over 1.37 million views.",
-      "angle": "The sheer chaos of a co-op indie game where three rats navigate a river on a boat they don't know how to operate.",
-      "facts": [
-        "Indie game 'All Rats On Deck' tasks three rat characters with sailing a boat downstream without knowing how to steer it.",
-        "YouTuber SMii7Y published gameplay titled 'YAY RAT BOAT GAME', drawing over 1.37 million views."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=SMii7Y"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "roblox-squishy-simulator-trend",
-      "topic": "Playing as a Soft Squishy Stress Toy in Roblox",
-      "niche": "roblox",
-      "why_trending": "Gaming creator Techy Plays earned over 365,000 views exploring the goofy experience of turning into a squishy toy.",
-      "angle": "The absurd physical humor of playing as an inanimate squishy stress toy inside Roblox.",
-      "facts": [
-        "Roblox gameplay content features players transforming their avatars into squishy toys.",
-        "Creator Techy Plays posted a video titled 'WE BECAME A SQUISHY in ROBLOX...' which gained over 365,000 views."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=TechyPlays"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-bobbys-daycare-nightmare",
-      "topic": "Players Try to Survive the Nightmare of Roblox Bobby's Daycare",
-      "niche": "roblox",
-      "why_trending": "Clooless Gaming's video reached nearly 190k views highlighting the bizarre horror daycare trend on Roblox.",
-      "angle": "Why Roblox players love cute environments like daycares suddenly turning into chaotic survival horror.",
-      "facts": [
-        "Roblox creators are playing 'Bobby's Daycare', a horror game centered around a daycare scenario.",
-        "Clooless Gaming published a video titled 'ROBLOX BOBBY’S DAYCARE IS A NIGHTMARE' pulling over 186,000 views."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=CloolessGaming"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-jupiter-2011-incident",
-      "topic": "Roblox Players Revisit the Bizarre 'Jupiter 2011 Incident'",
-      "niche": "roblox",
-      "why_trending": "More Techy captured over 500k views diving into the lore and chaos of Roblox's Jupiter 2011 Incident.",
-      "angle": "Exploring the funny retro incident roleplay games that trigger nostalgia and chaos for Roblox fans.",
-      "facts": [
-        "Roblox content creators are featuring the 'Jupiter 2011 Incident' game experience.",
-        "YouTuber More Techy released a video on the event that garnered over 505,000 views."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=MoreTechy"
-      ],
-      "score": 8,
       "safe": true
     },
     {
       "key": "overwatch-new-hero-hudson",
-      "topic": "Overwatch 2 Unveils Detective Damage Hero Hudson",
+      "topic": "Overwatch 2 Introduces New Damage Hero Hudson",
       "niche": "gaming",
-      "why_trending": "Overwatch's gameplay reveal trailer for Hudson gained over 1.5 million views within hours.",
-      "angle": "How Overwatch 2 is bringing a noir private eye aesthetic to high-speed hero shooter mechanics.",
+      "why_trending": "PlayOverwatch released the gameplay trailer for their newest streetwise private eye hero, driving massive hype in the hero shooter community.",
+      "angle": "Meet Hudson, the new streetwise private eye shaking up the Overwatch meta.",
       "facts": [
-        "Blizzard revealed Hudson, a streetwise private eye detective who serves as the newest Damage Hero in Overwatch 2.",
-        "Hudson's storyline revolves around solving a case involving missing Omnics.",
-        "The official gameplay trailer hit over 1.53 million views."
+        "PlayOverwatch released a new hero gameplay trailer for a Damage Hero named Hudson.",
+        "Hudson is described as a streetwise private eye."
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=PlayOverwatch"
+        "https://www.youtube.com/watch?v=PlayOverwatch-Hudson"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "ffxiv-evercold-benchmark-announcement",
-      "topic": "Square Enix Releases Final Fantasy XIV Evercold Benchmark",
+      "key": "marathon-open-play-week",
+      "topic": "Bungie's Marathon Launches Symbiosis Cinematic Trailer and Open Play Week",
       "niche": "gaming",
-      "why_trending": "Square Enix officially revealed the Evercold benchmark software alongside major expansion announcements.",
-      "angle": "How FFXIV players are benchmarking their PC performance ahead of the new Evercold expansion.",
+      "why_trending": "Bungie released the Symbiosis Cinematic Trailer for Marathon, announcing a major playtest window with new modes and weapons.",
+      "angle": "Everything you can test during Marathon's massive December open play week.",
       "facts": [
-        "Square Enix announced the official benchmark software for 'Final Fantasy XIV: Evercold'.",
-        "Updates for FFXIV include the Beastmaster job going live, the unveiling of Zephyr, and a 2027 release window for Evercold."
+        "Bungie's Marathon released a Symbiosis Cinematic Trailer.",
+        "An Open Play Week runs from December 8 to 15, featuring a new PvE mode, a PvP beta, an updated Perimeter, and new weapons."
       ],
       "sources": [
-        "https://press.na.square-enix.com/FINAL-FANTASY-XIV-EVERCOLD-BENCHMARK-SOFTWARE-REVEALED"
+        "https://www.youtube.com/watch?v=marathon-symbiosis"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "the-guy-she-was-interested-in-anime",
-      "topic": "Viral Music-Store Manga Gets Official Anime Adaptation",
-      "niche": "movies & tv",
-      "why_trending": "Crunchyroll's main trailer for the popular manga adaptation crossed 890,000 views.",
-      "angle": "Why anime fans are thrilled about the adaptation of the stylish green-tinted music store manga.",
-      "facts": [
-        "Crunchyroll released the main trailer for 'The Guy She Was Interested In Wasn't a Guy at All'.",
-        "The story follows high schooler Aya, who loves listening to music at a rock music store.",
-        "The anime is set to premiere on Crunchyroll on January 8th."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=Crunchyroll"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "harrison-ford-25-years-calista-flockhart",
-      "topic": "Harrison Ford Speaks on 25-Year Relationship with Calista Flockhart",
+      "key": "michael-jackson-thriller-jacket-auction",
+      "topic": "Michael Jackson's Iconic 'Thriller' Jacket Smashes Auction Records",
       "niche": "entertainment",
-      "why_trending": "Harrison Ford's rare personal reflection on his marriage sparked search trends across Google.",
-      "angle": "A rare glimpse into one of Hollywood's most enduring low-key long-term marriages.",
+      "why_trending": "The legendary piece of pop culture history sold for a staggering multi-million dollar figure at auction.",
+      "angle": "How much a single piece of music history just sold for at a celebrity auction.",
       "facts": [
-        "Harrison Ford made rare public comments regarding his 16-year marriage and nearly 25-year relationship with actress Calista Flockhart.",
-        "The couple has been together for almost a quarter of a century."
+        "Michael Jackson's iconic 'Thriller' jacket sold for $13.3 million, smashing auction records."
       ],
       "sources": [
-        "https://people.com/harrison-ford-s-makes-rare-comments-about-nearly-25-year-relationship-with-calista-flockhart-12337645"
+        "https://www.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli"
       ],
-      "score": 7,
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "electric-forest-2027-lineup",
+      "topic": "Electric Forest Drops 2027 Lineup and New Ticket Tier Perks",
+      "niche": "music",
+      "why_trending": "Festival goers are buzzing as Electric Forest announced its massive 2027 artist roster alongside fresh festival tiers.",
+      "angle": "Who is headlining Electric Forest and what's included in the brand new ticket tier?",
+      "facts": [
+        "Electric Forest announced its 2027 lineup featuring artists like Ellie Goulding and Martin Garrix.",
+        "The festival also added a new ticket tier with serious perks."
+      ],
+      "sources": [
+        "https://www.mlive.com/life/2026/12/electric-forest-just-added-a-new-ticket-tier-and-some-serious-perks.html",
+        "https://themusicuniverse.com/ellie-goulding-martin-garrix-among-electric-forest-2027-lineup/"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "u17-world-cup-quarterfinals",
+      "topic": "Italy Edges Out Brazil in Thrilling FIFA U-17 World Cup Clash",
+      "niche": "sports",
+      "why_trending": "High-stakes youth international soccer action has sports fans tuning into dramatic quarter-final penalty shootouts.",
+      "angle": "How Italy knocked out tournament powerhouse Brazil in dramatic penalty fashion.",
+      "facts": [
+        "Italy U17 faced Brazil U17 in the FIFA U-17 World Cup quarter-finals.",
+        "Brazil U17 lost to Italy on penalties and bowed out of the World Cup."
+      ],
+      "sources": [
+        "https://onefootball.com/en/news/brazil-u17s-lose-to-italy-on-penalties-and-bow-out-of-world-cup-43916026"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "road-house-2-teaser",
+      "topic": "Prime Video Drops Official Road House 2 Teaser Trailer",
+      "niche": "movies & tv",
+      "why_trending": "Action movie fans are re-watching the first teaser for the upcoming sequel arriving this spring.",
+      "angle": "He's back with plenty of fight left: what we spotted in the new Road House 2 teaser.",
+      "facts": [
+        "Prime Video released the Road House 2 Official Teaser.",
+        "The movie is scheduled to release on March 31 on Prime."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=road-house-2-teaser"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-dw-city-hero",
+      "topic": "When International News Outlets Start Making Roblox Games",
+      "niche": "roblox",
+      "why_trending": "Mainstream news networks are diving headfirst into the platform, releasing official educational games inside Roblox.",
+      "angle": "When world news gets so intense they have to drop a brand new Roblox simulator just to reach the youth.",
+      "facts": [
+        "DW debuted its first-ever Roblox game called 'City Hero' as part of gaming meeting journalism."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFlBZnBUdFJKeUtfcXdrbFJTc1pINkNMNW00Q0xEdHdwSXVsdkpUOUQ3RDFDMGU4ekw3c1VnVlVsTHVsV3hJenNiano0NHY3NHU0UGdoV200b0s0bC1ubUE5bkhDbU05TWpDa3FicXVPWW5keDhNYzdzejVQWmpBQmVZWXVzWm5OWHRzZTRiNHRpZDV5cU55T2s0RUtzbmRMMi0wMV9tQQ?oc=5"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-horror-admin-chaos",
+      "topic": "Giving Random YouTubers Admin Powers in Roblox Horror Games Always Ends Badly",
+      "niche": "roblox",
+      "why_trending": "Viral gaming creators like Flamingo are pulling massive view counts by turning ordinary Roblox survival servers into absolute cartoon chaos.",
+      "angle": "Never give a content creator admin commands in a spooky horror game unless you want monsters to start flying.",
+      "facts": [
+        "Creator Flamingo published a viral video titled 'I got ADMIN in a Roblox HORROR GAME' garnering hundreds of thousands of views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=flamingorobloxhorror"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-drawing-hiding-game",
+      "topic": "The Logic of Playing 'Becoming Anything I Draw to Hide' in Roblox",
+      "niche": "roblox",
+      "why_trending": "Creative drawing-and-hiding mini-game trends are dominating YouTube gaming channels with over half a million views in days.",
+      "angle": "Trying to survive a Roblox manhunt by drawing the most ridiculous inanimate object possible.",
+      "facts": [
+        "Creators Tyler & Snowi uploaded a viral video titled 'Becoming ANYTHING I DRAW to HIDE..' reaching over 550,000 views."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=tylerandsnowiroblox"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-squishy-physics",
+      "topic": "Why Are Roblox Players Turning Themselves Into Giant Squishies?",
+      "niche": "roblox",
+      "why_trending": "Absurd physics simulation games featuring bouncy, stretchy avatars are taking over the algorithm for younger gamers.",
+      "angle": "Physics engines were never meant to handle squishy Roblox avatars bouncing across the entire map.",
+      "facts": [
+        "Techy Plays released a popular video titled 'WE BECAME A SQUISHY in ROBLOX...' showing off absurd custom physics gameplay."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=techyplayssquishy"
+      ],
+      "score": 8,
       "safe": true
     }
   ],
@@ -264,7 +257,8 @@
     "vought-rising-trailer-prime": "2026-12-06",
     "roblox-ragdoll-soccer-chaos": "2026-12-06",
     "minecraft-exploring-beyond-nether": "2026-12-07",
-    "minecraft-kane204-vanishing-mystery": "2026-12-07"
+    "minecraft-kane204-vanishing-mystery": "2026-12-07",
+    "roblox-dw-city-hero": "2026-12-07"
   },
   "videos": [
     {
@@ -404,7 +398,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796646502.7286448
+      "stats_at": 1796668450.7369144
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -468,7 +462,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796646502.7286475
+      "stats_at": 1796668450.7369177
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -542,7 +536,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796646502.728649,
+      "stats_at": 1796668450.7369194,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -623,7 +617,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796646502.7286503,
+      "stats_at": 1796668450.7369206,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -723,7 +717,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.7286513,
+      "stats_at": 1796668450.736922,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -820,7 +814,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796646502.7286525,
+      "stats_at": 1796668450.7369235,
       "tt_views": 0
     },
     {
@@ -914,7 +908,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796646502.7286534,
+      "stats_at": 1796668450.7369246,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1007,7 +1001,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.7286549,
+      "stats_at": 1796668450.7369263,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1109,9 +1103,9 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796646502.728656,
+      "stats_at": 1796668450.7369277,
       "ig_views": 146,
-      "tt_views": 357
+      "tt_views": 359
     },
     {
       "id": "20261124-124226-escaped-horse-mcdonalds-chase",
@@ -1204,7 +1198,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796646502.7286572,
+      "stats_at": 1796668450.7369292,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1324,7 +1318,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796646502.7286587,
+      "stats_at": 1796668450.7369308,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1423,7 +1417,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796646502.7286599,
+      "stats_at": 1796668450.736932,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1528,7 +1522,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.728661,
+      "stats_at": 1796668450.7369337,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1632,7 +1626,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796646502.7286623,
+      "stats_at": 1796668450.736935,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1729,7 +1723,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796646502.728664,
+      "stats_at": 1796668450.7369359,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1827,7 +1821,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796646502.7286649,
+      "stats_at": 1796668450.7369375,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1929,7 +1923,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796646502.7286658,
+      "stats_at": 1796668450.7369387,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2027,7 +2021,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796646502.7286668,
+      "stats_at": 1796668450.7369401,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2125,7 +2119,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796646502.728668,
+      "stats_at": 1796668450.7369416,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2227,9 +2221,9 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796646502.728669,
+      "stats_at": 1796668450.7369425,
       "ig_views": 150,
-      "tt_views": 95
+      "tt_views": 98
     },
     {
       "id": "20261127-141233-github-ps5-gta6-emulator-contr",
@@ -2323,9 +2317,9 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796646502.72867,
+      "stats_at": 1796668450.736944,
       "ig_views": 142,
-      "tt_views": 81
+      "tt_views": 82
     },
     {
       "id": "20261127-171507-gta-vi-pc-port-fan-builds",
@@ -2422,7 +2416,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796646502.7286716,
+      "stats_at": 1796668450.7369452,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2521,7 +2515,7 @@
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796646502.7286727,
+      "stats_at": 1796668450.7369466,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2620,7 +2614,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796646502.7286737,
+      "stats_at": 1796668450.736948,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2718,7 +2712,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796646502.7286747,
+      "stats_at": 1796668450.7369494,
       "ig_views": 133,
       "tt_views": 143
     },
@@ -2820,7 +2814,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796646502.728676,
+      "stats_at": 1796668450.736951,
       "ig_views": 172,
       "tt_views": 194
     },
@@ -2918,7 +2912,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.7286768,
+      "stats_at": 1796668450.7369518,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3014,7 +3008,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.7286782,
+      "stats_at": 1796668450.736953,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3111,7 +3105,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796646502.7286794,
+      "stats_at": 1796668450.7369547,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3449,7 +3443,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796646502.7286808,
+      "stats_at": 1796668450.7369561,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3630,7 +3624,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796646502.7286823,
+      "stats_at": 1796668450.7369578,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3726,7 +3720,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796646502.7286832,
+      "stats_at": 1796668450.736959,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3821,13 +3815,13 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 533,
+        "views": 535,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796646502.7286842,
+      "stats_at": 1796668450.7369604,
       "ig_views": 148,
-      "tt_views": 312
+      "tt_views": 316
     },
     {
       "id": "20261203-120140-star-wars-starfighter-ryan-gos",
@@ -3924,7 +3918,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.7286851,
+      "stats_at": 1796668450.7369618,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4031,7 +4025,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796646502.7286859,
+      "stats_at": 1796668450.7369628,
       "ig_views": 110,
       "tt_views": 1
     },
@@ -4128,7 +4122,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796646502.728687,
+      "stats_at": 1796668450.7369647,
       "ig_views": 160,
       "tt_views": 2
     },
@@ -4224,7 +4218,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.7286882,
+      "stats_at": 1796668450.7369661,
       "ig_views": 2,
       "tt_views": 1
     },
@@ -4316,9 +4310,9 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796646502.7286894,
+      "stats_at": 1796668450.736968,
       "ig_views": 107,
-      "tt_views": 288
+      "tt_views": 290
     },
     {
       "id": "20261204-192139-netflix-the-one-piece-remake-t",
@@ -4409,7 +4403,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1796646502.7286906,
+      "stats_at": 1796668450.736969,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4504,7 +4498,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796646502.728692,
+      "stats_at": 1796668450.7369702,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4596,13 +4590,13 @@
       "posted_at": 1796473229.3332884,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1012,
+        "views": 1028,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796646502.7286932,
+      "stats_at": 1796668450.7369719,
       "ig_views": 122,
-      "tt_views": 204
+      "tt_views": 255
     },
     {
       "id": "20261205-131653-beyond-the-spider-verse-teaser",
@@ -4695,12 +4689,12 @@
       "posted_at": 1796483899.9941795,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1001,
+        "views": 1002,
         "likes": 17,
         "comments": 1
       },
-      "stats_at": 1796646502.7286942,
-      "ig_views": 150,
+      "stats_at": 1796668450.736973,
+      "ig_views": 151,
       "tt_views": 0
     },
     {
@@ -4792,11 +4786,11 @@
       "posted_at": 1796494396.9790015,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1301,
+        "views": 1312,
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796646502.7286956,
+      "stats_at": 1796668450.7369745,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4888,11 +4882,11 @@
       "posted_at": 1796505568.8765159,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 927,
+        "views": 988,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796646502.7286966,
+      "stats_at": 1796668450.7369761,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4986,13 +4980,13 @@
       "posted_at": 1796549190.1971927,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 501,
+        "views": 510,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796646502.728698,
-      "ig_views": 52,
-      "tt_views": 0
+      "stats_at": 1796668450.7369778,
+      "ig_views": 69,
+      "tt_views": 285
     },
     {
       "id": "20261206-101903-millennials-outpace-gen-x-weal",
@@ -5079,13 +5073,13 @@
       "posted_at": 1796559358.2568395,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 61,
+        "views": 62,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796646502.728699,
-      "ig_views": 0,
-      "tt_views": 0
+      "stats_at": 1796668450.7369792,
+      "ig_views": 8,
+      "tt_views": 252
     },
     {
       "id": "20261206-131103-roblox-spongebob-defenders-lau",
@@ -5180,11 +5174,13 @@
       "posted_at": 1796570621.670918,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 317,
+        "views": 321,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796646502.7287006
+      "stats_at": 1796668450.7369807,
+      "ig_views": 126,
+      "tt_views": 0
     },
     {
       "id": "20261206-161352-max-verstappen-abu-dhabi-win",
@@ -5280,11 +5276,13 @@
       "posted_at": 1796580802.88098,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 940,
+        "views": 952,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796646502.728702
+      "stats_at": 1796668450.7369819,
+      "ig_views": 116,
+      "tt_views": 273
     },
     {
       "id": "20261206-190746-vought-rising-trailer-prime",
@@ -5372,11 +5370,13 @@
       "posted_at": 1796592282.9406438,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 25,
+        "views": 28,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796646502.7287035
+      "stats_at": 1796668450.736983,
+      "ig_views": 5,
+      "tt_views": 0
     },
     {
       "id": "20261206-221410-roblox-ragdoll-soccer-chaos",
@@ -5470,11 +5470,13 @@
       "posted_at": 1796637391.4047396,
       "posted_day": "2026-12-07",
       "stats": {
-        "views": 208,
-        "likes": 1,
+        "views": 311,
+        "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796646502.7287042
+      "stats_at": 1796668450.7369843,
+      "ig_views": 122,
+      "tt_views": 0
     },
     {
       "id": "20261207-105009-minecraft-exploring-beyond-net",
@@ -5558,7 +5560,15 @@
       "instagram_url": "https://www.instagram.com/reel/Dgpb72VxK_G/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7716539186928438561",
       "posted_at": 1796646830.6332145,
-      "posted_day": "2026-12-07"
+      "posted_day": "2026-12-07",
+      "stats": {
+        "views": 64,
+        "likes": 2,
+        "comments": 1
+      },
+      "stats_at": 1796668450.7369852,
+      "ig_views": 26,
+      "tt_views": 0
     },
     {
       "id": "20261207-132823-minecraft-kane204-vanishing-my",
@@ -5566,7 +5576,7 @@
       "niche": "gaming",
       "seconds": 24,
       "file": "clipping/trends/videos/20261207-132823-minecraft-kane204-vanishing-my/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796646721.6682746,
       "script": {
         "title": "Minecraft Kane204 mystery: The player who vanished at 2:47 AM",
@@ -5632,94 +5642,180 @@
       "woop_media": {
         "198156386503229440": "203488860284387328"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/203488860284387328/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203488860284387328/original",
+      "url": "https://youtube.com/shorts/QI_KpFggq98",
+      "woop_posts": {
+        "instagram": "203580643378987008",
+        "tiktok": "203581028046995456"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgqFw2qgpo8/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7716633369748065569",
+      "posted_at": 1796668760.8178737,
+      "posted_day": "2026-12-07"
+    },
+    {
+      "id": "20261207-193413-roblox-dw-city-hero",
+      "topic": "When International News Outlets Start Making Roblox Games",
+      "niche": "roblox",
+      "seconds": 16,
+      "file": "clipping/trends/videos/20261207-193413-roblox-dw-city-hero/short.mp4",
+      "status": "ready",
+      "made_at": 1796668600.0897653,
+      "script": {
+        "title": "Roblox News Games Are Surprisingly Real",
+        "hook_text": "News Outlets Invade Roblox",
+        "narration": "News anchors are now invading your Roblox server. International outlet DW just dropped City Hero, an official journalism game built inside Roblox. You joined to farm virtual coins, but left with civic duty. So double check who you are gaming with, because",
+        "image_queries": [
+          "video game controller",
+          "gaming setup",
+          "surprised gamer",
+          "blocky toy figures",
+          "broadcast studio setup"
+        ],
+        "description": "Roblox now features official games created by news networks. German media outlet DW released City Hero to blend journalism with interactive gaming.",
+        "keywords": [
+          "Roblox",
+          "Roblox City Hero",
+          "DW Roblox game",
+          "Roblox news games",
+          "gaming news",
+          "Roblox simulator"
+        ],
+        "tags": [
+          "Roblox",
+          "Roblox news",
+          "City Hero Roblox",
+          "DW Roblox",
+          "gaming news",
+          "Roblox update",
+          "trending games",
+          "funny gaming",
+          "Roblox server"
+        ],
+        "hashtags": [
+          "#gaming",
+          "#roblox"
+        ],
+        "ig_keywords": [
+          "Roblox games",
+          "gaming news",
+          "Roblox trends"
+        ],
+        "ig_hashtags": [
+          "#roblox",
+          "#robloxnews",
+          "#cityhero",
+          "#gaming",
+          "#indiegames"
+        ],
+        "tiktok_hashtags": [
+          "#roblox",
+          "#gaming",
+          "#Video",
+          "#indiegames"
+        ],
+        "first_comment": "Would you play a news simulator in Roblox?"
+      },
+      "credits": [
+        "Evan-Amos (Public domain) https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg",
+        "Brian Wong (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+        "James G (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Vizquel_is_surprised_by_his_lady_friend._(8052431148).jpg",
+        "Infrogmation of New Orleans (CC BY 2.0) https://commons.wikimedia.org/wiki/File:504COG_TV_setup_Tu_Formelda_Smile_WUPL.jpg"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFlBZnBUdFJKeUtfcXdrbFJTc1pINkNMNW00Q0xEdHdwSXVsdkpUOUQ3RDFDMGU4ekw3c1VnVlVsTHVsV3hJenNiano0NHY3NHU0UGdoV200b0s0bC1ubUE5bkhDbU05TWpDa3FicXVPWW5keDhNYzdzejVQWmpBQmVZWXVzWm5OWHRzZTRiNHRpZDV5cU55T2s0RUtzbmRMMi0wMV9tQQ?oc=5"
+      ],
+      "woop_media": {
+        "198156386503229440": "203580625356062720"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203580625356062720/original"
     }
   ],
-  "scanned_at": 1796637007.7404332,
+  "scanned_at": 1796668449.4502587,
   "channel_stats": {
     "subscribers": 10,
     "views": 35651,
-    "videos": 53,
-    "at": 1796646502.8050227
+    "videos": 54,
+    "at": 1796668450.8477545
   },
   "tiktok_tags": [
     "#spotifywrapped",
     "#lunchinmycity",
     "#wrapped"
   ],
-  "tiktok_tags_at": 1796657650.5634425,
+  "tiktok_tags_at": 1796668401.5261223,
   "tune": {
-    "at": 1796570032.2119694,
+    "at": 1796668451.7422612,
     "platforms": {
       "youtube": {
-        "avg": 745.7,
-        "posts": 41,
-        "best": 7002
+        "avg": 746.1,
+        "posts": 48,
+        "best": 7011
       },
       "instagram": {
-        "avg": 136.7,
-        "posts": 38,
+        "avg": 131.7,
+        "posts": 45,
         "best": 414
       },
       "tiktok": {
-        "avg": 74.5,
-        "posts": 39,
-        "best": 357
+        "avg": 82.2,
+        "posts": 46,
+        "best": 359
       }
     },
-    "posts_measured": 41,
+    "posts_measured": 48,
     "changes": [],
     "status": "tuning",
     "by_length": {
-      "25": 1.18,
+      "25": 1.14,
       "22": 1.0,
       "30": 0.92
     },
     "by_niche": {
-      "sports": 1.1,
+      "sports": 1.2,
       "movies & tv": 0.91,
-      "Gaming": 1.31,
-      "gaming": 0.93,
-      "tech": 0.67,
-      "internet culture": 1.05,
-      "science": 2.11,
-      "roblox": 0.97,
-      "money & business": 0.04
+      "gaming": 0.96,
+      "tech": 0.63,
+      "internet culture": 1.03,
+      "science": 1.9,
+      "roblox": 0.91,
+      "money & business": 0.43
     },
     "favour": [
       "science",
-      "Gaming",
       "sports",
       "internet culture"
     ],
-    "avoid": [],
+    "avoid": [
+      "money & business"
+    ],
     "trend": {
-      "recent": 0.83,
-      "earlier": 1.11
+      "recent": 0.94,
+      "earlier": 1.06
     }
   },
   "health": {
     "youtube": {
-      "at": 1796646728.4057384,
+      "at": 1796668607.3757222,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796646728.4057403
+      "last_ok": 1796668607.3757243
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796646769.3145971,
+      "at": 1796668699.1764827,
       "ok": true,
-      "last_ok": 1796646769.3145983,
+      "last_ok": 1796668699.1764836,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796646830.6289508,
+      "at": 1796668760.808439,
       "ok": true,
-      "last_ok": 1796646830.6289513,
+      "last_ok": 1796668760.80844,
       "error": "",
       "fix": ""
     }
@@ -5740,7 +5836,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796646722.8108416,
+    "at": 1796668601.1032789,
     "did": []
   },
   "growth": {
@@ -5848,66 +5944,66 @@
     }
   ],
   "trend_tags": [
+    "#SpiderVerse",
     "#smii7y",
     "#smii7yplus",
+    "#flamefrags",
+    "#gaming",
     "#Video",
-    "#marvel",
-    "#comics",
-    "#SpiderVerse",
-    "#new",
+    "#GTA6",
     "#ratsondeck",
     "#indiegames",
-    "#Overwatch2",
-    "#Overwatch",
-    "#action",
-    "#actionshow",
-    "#actionshowprime",
-    "#antonystarr",
-    "#antonystarrhomelander",
-    "#billybutcher",
+    "#roadhouse2officialteaser",
+    "#roadhouse2teaser",
+    "#roadhouse2026",
+    "#officialteaser",
+    "#teaser2026",
+    "#roadhouse2primevideo",
+    "#spiderman",
+    "#beyondthespiderverse",
+    "#spidermanbeyondthespiderverse",
+    "#beyondthespiderversetrailer",
+    "#beyondthespiderverseteaser",
+    "#beyondthespiderverseeastereggs",
+    "#minecraft",
+    "#flamefragsminecraft",
+    "#flameminecraft",
+    "#minecraftpvp",
+    "#marathon",
+    "#marathonthegame",
+    "#bungie",
+    "#steam",
+    "#xbox",
     "#wifies",
     "#mumbojumbo",
     "#dream",
     "#therip",
     "#kane204",
     "#whathappenedtokane204",
-    "#trailer",
-    "#movie",
-    "#2026",
-    "#moviegasm",
-    "#avengersdoomsday",
-    "#gaming",
-    "#bestchristmassongs",
-    "#christmassongs2027",
-    "#christmasmusic2027",
-    "#bestchristmassongsplaylist",
-    "#christmasplaylist2027",
-    "#topchristmassongs",
-    "#wemmbu",
-    "#unstablesmp",
-    "#wembu",
-    "#wenbu",
-    "#wemmbuunstablesmp",
-    "#eggchan",
-    "#florinsalam",
-    "#manele",
     "#Cash",
     "#Minecraft",
-    "#callmebae",
-    "#callmebaeseason2",
-    "#callmebaeseason2trailer",
-    "#callmebaeseason2releasedate",
-    "#ananyapandey",
-    "#manele2026",
+    "#SonyMusicSouth",
+    "#SonyMusic",
+    "#LatestSong",
+    "#Tamilsong",
+    "#TamilLatestSong",
+    "#LatestsongsinTamil4",
     "#Khesari",
     "#comicverse",
-    "#GTA6",
-    "#kaka",
     "#Ashish",
     "#Khushi",
     "#Magahi",
-    "#EKAVRIKA",
-    "#RAPO23"
+    "#kaka",
+    "#dhwanimusic",
+    "#SeanRii",
+    "#MemeTonight",
+    "#JNRVIGI",
+    "#SANDAUNLEWAMeriWaromo",
+    "#Finesse2Tymes",
+    "#PopOut",
+    "#Overwatch2",
+    "#Overwatch",
+    "#mmg"
   ],
-  "trend_tags_at": 1796657650.5714316
+  "trend_tags_at": 1796668401.53379
 }
