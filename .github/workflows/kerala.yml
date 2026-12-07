@@ -67,6 +67,14 @@ jobs:
       - name: Run Kerala to Germany
         run: python tools/kerala/kerala_auto.py "${{ github.event.inputs.op || 'run' }}"
 
+      - name: Keep the test video (make only)
+        if: github.event.inputs.op == 'make'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kerala-test-short
+          path: clipping/kerala/videos/*/short.mp4
+          retention-days: 3
+
       - name: Save state + log
         if: always()
         run: |
