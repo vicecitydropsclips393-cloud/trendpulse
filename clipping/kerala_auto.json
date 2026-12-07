@@ -3825,6 +3825,129 @@
     ]
    },
    "youtube_id": "B-3ZYie-V2I"
+  },
+  {
+   "id": "20261207-172002",
+   "status": "scheduled",
+   "made_at": 1796660402.826649,
+   "topic": "Health insurance for students in Germany",
+   "title": "Free Padippu Enkilum Ee Bill Aarkkum Ariyilla! 🏥 Germany Student Health Insurance #shorts",
+   "script": {
+    "topic": "Health insurance for students in Germany",
+    "title": "Free Padippu Enkilum Ee Bill Aarkkum Ariyilla! 🏥 Germany Student Health Insurance #shorts",
+    "desc": "Health insurance costs can shock students in Germany. Public vs private insurance rules explained in simple Malayalam for Malayalis.",
+    "tags": [
+     "Germany Malayalam",
+     "Study in Germany",
+     "Germany Health Insurance",
+     "TK TK TK",
+     "Kerala to Germany",
+     "Student Life Germany"
+    ],
+    "broll": [
+     "German university student campus",
+     "health insurance card germany",
+     "student room desk laptop",
+     "frankfurt street walk"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "PADIPPU FREE!",
+         "size": 110
+        },
+        {
+         "t": "PINNE EE BILL?",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിപ്പ് ഫ്രീ ആണെങ്കിലും ഈ വലിയ ബിൽ അറിയാമോ?",
+      "cap": "Germany-yil padippu free aanengilum ee valiya bill aariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "HEALTH INSURANCE",
+         "size": 96
+        },
+        {
+         "t": "Mandatory aanu",
+         "size": 80
+        }
+       ]
+      },
+      "ml": "ഹെൽത്ത് ഇൻഷുറൻസ് നിർബന്ധമാണ്. മാസം തോറും പൈസ കൊടുക്കണം.",
+      "cap": "Health insurance nirbandham aanu. Maasam thorum paisa kodukkanam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "TK / AOK (PUBLIC)",
+        "MAASAM 120 EURO",
+        "FULL COVERAGE"
+       ],
+       "line1": "PUBLIC vs PRIVATE",
+       "line1_y": 330,
+       "footer": "Students-nu discount kittu"
+      },
+      "ml": "പബ്ലിക് ഇൻഷുറൻസിന് മാസം നൂറ്റിയിരുപത് യൂറോ വരും. സ്റ്റുഡൻ്സിന് ഡിസ്കൗണ്ട് ഉണ്ട്.",
+      "cap": "Public insurance-nu maasam ~120 euro varum. Students-nu discount undu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT",
+         "size": 84
+        },
+        {
+         "t": "Private edukkalle!",
+         "size": 80
+        },
+        {
+         "t": "Pinne maaral budhimuttanu",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റ്: പെട്ടെന്ന് പ്രൈവറ്റ് എടുക്കരുത്. പിന്നെ മാറ്റാൻ വലിയ പാടാണ്.",
+      "cap": "Avasanathe point: Pettannu private edukkaruche. Pinne maaral budhimuttanu."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനിയിൽ വരുന്ന ഫ്രണ്ടിന് ഷെയർ ചെയ്യൂ.",
+      "cap": "Ee video save cheyyu. Germany-varunna friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "BHWHwxBtRU0"
   }
  ],
  "analysis": {
