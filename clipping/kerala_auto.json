@@ -3574,6 +3574,130 @@
     ]
    },
    "youtube_id": "f9upaazqEyc"
+  },
+  {
+   "id": "20261207-115552",
+   "status": "scheduled",
+   "made_at": 1796640952.478874,
+   "topic": "English Jobs in Germany without German Language",
+   "title": "German Arinjillegil Joli Kittulle? 🇩🇪 English Jobs in Germany Malayalam #shorts",
+   "script": {
+    "topic": "English Jobs in Germany without German Language",
+    "title": "German Arinjillegil Joli Kittulle? 🇩🇪 English Jobs in Germany Malayalam #shorts",
+    "desc": "Can you get a job in Germany without knowing German language? Here is the reality for IT and tech professionals moving to Germany. #germany #malayalam",
+    "tags": [
+     "germany malayalam",
+     "jobs in germany",
+     "english jobs in germany",
+     "kerala to germany",
+     "work in germany",
+     "germany job search"
+    ],
+    "broll": [
+     "Software engineer working on computer in modern office Frankfurt",
+     "Searching job opportunities on laptop screen close up",
+     "Walking outside tech park building in Munich Germany",
+     "Reviewing CV resume document on desk"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMAN ARINJILLEGIL",
+         "size": 90
+        },
+        {
+         "t": "JOLI KITTULLE?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മൻ ഭാഷ അറിഞ്ഞില്ലെങ്കിൽ ജർമ്മനിയിൽ ജോലി കിട്ടില്ലേ? സത്യം പറയാം!",
+      "cap": "German bhasha arinjillengil Germany-yil joli kittulle? Sathyam parayam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "ENGLISH JOBS",
+         "size": 120
+        },
+        {
+         "t": "GERMANY-YIL UNDU!",
+         "size": 90
+        }
+       ]
+      },
+      "ml": "നിങ്ങൾ IT, ടെക്, അല്ലെങ്കിൽ ഡാറ്റ ഫീൽഡിൽ ആണോ? ഇംഗ്ലീഷ് മാത്രം മതി!",
+      "cap": "Ningal IT, Tech, allekil Data field-il aano? English mathram mathi!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "LINKEDIN",
+        "STEPSTONE",
+        "INDEED",
+        "XING"
+       ],
+       "line1": "BEST JOB SITES",
+       "line1_y": 330,
+       "footer": "Filter: English speaking"
+      },
+      "ml": "ലിങ്ക്ഡ് ഇൻ, സ്റ്റെപ്സ്റ്റോൺ വെബ്സൈറ്റുകളിൽ ഇംഗ്ലീഷ് ഫിൽട്ടർ ഇട്ട് അപ്ലൈ ചെയ്യാം.",
+      "cap": "LinkedIn, Stepstone website-ukalil English filter itt apply cheyyam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "GERMAN FORMAT RESUME",
+         "size": 96
+        },
+        {
+         "t": "LEBENSLAUF MUST AANU!",
+         "size": 84
+        },
+        {
+         "t": "Avasanathe point sookshikk",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "പക്ഷേ ഏറ്റവും ഇമ്പോർട്ടന്റ് പോയിന്റ്: റെസ്യൂമെ ജർമ്മൻ ഫോർമാറ്റിൽ ആയിരിക്കണം!",
+      "cap": "Pakshe ettavum important point: resume German format-il aayirikkanam!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany job thadunna frien",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ജോലി തിരയുന്ന ഫ്രണ്ടിന് ഈ വീഡിയോ ഉടനെ ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany-yil joli thirayunna friend-nu ee video udane share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "E_K4KbcAi4o"
   }
  ],
  "analysis": {
