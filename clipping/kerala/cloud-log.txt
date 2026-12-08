@@ -100,3 +100,8 @@
 [2026-12-07 15:03:34] [auto] scheduled 20261207-150006 -> https://youtube.com/shorts/B-3ZYie-V2I public Tue 08 Dec 08:30 Berlin
 [2026-12-07 17:24:56] [auto] made 20261207-172002 (33.3s): Free Padippu Enkilum Ee Bill Aarkkum Ariyilla! 🏥 Germany Student Health Insurance #shorts
 [2026-12-07 17:24:59] [auto] scheduled 20261207-172002 -> https://youtube.com/shorts/BHWHwxBtRU0 public Tue 08 Dec 12:00 Berlin
+[2026-12-08 06:17:47] [auto] analysis: 25 top Malayalam Germany videos, best: ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!
+[2026-12-08 06:34:38] [auto] made 20261208-061742 (30.3s): Germany Pokkiyaal Ithu Cheyythe Pattu! 🏦 Blocked Account & Anmeldung #shorts
+[2026-12-08 06:34:39] comment added on auto-20261207-085458 (f9upaazqEyc)
+[2026-12-08 06:34:39] comment added on auto-20261207-115552 (E_K4KbcAi4o)
+[2026-12-08 06:34:43] [auto] scheduled 20261208-061742 -> https://youtube.com/shorts/4NaGa4uv_MQ public Tue 08 Dec 15:00 Berlin

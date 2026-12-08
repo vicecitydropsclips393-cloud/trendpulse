@@ -3948,99 +3948,230 @@
     ]
    },
    "youtube_id": "BHWHwxBtRU0"
+  },
+  {
+   "id": "20261208-061742",
+   "status": "scheduled",
+   "made_at": 1796707062.872872,
+   "topic": "Germany Bank Account and Anmeldung first week",
+   "title": "Germany Pokkiyaal Ithu Cheyythe Pattu! 🏦 Blocked Account & Anmeldung #shorts",
+   "script": {
+    "topic": "Germany Bank Account and Anmeldung first week",
+    "title": "Germany Pokkiyaal Ithu Cheyythe Pattu! 🏦 Blocked Account & Anmeldung #shorts",
+    "desc": "First week in Germany checklist: Blocked account activation and Anmeldung process explained in Malayalam. Save this guide for your move!",
+    "tags": [
+     "Germany Malayalam",
+     "Kerala to Germany",
+     "Anmeldung Germany",
+     "Blocked Account Germany",
+     "Germany Student Visa",
+     "Study in Germany"
+    ],
+    "broll": [
+     "German bank counter",
+     "German city hall registration office",
+     "Frankfurt apartment keys",
+     "young student with laptop in Germany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY-YIL ETHIYAAL",
+         "size": 96
+        },
+        {
+         "t": "EE 2 KARYAM",
+         "size": 130
+        },
+        {
+         "t": "URAPPAAYUM CHEYYANAM!",
+         "size": 84
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ എത്തിയാൽ ഈ രണ്ട് കാര്യം ഉറപ്പായും ചെയ്യണം!",
+      "cap": "Germany-yil ethiyaal ee 2 karyam urappaayum cheyyanam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 110
+        },
+        {
+         "t": "Activate cheythu paisa edu",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ബ്ലോക്ക്ഡ് അക്കൗണ്ട് ആക്ടിവേറ്റ് ചെയ്ത് മാസം മാസം പൈസ എടുക്കുക.",
+      "cap": "Onnu: Blocked account activate cheythu maasam paisa edukkuka."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "ROOM ADDRESS",
+        "CITY HALL",
+        "TAX ID"
+       ],
+       "line1": "ANMELDUNG",
+       "line1_y": 330,
+       "footer": "First 2 weeks-il venam"
+      },
+      "ml": "രണ്ട്: അൻമെൽഡുങ്! സിറ്റി ഹാളിൽ പോയി അഡ്രസ് രജിസ്റ്റർ ചെയ്യണം.",
+      "cap": "Randu: Anmeldung! City hall-il poyi address register cheyyanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "IVIDE MISS AAYAL",
+         "size": 96
+        },
+        {
+         "t": "SCENE AAKUM",
+         "size": 140
+        },
+        {
+         "t": "Avasanathe point aanu impo",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഇത് ലേറ്റ് ആയാൽ ബാങ്ക് അക്കൗണ്ടും ജോലിയും കിട്ടാൻ ബുദ്ധിമുട്ടാകും.",
+      "cap": "Ith late ayaal bank account-um joliyum kittan buddhimuttaakum."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി പോകുന്ന കൂട്ടുകാർക്ക് ഷെയർ ചെയ്യൂ.",
+      "cap": "Ee video save cheyyu, Germany pokunna friend-nu share cheyyu."
+     }
+    ]
+   },
+   "youtube_id": "4NaGa4uv_MQ"
   }
  ],
  "analysis": {
-  "at": 1796608821.631139,
+  "at": 1796707067.358005,
   "top": [
    {
     "title": "ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!",
     "channel": "Mathew Samuel official",
-    "views": 255213,
+    "views": 255977,
     "id": "47vGG1MAqGQ",
     "short": true
    },
    {
     "title": "German Car's Reliable ആണോ.? #malayalam #german #japanese #cars #reliability #germancars #toyota #bmw",
     "channel": "DUDES WITH DREAM",
-    "views": 139307,
+    "views": 142605,
     "id": "C9YAJw11B20",
     "short": true
    },
    {
     "title": "ആദ്യമായിട്ടാണ് ഇങ്ങനെ വരുന്നത് | Kerala to Germany ￼Courier |#germany #germanymalayalam",
     "channel": "Cloudline Cargo & International Courier",
-    "views": 129794,
+    "views": 129891,
     "id": "zDfwKM3ohLQ",
     "short": true
    },
    {
-    "title": "പാവം ബ്രസീലുകാർ #brazil #football #germany #goals #netherlands #malayalam #ayammouiii",
-    "channel": "Ayammouiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
-    "views": 105746,
-    "id": "IJ9SXGk3lfs",
+    "title": "Nursing Ausbildung Germany Malayalam  Podcast LIVE Q&A",
+    "channel": "Aans Arakkal",
+    "views": 99575,
+    "id": "0EJQJq4huaM",
+    "short": false
+   },
+   {
+    "title": "Mutta Puffs🥚story #germany #cooking #muttapuffs#malayalam",
+    "channel": "wayfarers2gether",
+    "views": 84482,
+    "id": "_Cqr2pch5SQ",
     "short": true
    },
    {
     "title": "ജർമ്മനി വിടുന്ന ഇന്ത്യക്കാർ കൂടുന്നു! യഥാർത്ഥ കാരണം ഇതാണ് | Germany Malayalam |  SafeHome Germany",
     "channel": "SafeHome Germany",
-    "views": 82836,
+    "views": 83410,
     "id": "fq_zdgY7c9c",
     "short": true
    },
    {
     "title": "Ausbildung in Germany vs MBBS – Which Is Better for Your Future? 🇩🇪 | Study Abroad Malayalam",
     "channel": "EDUFLAIR",
-    "views": 69154,
+    "views": 74546,
     "id": "w7nmgD8gkC4",
     "short": true
    },
    {
-    "title": "ജർമ്മനിയിലെ ഹൈ-ടെക് കൃഷി",
-    "channel": "Discover Something ",
-    "views": 57268,
-    "id": "zAaNLP2Cr2Y",
+    "title": "Daily vlog|തിരിച്ചു നാട്ടിൽ പോകേണ്ടി വരുമ്പോൾ ഉള്ള ബുദ്ധിമുട്ടുകൾ 🙂#germany ",
+    "channel": "Sherin Robin",
+    "views": 64728,
+    "id": "o1HkzUlo5BI",
     "short": true
    },
    {
     "title": "ഏജൻസിക്ക് പണം കൊടുക്കാതെ Germany-ലേക്ക് പോകാം! 🇩🇪 NORKA Free Recruitment",
     "channel": "CurlyDE",
-    "views": 50927,
+    "views": 52181,
     "id": "9SjO4lNcey4",
     "short": true
    },
    {
     "title": "ഒട്ടും ചിലവു ചെയ്യാതെ എങ്ങനെ Germany-ൽ പഠിക്കാം? ROSAMMA JOSE | DHANYA VARMA | STUDY ABROAD ",
     "channel": "I AM with Dhanya Varma",
-    "views": 46838,
+    "views": 48724,
     "id": "WKdFEICYu20",
     "short": true
    },
    {
     "title": "Daily vlog|യൂറോ കിട്ടിയിട്ടും ബുദ്ധിമുട്ടോ? Reality #germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 40826,
+    "views": 43202,
     "id": "DjX4jY-zrDo",
-    "short": true
-   },
-   {
-    "title": "നെതെർലന്റിനെ (0-5) തൊൽപിച്ച്‌ ജർമ്മനി  |#footballshorts #footballnews #germanfootball",
-    "channel": "Mimee Football ",
-    "views": 29755,
-    "id": "aYntgtezU5c",
     "short": true
    },
    {
     "title": "ജപ്പാൻ or  ജർമ്മനി",
     "channel": "Tech Travel By Sony Jincy",
-    "views": 26312,
+    "views": 26396,
     "id": "t7OiGmx8IlU",
     "short": true
    },
    {
     "title": "ജർമ്മനി എല്ലാ ചെലവുകളും വഹിക്കും",
     "channel": "Victor George",
-    "views": 25111,
+    "views": 25158,
     "id": "BdfPJoaecQY",
     "short": true
    },
@@ -4052,81 +4183,81 @@
     "short": false
    },
    {
-    "title": "ഇന്ന് ജർമ്മനി തോൽക്കും #football #malayalam #germany #netherlands #uefanationsleague",
-    "channel": "Ayammouiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
-    "views": 21615,
-    "id": "Ov3zdiu6LYk",
-    "short": true
-   },
-   {
     "title": "Germany Ausbildung January Interview 🇩🇪 - Malayalam - Alphonsa Foreign Language Academy #shorts",
     "channel": "Alphonsa Foreign Language Academy",
-    "views": 20473,
+    "views": 20478,
     "id": "yZih9cRL8hQ",
     "short": false
    },
    {
     "title": "വിധിയുടെ നിക്കാഹ് |  ഫർഹയുടെ മനസ്സിലെ ആ ജർമ്മനി രഹസ്യം അറിഞ്ഞാൽ എന്ത് സംഭവിക്കും? 👀💔#shorts",
     "channel": "Nɪsʜɪ Vɪʙᴇs",
-    "views": 17420,
+    "views": 17563,
     "id": "Mb0uh8yAi8Q",
     "short": false
    },
    {
+    "title": "ജർമ്മനിയിലെ ക്രിസ്തുമസ് വിസ്മയം 🎄| German Christmas market | Malayalam | Frankfurt Rooftop Market",
+    "channel": "European Sanchari",
+    "views": 16581,
+    "id": "Wan2bUjEoWo",
+    "short": true
+   },
+   {
     "title": "ജർമ്മൻ ഓഫീസ് ക്രിസ്തുമസ് പാർട്ടി | German Office Christmas Party | Germany Daily Life | Malayalam",
     "channel": "European Sanchari",
-    "views": 13862,
+    "views": 14531,
     "id": "9K4hp5z5z5A",
     "short": true
    },
    {
     "title": "Daily vlog| ഒറ്റയ്ക്ക് ഇരുന്നിരുന്നു ഇപ്പോൾ ആൾക്കാരെ കണ്ടൂടാനായി🙂#germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 10567,
+    "views": 13913,
     "id": "BQVynLE6vGU",
     "short": true
    },
    {
     "title": "pluck pluck ft.my luxembourg friend 😂#germany #malayalam #comedy #trending #shorts",
     "channel": "Riya Jensaj",
-    "views": 9438,
+    "views": 9485,
     "id": "hsHst91vnrc",
     "short": true
    },
    {
-    "title": "ജർമ്മനിയിലെ ക്രിസ്തുമസ് വിസ്മയം 🎄| German Christmas market | Malayalam | Frankfurt Rooftop Market",
-    "channel": "European Sanchari",
-    "views": 9105,
-    "id": "Wan2bUjEoWo",
+    "title": "ഇന്ത്യക്കാർ ജർമ്മനി വിട്ടുപോകുന്നുണ്ടോ? വ്യാജപ്രചാരണങ്ങളും യഥാർത്ഥ കണക്കുകളും! | Germany",
+    "channel": "Pravasionline",
+    "views": 6665,
+    "id": "mQkj5ywuShk",
+    "short": true
+   },
+   {
+    "title": "Daily vlog|ഞങ്ങൾ Perfect അല്ല 🙂പഠിച്ചു വരുന്നേ ഉള്ളു #germany #malayalam ",
+    "channel": "Sherin Robin",
+    "views": 6289,
+    "id": "f2FNYNdgHZ4",
     "short": true
    },
    {
     "title": "മലയാളികളുടെ പ്രതീക്ഷകൾ ജർമ്മനിയിൽ സഫലമാവുമോ? സത്യവും മിഥ്യയും! | Germany Today Special",
     "channel": "Pravasionline",
-    "views": 6125,
+    "views": 6136,
     "id": "UsFcT_0EtXc",
     "short": true
    },
    {
     "title": "എങ്ങനെ Germany-ൽ free ആയിട്ട് പഠിക്കാം…#shorts  #rosammajose #dhanyavarma #nursing",
     "channel": "I AM with Dhanya Varma",
-    "views": 5948,
+    "views": 6034,
     "id": "wzS8bNIEMj4",
     "short": false
    },
    {
     "title": "My Room in Germany 🇩🇪 | Room Tour |Rent🤔😱 | Warme Miete vs Kalte Miete? MALAYALAM ",
     "channel": "Shabna Sulthana",
-    "views": 5651,
+    "views": 5675,
     "id": "nV6GfsMd8CM",
     "short": true
-   },
-   {
-    "title": "🇩🇪 നിങ്ങൾ പോകുമോ ഇതുപോലെ?!👍👎| നീണ്ട യാത്രയാണേ!!😬 #ashortaday #lifeingermany",
-    "channel": "AMRUTHA CHANDRAN",
-    "views": 4626,
-    "id": "STdzBlfjjPY",
-    "short": false
    }
   ]
  }
