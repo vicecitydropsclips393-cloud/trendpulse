@@ -4202,6 +4202,149 @@
     ]
    },
    "youtube_id": "XCaSyBH2jw8"
+  },
+  {
+   "id": "20261208-114215",
+   "status": "scheduled",
+   "made_at": 1796726535.879539,
+   "topic": "Minijob in Germany - Tax free 538 Euro rule",
+   "title": "TAX ILLA! 💶 Germany-yil Maasam €538 Minijob | Study & Work Germany Malayalam #shorts",
+   "script": {
+    "topic": "Minijob in Germany - Tax free 538 Euro rule",
+    "title": "TAX ILLA! 💶 Germany-yil Maasam €538 Minijob | Study & Work Germany Malayalam #shorts",
+    "desc": "Germany Minijob 538 Euro tax free salary rules for Indian students and spouses.\nLearn how to earn extra income in Germany without paying taxes!",
+    "tags": [
+     "GermanyMalayalam",
+     "MinijobGermany",
+     "StudyInGermany",
+     "GermanyJobs",
+     "KeralaToGermany",
+     "GermanyShorts",
+     "LifeInGermany"
+    ],
+    "broll": [
+     "German supermarket cashier working",
+     "Young person delivering food on bicycle in Germany",
+     "Euro currency bills euro notes close up",
+     "Students walking in German university campus"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "TAX ILLA!",
+         "size": 110
+        },
+        {
+         "t": "MAASAM €538!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ടാക്സ് ഇല്ലാതെ മാസം 538 യൂറോ ഉണ്ടാക്കാം എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil tax illathe maasam 538 Euro undakkaam ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "MINIJOB IN GERMANY",
+         "size": 104
+        },
+        {
+         "t": "Tax-Free Income · €538/mon",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേരാണ് മിനിജോബ്! സ്റ്റുഡന്റ്സിനും സ്പൗസിനും ഇത് ചെയ്യാം.",
+      "cap": "Ithinte peraanu Minijob! Students-num spouse-num ithu cheyyam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "NO TAX REDUCTION!",
+         "size": 96
+        },
+        {
+         "t": "FULL SALARY HAND-IL",
+         "size": 100
+        }
+       ]
+      },
+      "ml": "സാധാരണ ജോലിക്ക് ടാക്സ് പോകും. പക്ഷേ മിനിജോബിൽ കിട്ടുന്ന തുക ഫുൾ കയ്യിൽ കിട്ടും!",
+      "cap": "Sadharana job-nu tax pokum. Pakshe Minijob-il kittunna thuka full kayyil kittum!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "SUPERMARKET",
+        "RESTAURANTS",
+        "DELIVERY JOBS",
+        "OFFICE HELP"
+       ],
+       "line1": "EVIDE KITUM MINIJOB?",
+       "line1_y": 330,
+       "footer": "Max €538 per month limit"
+      },
+      "ml": "സൂപ്പർമാർക്കറ്റ്, റെസ്റ്റോറന്റ്, ഡെലിവറി ഒക്കെ ചെയ്ത് ഈ പൈസ പോക്കറ്റിലാക്കാം!",
+      "cap": "Supermarket, restaurant, delivery okke cheythu ee paisa pocket-il aakkaam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT!",
+         "size": 90
+        },
+        {
+         "t": "140 DAYS LIMIT-IL PEDULLA!",
+         "size": 92
+        },
+        {
+         "t": "Extra income simple-aayi u",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റ് ആണ് ഏറ്റവും ഇമ്പോർട്ടന്റ്: സ്റ്റുഡന്റ്സിന്റെ ദിവസക്കണക്കിൽ ഇത് പെടില്ല!",
+      "cap": "Avasanathe point aanu ettavum important: students-inte divasakkanakkil ithu pedulla!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU!",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി പ്ലാൻ ഉള്ള കൂട്ടുകാർക്ക് ഇപ്പോൾ തന്നെ ഈ വീഡിയോ സേവ് ചെയ്ത് അയക്കൂ!",
+      "cap": "Germany plan ulla koottukaarkku ippol thanne ee video save cheythu ayakkoo!"
+     }
+    ]
+   },
+   "youtube_id": "gJUYcggriI8"
   }
  ],
  "analysis": {
