@@ -4345,6 +4345,122 @@
     ]
    },
    "youtube_id": "gJUYcggriI8"
+  },
+  {
+   "id": "20261208-145434",
+   "status": "scheduled",
+   "made_at": 1796738074.230274,
+   "topic": "3 Supermarket Money Saving Tricks in Germany",
+   "title": "Germany Grocery Shopping Hacks 🛒 Paisa Save Cheyyam! #shorts",
+   "script": {
+    "topic": "3 Supermarket Money Saving Tricks in Germany",
+    "title": "Germany Grocery Shopping Hacks 🛒 Paisa Save Cheyyam! #shorts",
+    "desc": "Learn 3 simple supermarket tricks to save money on groceries in Germany. Tips for Malayali students and job seekers in Germany.",
+    "tags": [
+     "germany grocery",
+     "living cost in germany",
+     "germany malayalam",
+     "aldi lidl germany",
+     "kerala to germany",
+     "study in germany malayalam"
+    ],
+    "broll": [
+     "German supermarket aisle Aldi Lidl",
+     "Person buying groceries in Germany",
+     "Pfand bottle recycling machine Germany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GROCERY-KKU PAISA",
+         "size": 100
+        },
+        {
+         "t": "LABHIKKAM!",
+         "size": 140
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ഫുഡിന് മാസം വലിയ തുക ചിലവാകുന്നോ? ഈ 3 ട്രിക്സ് നോക്കിക്കോ!",
+      "cap": "Germany-yil food-nu maasam valiya thuka chilavaakunno? Ee 3 tricks nokkikko!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1 ALDI & LIDL",
+         "size": 130
+        },
+        {
+         "t": "Rewe / Edeka costly aanu",
+         "size": 72
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ആൽഡി, ലിഡിൽ, പെന്നി. ഇവയാണ് ഏറ്റവും ചീപ്പ് ഡിസ്കൗണ്ട് സൂപ്പർമാർക്കറ്റുകൾ.",
+      "cap": "Onnu: Aldi, Lidl, Penny. Ivayaanettavum cheap discount supermarkets."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2 EIGENMARKE",
+         "size": 130
+        },
+        {
+         "t": "Branded items venda!",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ബിഗ് ബ്രാൻഡുകൾ ഒഴിവാക്കി സ്റ്റോർ ബ്രാൻഡുകൾ വാങ്ങുക. പകുതി വിലയേ വരൂ!",
+      "cap": "Randu: Big brands ozhivakki store brands vanguka. Pakuthi vilaye varoo!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "WEEKLY OFFERS",
+        "PFAND KUPPI",
+        "AVASANATHE POINT!"
+       ],
+       "line1": "3 ANGEBOTE & PFAND",
+       "line1_y": 330
+      },
+      "ml": "മൂന്ന്: ആഴ്ചയിലെ ഓഫറുകൾ ആപ്പിൽ നോക്കുക. ഫാൻഡ് കുപ്പികൾ കൊടുത്താൽ കാഷും കിട്ടും!",
+      "cap": "Moonnu: Offer-ukal app-il nokkuka. Pfand kuppikal koduthal cash-um kittum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിലേക്ക് വരുന്ന കൂട്ടുകാർക്ക് ഇപ്പോൾ തന്നെ ഇത് സേവ് ചെയ്തു വെച്ചോളൂ!",
+      "cap": "Germany-yilekku varunna koottukaarkku ippol thanne ithu SAVE cheythu vecholoo!"
+     }
+    ]
+   },
+   "youtube_id": "6fQrOQKj28k"
   }
  ],
  "analysis": {
