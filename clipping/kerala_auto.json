@@ -4079,6 +4079,129 @@
     ]
    },
    "youtube_id": "4NaGa4uv_MQ"
+  },
+  {
+   "id": "20261208-083907",
+   "status": "scheduled",
+   "made_at": 1796715547.881173,
+   "topic": "Blocked account amount and living cost in Germany",
+   "title": "Blocked Account-il Ethra Paisa Venam? 💰 Germany Study #shorts",
+   "script": {
+    "topic": "Blocked account amount and living cost in Germany",
+    "title": "Blocked Account-il Ethra Paisa Venam? 💰 Germany Study #shorts",
+    "desc": "Blocked account requirement for studying in Germany. Official rules simplified in Malayalam. #GermanyMalayalam #StudyInGermany",
+    "tags": [
+     "GermanyMalayalam",
+     "StudyInGermany",
+     "BlockedAccount",
+     "KeralaToGermany",
+     "GermanyStudents",
+     "MalayalamShorts"
+    ],
+    "broll": [
+     "German bank office counter interior",
+     "student calculating money in euro coins",
+     "university student opening laptop in Germany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "11,000+ EURO",
+         "size": 130
+        },
+        {
+         "t": "VENAM!",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കാൻ പോകാൻ ബ്ലോക്ക്ഡ് അക്കൗണ്ടിൽ എത്ര പൈസ വേണം?",
+      "cap": "Blocked account-il ethra paisa venam? Nokkikko!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 110
+        },
+        {
+         "t": "Yearly requirement",
+         "size": 75
+        }
+       ]
+      },
+      "ml": "കണക്ക് കൃത്യമായി നോക്കിക്കോളൂ. ഒരു വർഷത്തേക്ക് ഇത് മിനിമം പ്രൂഫ് വേണം.",
+      "cap": "Oru varshatheku minimum proof aanu ithu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "MAASAM",
+         "size": 100
+        },
+        {
+         "t": "934 EURO",
+         "size": 130
+        },
+        {
+         "t": "Pintam kittum",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "മാസംതോറും ഇതിൽനിന്ന് തൊണ്ണൂറ്റിനാല് യൂറോ വീതം നമുക്ക് പിൻവലിക്കാം.",
+      "cap": "Maasamthorum 934 Euro veetham withdraw cheyyam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "PART-TIME JOLI",
+         "size": 110
+        },
+        {
+         "t": "Maneej cheyyam",
+         "size": 80
+        }
+       ]
+      },
+      "ml": "പക്ഷേ അവിടെ ചെന്ന് പാർട്ട് ടൈം ജോലി ചെയ്താൽ ബാക്കി ടെൻഷൻ തീർക്കാം.",
+      "cap": "Part-time joli cheythu easy-aayi manage cheyyam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Study plan ulla friend-nu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി പ്ലാൻ ഉള്ള കൂട്ടുകാരന് ഷെയർ ചെയ്യൂ.",
+      "cap": "Save cheyyu! Germany plan ulla friend-nu share cheyyu."
+     }
+    ]
+   },
+   "youtube_id": "XCaSyBH2jw8"
   }
  ],
  "analysis": {
