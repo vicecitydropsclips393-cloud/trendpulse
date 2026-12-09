@@ -4982,6 +4982,161 @@
     ]
    },
    "youtube_id": "rcHvaQt__GQ"
+  },
+  {
+   "id": "20261209-175351",
+   "status": "scheduled",
+   "made_at": 1796835231.583174,
+   "topic": "Food items banned and allowed at Germany Airport Customs",
+   "title": "Germany Airport Customs 🚫 3 Food Items Banned from Kerala! #shorts",
+   "script": {
+    "topic": "Food items banned and allowed at Germany Airport Customs",
+    "title": "Germany Airport Customs 🚫 3 Food Items Banned from Kerala! #shorts",
+    "desc": "Germany airport customs rules for Malayalis packing baggage. What food items are banned and allowed from Kerala.",
+    "tags": [
+     "Germany Customs Rules",
+     "Kerala to Germany Flight",
+     "Packing for Germany Malayalam",
+     "Germany Airport Fine",
+     "Life in Germany Malayalam",
+     "Study in Germany Kerala"
+    ],
+    "broll": [
+     "Frankfurt airport baggage belt",
+     "Customs officer inspecting luggage at airport",
+     "Kerala spices and banana chips packaging",
+     "Airport sniffer dog at customs control"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY FLIGHT?",
+         "size": 110
+        },
+        {
+         "t": "EE FOOD KONDUPOGARUTHE!",
+         "size": 84
+        }
+       ]
+      },
+      "ml": "നാട്ടിൽ നിന്ന് ജർമ്മനിയിലേക്ക് പോകുമ്പോൾ ഈ ഭക്ഷണം കൊണ്ടുപോകരുത്! ഫൈൻ കിട്ടും!",
+      "cap": "Naattil ninnu Germany-yilekku pokumbol ee food kondupogaruthe! Fine kittum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "MEAT & DAIRY",
+         "size": 130
+        },
+        {
+         "t": "Irachi, paal, ghee STRICTL",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ഇറച്ചി, കോഴി, നെയ്, പാൽ ഉൽപ്പന്നങ്ങൾ. ഇത് ലഗേജിൽ കൊണ്ടുവരാൻ പാടില്ല!",
+      "cap": "Onnu: Irachi, kozhi, ghee, paal products. Ith luggage-il strictly banned aanu!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "PACHAKKARI & PAZHANGAL",
+         "size": 84
+        },
+        {
+         "t": "Fresh items customs pidikk",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "രണ്ട്: പച്ചക്കറികളും ഫ്രഷ് പഴങ്ങളും. കറിവേപ്പില ഒക്കെ എയർപോർട്ടിൽ കസ്റ്റംസ് പിടിച്ചെടുക്കും.",
+      "cap": "Randu: Pachakkariyum fresh pazhangalum. Curry leaves okke customs pidikkum."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "ENTHU KONDUPOKAAM?",
+         "size": 96
+        },
+        {
+         "t": "SPICES, CHIPS, TEA",
+         "size": 110
+        },
+        {
+         "t": "Sealed packets only!",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "എന്നാൽ ഉണക്കിയ മസാലപ്പൊടികൾ, ചിപ്സ്, ചായപ്പൊടി ഒക്കെ സീൽ ചെയ്ത പാക്കറ്റിൽ കൊണ്ടുവരാം.",
+      "cap": "Ennal dried spices, chips, tea okke sealed pack-il konduvaraam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3 AVASANATHE WARNING",
+         "size": 72
+        },
+        {
+         "t": "CUSTOMS DOGS!",
+         "size": 120
+        },
+        {
+         "t": "Heavy fine for hidden meat",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: വീട്ടുണ്ടാക്കിയ ഇറച്ചി ഒളിപ്പിച്ചു വെച്ചാൽ എയർപോർട്ടിലെ നായ്ക്കൾ പിടിക്കും! ഹെവി ഫൈൻ വരും!",
+      "cap": "Moonnu: Veettil undakkiya meat hidden aakkiyal airport dogs pidikkum! Heavy fine varum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany flight kayarunna f",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിലേക്ക് ഫ്ലൈറ്റ് കയറാൻ നിൽക്കുന്ന ഫ്രണ്ട്സിന് ഇപ്പോൾ തന്നെ ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany-yilekku flight kayaran nilkunna friends-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "afEzEcyVdsE"
   }
  ],
  "analysis": {
