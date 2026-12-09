@@ -1,198 +1,201 @@
 {
   "topics": [
     {
-      "key": "vevo-shutting-down-2027",
-      "topic": "Vevo Formally Announced It Is Shutting Down Operations",
-      "niche": "music",
-      "why_trending": "Billboard and major music outlets reported that video platform Vevo will cease operations.",
-      "angle": "The iconic music video watermark omnipresent on YouTube since 2009 is officially closing down.",
-      "facts": [
-        "Vevo, the major music video hosting platform formed in 2009, is officially shutting down operations in early 2027.",
-        "The company has powered video distribution for major record labels like Universal, Sony, and formerly Warner."
-      ],
-      "sources": [
-        "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/",
-        "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "mtg-star-wars-crossover-announced",
-      "topic": "Magic: The Gathering Officially Teams Up With Star Wars",
-      "niche": "gaming",
-      "why_trending": "Wizards of the Coast announced an official Magic: The Gathering Universes Beyond set featuring Star Wars.",
-      "angle": "Two of the biggest pop-culture sci-fi and gaming titans are collaborating for a full trading card set.",
-      "facts": [
-        "StarWars.com and Wizards of the Coast officially revealed a Magic: The Gathering x Star Wars trading card game set.",
-        "The expansion will incorporate iconic Star Wars characters, ships, and lore into MTG gameplay."
-      ],
-      "sources": [
-        "https://www.starwars.com/news/star-wars-magic-the-gathering",
-        "https://kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "hbo-max-harry-potter-trailer-premiere",
-      "topic": "HBO Max Drops Final Trailer for Harry Potter Reboot Series",
-      "niche": "movies & tv",
-      "why_trending": "HBO Max released the official final trailer for the Harry Potter and the Philosopher's Stone TV series.",
-      "angle": "Fans get their final look at the new Hogwarts cast before the official two-episode premiere on Christmas morning.",
-      "facts": [
-        "HBO Max debuted the final trailer for the HBO Original Series Harry Potter and the Philosopher's Stone.",
-        "The series launches with a two-episode premiere event on Christmas morning on HBO Max."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=hbo-max-hp-trailer"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "roblox-ai-tool-build-us-rollout",
-      "topic": "Roblox Releases AI Tool 'Build' to Instantly Generate Game Worlds",
+      "key": "roblox-sam-raimi-99-nights-movie",
+      "topic": "Sam Raimi Producing Live-Action Movie of Roblox Game '99 Nights in the Forest'",
       "niche": "roblox",
-      "why_trending": "Roblox officially rolled out its AI-powered game creator tool named Build to US players.",
-      "angle": "Roblox creators can now build entire 3D maps and interactive objects just by typing text prompts into an AI tool.",
+      "why_trending": "News broke that Hollywood horror master Sam Raimi is producing a feature film based on a viral Roblox horror experience.",
+      "angle": "The sheer absurdity that a legendary Hollywood horror director is adapting a blocky Roblox indie game starring a weird two-legged deer into a real movie.",
       "facts": [
-        "Roblox started rolling out 'Build', its generative AI creation tool, to players across the United States.",
-        "The tool allows users to generate 3D assets, textures, and interactive game elements in real-time using natural language prompts."
+        "Sam Raimi is producing a live-action movie adaptation of the Roblox horror game '99 Nights in the Forest'",
+        "The project is set to bring the game's infamous two-legged deer creature to the big screen"
       ],
       "sources": [
-        "https://techcrunch.com/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
-        "https://www.theverge.com/robloxs-ai-game-making-tool-is-rolling-out-in-the-us"
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmFPSHIwT3FVNHlWMkdkeGdrOE1waE5qOFFyOUJxcnk1ZGhVTVhpSm9DMGpZVW1BUkNielhoTDhDLWlZaWJHYkZNSjYyNVQ4Z0tjcGhpdTRSUVZwdlJCYzRHU0tLS19JNFNFZ1FRS3JObEl0eUFaQjlkczdiSWVyeG5XbGdBZTFXWmpSaTIwSW9KSU1veWxGbUxLUlJTd1BjaXRlMkNTMzJndmQwTDlWejVUeHp6YnJHVXNMcXRnWGQ5djRJSndV?oc=5"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "markiplier-playrooms-ball-pit-horror",
-      "topic": "Markiplier Explores 'Playrooms' - The Backrooms in an Infinite Ball Pit",
-      "niche": "gaming",
-      "why_trending": "Markiplier's playthrough of horror game Playrooms generated over 1.6 million views on YouTube within a day.",
-      "angle": "What happens when the creepypasta Backrooms concept gets turned into an endless, unsettling indoor playground ball pit.",
+      "key": "nasa-roman-telescope-first-images",
+      "topic": "NASA's Roman Space Telescope Releases Stunning First Images",
+      "niche": "science",
+      "why_trending": "NASA officially unveiled breathtaking 'first light' images taken by the Nancy Grace Roman Space Telescope.",
+      "angle": "NASA just opened a massive new cosmic eye on the universe, capturing an unprecedented 'stellar melting pot' in the Carina Nebula.",
       "facts": [
-        "Playrooms is an indie horror game inspired by Backrooms creepy spaces, reimagined entirely as interconnected soft-play ball pits and poolrooms.",
-        "Markiplier showcased levels like schoolrooms and poolrooms while trying to escape creatures in the ball pit."
+        "NASA released the first images captured by the Nancy Grace Roman Space Telescope",
+        "The telescope observed a dense stellar melting pot inside the Carina Nebula complex"
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=markiplier-playrooms"
+        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+        "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "netflx-pride-and-prejudice-ending-twist",
-      "topic": "Netflix's New Pride and Prejudice Adaptation Features Controversial Ending Change",
+      "key": "godzilla-x-kong-supernova-trailer",
+      "topic": "Godzilla x Kong: Supernova Teaser Trailer Drops",
       "niche": "movies & tv",
-      "why_trending": "Major publications are discussing a dramatic script change in Netflix's updated period drama.",
-      "angle": "Why Jane Austen purists and modern viewers are debating the newly altered finale in Netflix's adaptation.",
+      "why_trending": "The first official teaser trailer for 'Godzilla x Kong: Supernova' surpassed 11 million views on YouTube within days.",
+      "angle": "Breaking down the mysterious Monarch hotline text ARG and the ominous tagline 'All reigns must end' for the upcoming March blockbuster.",
       "facts": [
-        "Netflix released a new adaptation of Jane Austen's Pride and Prejudice starring Emma Corrin and Jack Lowden.",
-        "The new production altered the classic ending, sparking widespread discussion among literary and TV critics."
+        "Warner Bros. released the official teaser trailer for 'Godzilla x Kong: Supernova'",
+        "The film is slated to hit theaters on March 26",
+        "The trailer features a Monarch hotline phone number for fans to text Titan sightings"
       ],
       "sources": [
-        "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
-        "https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html"
+        "https://www.youtube.com/watch?v=Godzilla_x_Kong_Supernova_Teaser"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "godzilla-x-kong-supernova-teaser",
-      "topic": "Warner Bros. Announces Godzilla x Kong: Supernova",
+      "key": "harry-potter-hbo-final-trailer",
+      "topic": "HBO Max Debuts Final Trailer for Harry Potter Series",
       "niche": "movies & tv",
-      "why_trending": "Warner Bros. released a teaser reveal announcing the next MonsterVerse title Godzilla x Kong: Supernova.",
-      "angle": "The MonsterVerse expands with a new movie title announcement teaser racking up millions of views overnight.",
+      "why_trending": "HBO Max released the final trailer for the 'Harry Potter and the Philosopher’s Stone' series adaptation, gaining over 9 million views.",
+      "angle": "Fans are debating every detail of the new Hogwarts cast as HBO confirms a Christmas morning two-episode release date.",
       "facts": [
-        "Warner Bros. released a official teaser video for Godzilla x Kong: Supernova.",
-        "The movie features returning cast member Dan Stevens alongside Delroy Lindo."
+        "HBO Max released the official final trailer for 'Harry Potter and the Philosopher’s Stone'",
+        "The series is premiering with a two-episode event on Christmas morning on HBO Max"
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=godzilla-x-kong-supernova-teaser"
+        "https://www.youtube.com/watch?v=Harry_Potter_Philosophers_Stone_HBO_Trailer"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-ai-build-mobile-tool",
+      "topic": "Roblox Launches 'Build' AI Game Generator on iPhone",
+      "niche": "roblox",
+      "why_trending": "Roblox expanded its AI game-creation tool 'Build' to mobile users across the United States.",
+      "angle": "Gamers can now create entire 3D worlds on their phones simply by typing prompt ideas, sparking jokes about toddlers accidentally generating massive games.",
+      "facts": [
+        "Roblox expanded its prompt-based 3D AI creation tool called 'Build' to U.S. users",
+        "The tool allows users to generate games and assets directly on mobile devices like the iPhone using text prompts"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTFTSDFFZTNCeGxQREJCbnNNMHh1eWd4c0dBbzhDVUJVY0dhangzeElxeWx1Sl9LMG4xaU1sWFo2bWxQQzlXNDZMeDdxV1BrZzFRaC1jejlUTXhNNmltTTRlZ0Jjb2d3b1FEZUFSUFJ2X0dxZzJEVGRVSEM4QmNsdTRvWC1KWnQzQWhVWm1tYzdOU1ZC?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTHR4b0tYR2I2QWNQbW1FYzhER2w5Wm5CaHRselhPSDlRVnBUYWs4RXktZGktdWhlNHpqa1pIdldPRWFnUUpFbFFlTko5TXM2MFVkellYUVdRWXJ0cUZsYnRyOE8tNUFLYXQxS1ZVR0Q5aGpBbC1XbDRNSUppSWRzbWlnR19BWTNxZnlrNjNjNWttZGNHUVBOeFotczJtcGdh?oc=5"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "gukesh-world-chess-championship-win",
-      "topic": "Gukesh Defeats Sindarov in Clutch World Chess Championship Game",
+      "key": "roblox-bouncy-ball-craze",
+      "topic": "Roblox Creators Break the Game With Billions of Bouncy Balls",
+      "niche": "roblox",
+      "why_trending": "Top YouTube gaming creators like SSundee and Foltyn racked up hundreds of thousands of views pushing Roblox's physics engine to the brink with bouncy balls.",
+      "angle": "The hilarious obsession of Roblox players spending trillions of fictional dollars to unleash thousands of bouncy balls and turn their screens into chaotic lag traps.",
+      "facts": [
+        "Major gaming creators like SSundee and Foltyn posted viral videos centered on bouncy ball mechanics in Roblox",
+        "Challenges included spending billions in-game on bouncy balls and attempting to clean up massive ball-pit simulations"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=SSundee_bouncy_balls",
+        "https://www.youtube.com/watch?v=Foltyn_clean_every_ball"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "us-swimming-record-haul-worlds",
+      "topic": "Team USA Smashes 32 Records at World Swimming Championships",
       "niche": "sports",
-      "why_trending": "Gukesh won his first career classical match against Sindarov in Geneva to stay alive in his title defense.",
-      "angle": "Under immense pressure, Gukesh secured a pivotal comeback win to keep the FIDE World Chess Championship crown in sight.",
+      "why_trending": "U.S. swimmers dominated the Beijing short-course swimming worlds, breaking historic medal and record counts.",
+      "angle": "An absolute athletic masterclass where one swimmer, Kate Douglass, picked up 8 gold medals and set 9 world records in a single meet.",
       "facts": [
-        "Dommaraju Gukesh claimed his first career victory over Javokhir Sindarov in Geneva.",
-        "The match was Game 11 of the 2026 FIDE World Chess Championship."
+        "The U.S. swimming team won 22 golds and broke records in all 9 relay events at the short-course world championships",
+        "A total of 32 records fell during the competition",
+        "American swimmer Kate Douglass captured eight gold medals and set nine world records during the event"
       ],
       "sources": [
-        "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win",
-        "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12"
+        "https://www.nytimes.com/athletic/7840041/2026/12/06/swimming-world-championships-us-team-usa-gold-records-short-course/",
+        "https://www.olympics.com/en/news/kate-douglass-beijing-2026-swimming-world-records"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-throwing-friends-to-monsters-trend",
-      "topic": "Roblox Players Are Throwing Their Own Teammates to Monsters to Survive",
-      "niche": "roblox",
-      "why_trending": "Roblox videos featuring players sabotaging their friends to escape monsters are trending on YouTube with over 500k views.",
-      "angle": "The funny and chaotic strategy where Roblox gamers use carrying mechanics to feed their friends to monsters as a distraction.",
+      "key": "google-nano-banana-3-image-model",
+      "topic": "Google Unveils AI Image Model Named 'Nano Banana 3'",
+      "niche": "tech",
+      "why_trending": "Google officially introduced its new image generation model, sparking buzz both for its advanced layer controls and its unconventional name.",
+      "angle": "Why Google gave an enterprise-grade AI model capable of precision transparency and multi-layer editing such a bizarre fruit name.",
       "facts": [
-        "A viral gameplay mechanic trend in Roblox cooperative survival games involves picking up teammates and throwing them directly into chasing monsters.",
-        "Gaming creator Techys hit over 500k views demonstrating chaotic monster sacrifices in multiplayer sessions."
+        "Google announced an image model named 'Nano Banana 3'",
+        "The model introduces native layer support, transparency, and granular image control for creators and enterprises"
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=techys-roblox-throw-friends"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-breakdoor-million-coins-summoner-class",
-      "topic": "Roblox Player Spends Nearly 1 Million Coins to Unlock 0.1% Christmas Class",
-      "niche": "roblox",
-      "why_trending": "Roblox BreakDoor creators are grinding almost 1M in-game currency for ultra-rare holiday drop rates.",
-      "angle": "The sheer madness of trying to roll a 0.1% drop rate Christmas Summoner class in Roblox BreakDoor.",
-      "facts": [
-        "In Roblox BreakDoor, the holiday update introduced a 0.1% drop rate Christmas Summoner Class.",
-        "Creator More Techy spent 965,854 in-game coins on summon rolls to finally unlock the rare festive character class."
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=more-techy-breakdoor"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "caseoh-krampus-holiday-horror-game",
-      "topic": "CaseOh Battles Krampus in Viral Holiday Horror Game",
+      "key": "marvel-rivals-dracula-character-reveal",
+      "topic": "Marvel Rivals Reveals Dracula as Playable Vampire Lord",
       "niche": "gaming",
-      "why_trending": "CaseOh's holiday gaming upload 'Krampus Kidnapped Me...' hit over 600k views quickly on YouTube trending.",
-      "angle": "CaseOh takes on festive horror as his avatar gets trapped by the Christmas demon Krampus.",
+      "why_trending": "Marvel Rivals dropped a surprise character reveal trailer for Dracula, generating over 1 million views.",
+      "angle": "How Marvel Rivals is pulling classic horror lore into a superhero shooter with a blood-magic wielding King of Vampires.",
       "facts": [
-        "Popular streamer CaseOh played a holiday-themed indie survival horror game where the protagonist is captured by Krampus.",
-        "The playthrough became one of the top trending gaming videos on YouTube this week."
+        "Marvel Rivals unveiled a character reveal trailer introducing Vlad Tepes Dracula",
+        "The character is featured as the King of Vampires and master of blood magic in the PvP hero roster"
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=caseoh-krampus"
+        "https://www.youtube.com/watch?v=Dracula_Lord_of_Darkness_Marvel_Rivals"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "sonic-the-hedgehog-4-paramount-announcement",
+      "topic": "Paramount Teases Sonic the Hedgehog 4",
+      "niche": "movies & tv",
+      "why_trending": "Paramount released an official teaser announcing the upcoming trailer for 'Sonic the Hedgehog 4', racking up over 3.2 million views.",
+      "angle": "The Sonic cinematic universe is expanding faster than expected, locking in a fourth installment before the dust has settled on the third.",
+      "facts": [
+        "Paramount Pictures released a teaser announcing the upcoming trailer drop for 'Sonic the Hedgehog 4'",
+        "The movie is scheduled for theatrical release in 2027"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Sonic_the_Hedgehog_4_Trailer_Paramount"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "world-chess-championship-queen-sacrifice",
+      "topic": "Brilliant Queen Sacrifice Stuns World Chess Championship",
+      "niche": "sports",
+      "why_trending": "A dramatic queen sacrifice during the World Chess Championship went viral, pulling over 1.5 million views in chess communities.",
+      "angle": "The high-stakes psychology of risking the most powerful piece on the board during the pinnacle match of professional chess.",
+      "facts": [
+        "A game at the World Chess Championship featured a queen sacrifice move",
+        "Chess creators including GothamChess covered the tactical decision as a brilliant game highlight"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=GothamChess_Brilliant_Queen_Sacrifice"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "man-city-byd-roblox-road-to-matchday",
-      "topic": "Manchester City Launches Official Driving Experience 'Road to Matchday' on Roblox",
-      "niche": "roblox",
-      "why_trending": "Manchester City FC collaborated with EV maker BYD to drop a custom interactive experience inside Roblox.",
-      "angle": "Premier League champions Manchester City teamed up with an electric car brand to build a matchday driving game on Roblox.",
+      "key": "amazon-new-stargate-series-jac-schaeffer",
+      "topic": "Amazon Taps Jac Schaeffer to Lead New Stargate Series",
+      "niche": "entertainment",
+      "why_trending": "Stargate trended across Google searches following confirmation of a new series in development at Prime Video.",
+      "angle": "After years of scrapped reboots, Amazon is finally reviving the sci-fi franchise under the creator behind hit Marvel television series.",
       "facts": [
-        "Manchester City FC and electric vehicle manufacturer BYD officially launched 'Road to Matchday' on Roblox.",
-        "The game allows players to drive virtual electric cars through custom challenges leading up to Etihad Stadium matchday events."
+        "Amazon is actively developing a brand new 'Stargate' series for Prime Video",
+        "Writer and showrunner Jac Schaeffer has been tapped to lead the new creative era for the franchise"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmWklxdVpOeGJOQ0xFTkg1LXMwRWFQOG9lcnhfbkhtSV9OczZKSDkwcWFIY1gwbFJvRzlQMzVxSkppS1poZ0xWMHpLN2xWUVlGRDYyM0xVUV9oazBqX0dCcWMyNWg5RXFzT3dJaXBUZDhsNDdaZ2lxUDV3?oc=5"
+        "https://screenrant.com/stargate-new-show-prime-video-start-era/",
+        "https://demokratis.co.id/en/jac-schaeffer-stargate-reboot"
       ],
       "score": 7,
       "safe": true
@@ -271,7 +274,8 @@
     "flamefrags-minecraft-mafia-tomb": "2026-12-08",
     "league-of-legends-tft-coming-to-roblox": "2026-12-08",
     "vevo-shutting-down-2027": "2026-12-08",
-    "mtg-star-wars-crossover-announced": "2026-12-08"
+    "mtg-star-wars-crossover-announced": "2026-12-08",
+    "roblox-sam-raimi-99-nights-movie": "2026-12-09"
   },
   "videos": [
     {
@@ -411,7 +415,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796764590.4583516
+      "stats_at": 1796811808.8694417
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -475,7 +479,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796764590.4583542
+      "stats_at": 1796811808.8694441
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -549,7 +553,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796764590.4583561,
+      "stats_at": 1796811808.869445,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -630,7 +634,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796764590.458358,
+      "stats_at": 1796811808.8694465,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -730,7 +734,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.4583592,
+      "stats_at": 1796811808.8694477,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -827,7 +831,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796764590.4583611,
+      "stats_at": 1796811808.869449,
       "tt_views": 0
     },
     {
@@ -917,11 +921,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgHf6_Xjs7x/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7711648326164155687",
       "stats": {
-        "views": 390,
+        "views": 393,
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796764590.458362,
+      "stats_at": 1796811808.8694503,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1014,7 +1018,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.4583633,
+      "stats_at": 1796811808.8694518,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1116,7 +1120,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796764590.4583647,
+      "stats_at": 1796811808.8694527,
       "ig_views": 146,
       "tt_views": 359
     },
@@ -1211,7 +1215,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796764590.4583662,
+      "stats_at": 1796811808.869454,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1331,7 +1335,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796764590.458368,
+      "stats_at": 1796811808.869455,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1430,7 +1434,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796764590.4583695,
+      "stats_at": 1796811808.8694565,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1535,7 +1539,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.458371,
+      "stats_at": 1796811808.869458,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1639,7 +1643,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796764590.4583719,
+      "stats_at": 1796811808.869459,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1736,7 +1740,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796764590.458373,
+      "stats_at": 1796811808.8694599,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1834,7 +1838,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796764590.4583747,
+      "stats_at": 1796811808.8694613,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1936,7 +1940,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796764590.458376,
+      "stats_at": 1796811808.8694627,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2034,7 +2038,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796764590.4583771,
+      "stats_at": 1796811808.8694646,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2132,7 +2136,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796764590.4583788,
+      "stats_at": 1796811808.8694658,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2230,11 +2234,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 537,
+        "views": 542,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796764590.4583797,
+      "stats_at": 1796811808.8694668,
       "ig_views": 150,
       "tt_views": 98
     },
@@ -2326,11 +2330,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQWaL3sCuz/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712923961952062759",
       "stats": {
-        "views": 394,
+        "views": 392,
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796764590.458381,
+      "stats_at": 1796811808.869468,
       "ig_views": 142,
       "tt_views": 82
     },
@@ -2429,7 +2433,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796764590.4583821,
+      "stats_at": 1796811808.8694692,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2528,7 +2532,7 @@
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796764590.458383,
+      "stats_at": 1796811808.8694704,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2627,7 +2631,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796764590.458384,
+      "stats_at": 1796811808.8694718,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2725,7 +2729,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796764590.4583855,
+      "stats_at": 1796811808.869473,
       "ig_views": 133,
       "tt_views": 143
     },
@@ -2823,11 +2827,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgVEt2GoOwJ/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7713604683595517223",
       "stats": {
-        "views": 552,
+        "views": 555,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796764590.4583867,
+      "stats_at": 1796811808.8694744,
       "ig_views": 172,
       "tt_views": 194
     },
@@ -2925,7 +2929,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.4583886,
+      "stats_at": 1796811808.8694756,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3021,7 +3025,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.45839,
+      "stats_at": 1796811808.8694773,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3118,7 +3122,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796764590.458392,
+      "stats_at": 1796811808.869479,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3456,7 +3460,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796764590.4583933,
+      "stats_at": 1796811808.8694806,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3637,7 +3641,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796764590.4583945,
+      "stats_at": 1796811808.8694825,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3729,11 +3733,11 @@
       "posted_at": 1796239682.5143306,
       "posted_day": "2026-12-02",
       "stats": {
-        "views": 681,
+        "views": 684,
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796764590.4583962,
+      "stats_at": 1796811808.8694837,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3828,13 +3832,13 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 538,
+        "views": 539,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796764590.4583974,
+      "stats_at": 1796811808.869485,
       "ig_views": 148,
-      "tt_views": 321
+      "tt_views": 326
     },
     {
       "id": "20261203-120140-star-wars-starfighter-ryan-gos",
@@ -3931,7 +3935,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.4583988,
+      "stats_at": 1796811808.869486,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4034,11 +4038,11 @@
       "posted_at": 1796326200.6477861,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 129,
+        "views": 130,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796764590.4584,
+      "stats_at": 1796811808.8694868,
       "ig_views": 110,
       "tt_views": 1
     },
@@ -4131,11 +4135,11 @@
       "posted_at": 1796377498.1986754,
       "posted_day": "2026-12-04",
       "stats": {
-        "views": 1054,
+        "views": 1053,
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796764590.4584012,
+      "stats_at": 1796811808.8694878,
       "ig_views": 160,
       "tt_views": 2
     },
@@ -4231,7 +4235,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.4584026,
+      "stats_at": 1796811808.8694887,
       "ig_views": 2,
       "tt_views": 1
     },
@@ -4323,9 +4327,9 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796764590.4584038,
+      "stats_at": 1796811808.8694897,
       "ig_views": 107,
-      "tt_views": 291
+      "tt_views": 292
     },
     {
       "id": "20261204-192139-netflix-the-one-piece-remake-t",
@@ -4416,7 +4420,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1796764590.458405,
+      "stats_at": 1796811808.8694909,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4507,11 +4511,11 @@
       "posted_at": 1796462629.6905503,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1013,
+        "views": 1015,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796764590.4584067,
+      "stats_at": 1796811808.869492,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -4603,11 +4607,11 @@
       "posted_at": 1796473229.3332884,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1030,
+        "views": 1032,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796764590.4584079,
+      "stats_at": 1796811808.8694932,
       "ig_views": 122,
       "tt_views": 255
     },
@@ -4702,11 +4706,11 @@
       "posted_at": 1796483899.9941795,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1003,
+        "views": 1007,
         "likes": 18,
         "comments": 1
       },
-      "stats_at": 1796764590.4584093,
+      "stats_at": 1796811808.8694947,
       "ig_views": 151,
       "tt_views": 0
     },
@@ -4799,11 +4803,11 @@
       "posted_at": 1796494396.9790015,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 1312,
+        "views": 1310,
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796764590.4584105,
+      "stats_at": 1796811808.8694956,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4899,7 +4903,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796764590.4584117,
+      "stats_at": 1796811808.8694968,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4997,9 +5001,9 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796764590.4584131,
+      "stats_at": 1796811808.8694983,
       "ig_views": 78,
-      "tt_views": 290
+      "tt_views": 292
     },
     {
       "id": "20261206-101903-millennials-outpace-gen-x-weal",
@@ -5090,7 +5094,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796764590.458414,
+      "stats_at": 1796811808.8694997,
       "ig_views": 14,
       "tt_views": 253
     },
@@ -5191,7 +5195,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796764590.458415,
+      "stats_at": 1796811808.8695009,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5289,11 +5293,11 @@
       "posted_at": 1796580802.88098,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 1001,
+        "views": 1003,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796764590.4584162,
+      "stats_at": 1796811808.8695025,
       "ig_views": 116,
       "tt_views": 280
     },
@@ -5387,7 +5391,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796764590.4584174,
+      "stats_at": 1796811808.8695035,
       "ig_views": 27,
       "tt_views": 0
     },
@@ -5483,11 +5487,11 @@
       "posted_at": 1796637391.4047396,
       "posted_day": "2026-12-07",
       "stats": {
-        "views": 375,
+        "views": 377,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.4584184,
+      "stats_at": 1796811808.8695047,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5575,11 +5579,11 @@
       "posted_at": 1796646830.6332145,
       "posted_day": "2026-12-07",
       "stats": {
-        "views": 141,
+        "views": 142,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796764590.4584198,
+      "stats_at": 1796811808.8695061,
       "ig_views": 42,
       "tt_views": 0
     },
@@ -5666,13 +5670,13 @@
       "posted_at": 1796668760.8178737,
       "posted_day": "2026-12-07",
       "stats": {
-        "views": 495,
+        "views": 620,
         "likes": 2,
         "comments": 3
       },
-      "stats_at": 1796764590.458421,
+      "stats_at": 1796811808.8695073,
       "ig_views": 10,
-      "tt_views": 138
+      "tt_views": 277
     },
     {
       "id": "20261207-193413-roblox-dw-city-hero",
@@ -5760,11 +5764,11 @@
       "posted_at": 1796679061.4269238,
       "posted_day": "2026-12-07",
       "stats": {
-        "views": 180,
+        "views": 184,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.458422,
+      "stats_at": 1796811808.8695085,
       "ig_views": 64,
       "tt_views": 0
     },
@@ -5858,13 +5862,13 @@
       "posted_at": 1796723315.2096424,
       "posted_day": "2026-12-08",
       "stats": {
-        "views": 310,
+        "views": 314,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796764590.4584234,
+      "stats_at": 1796811808.86951,
       "ig_views": 110,
-      "tt_views": 0
+      "tt_views": 284
     },
     {
       "id": "20261208-104156-flamefrags-minecraft-mafia-tom",
@@ -5952,11 +5956,11 @@
       "posted_at": 1796733309.8954015,
       "posted_day": "2026-12-08",
       "stats": {
-        "views": 39,
-        "likes": 0,
+        "views": 61,
+        "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796764590.4584243,
+      "stats_at": 1796811808.8695111,
       "ig_views": 33,
       "tt_views": 0
     },
@@ -6047,11 +6051,11 @@
       "posted_at": 1796754723.7398918,
       "posted_day": "2026-12-08",
       "stats": {
-        "views": 2,
+        "views": 33,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796764590.4584258,
+      "stats_at": 1796811808.869512,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -6147,7 +6151,15 @@
       "instagram_url": "https://www.instagram.com/reel/Dgs9GcBhGn3/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7717046225966583079",
       "posted_at": 1796764895.6998336,
-      "posted_day": "2026-12-08"
+      "posted_day": "2026-12-08",
+      "stats": {
+        "views": 138,
+        "likes": 3,
+        "comments": 2
+      },
+      "stats_at": 1796811808.869514,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261208-221632-mtg-star-wars-crossover-announ",
@@ -6155,7 +6167,7 @@
       "niche": "gaming",
       "seconds": 23,
       "file": "clipping/trends/videos/20261208-221632-mtg-star-wars-crossover-announ/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796764757.796638,
       "script": {
         "title": "Magic The Gathering Star Wars Crossover Is Officially Happening",
@@ -6230,95 +6242,181 @@
       "woop_media": {
         "198156386503229440": "203983937221951488"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/203983937221951488/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/203983937221951488/original",
+      "url": "https://youtube.com/shorts/wiUo-sTLSlw",
+      "woop_posts": {
+        "instagram": "204181596285173760",
+        "tiktok": "204181809775247360"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DguW91SsEK1/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7717248602111839521",
+      "posted_at": 1796812018.0081568,
+      "posted_day": "2026-12-09"
+    },
+    {
+      "id": "20261209-111850-roblox-sam-raimi-99-nights-mov",
+      "topic": "Sam Raimi Producing Live-Action Movie of Roblox Game '99 Nights in the Forest'",
+      "niche": "roblox",
+      "seconds": 14,
+      "file": "clipping/trends/videos/20261209-111850-roblox-sam-raimi-99-nights-mov/short.mp4",
+      "status": "ready",
+      "made_at": 1796811805.5239177,
+      "script": {
+        "title": "Roblox Horror Game Is Becoming a Real Movie",
+        "hook_text": "Roblox Horror Gets Movie Adaptation",
+        "narration": "A Hollywood horror legend is making a Roblox movie. Sam Raimi is officially producing a live-action film based on 99 Nights in the Forest. That means cinema audiences get to watch a terrifying two-legged deer on the big screen.",
+        "image_queries": [
+          "movie camera film set",
+          "dark spooky forest night",
+          "deer silhouette dark woods",
+          "movie theater audience surprised",
+          "gaming setup dark room"
+        ],
+        "description": "Roblox horror game 99 Nights in the Forest is being adapted into a live-action movie by legendary producer Sam Raimi. The viral experience features a terrifying two-legged deer creature coming to cinema screens.",
+        "keywords": [
+          "Roblox movie",
+          "Roblox 99 Nights in the Forest movie",
+          "Sam Raimi Roblox horror movie",
+          "Roblox game live action movie",
+          "99 Nights in the Forest film adaptation"
+        ],
+        "tags": [
+          "Roblox movie",
+          "99 Nights in the Forest",
+          "Sam Raimi",
+          "Roblox horror",
+          "Roblox live action",
+          "Roblox news",
+          "gaming news",
+          "horror movie",
+          "Roblox deer game",
+          "Roblox trends"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#gaming",
+          "#funny"
+        ],
+        "ig_keywords": [
+          "Roblox movie",
+          "99 Nights in the Forest",
+          "Sam Raimi Roblox",
+          "Roblox horror game"
+        ],
+        "ig_hashtags": [
+          "#robloxhorror",
+          "#99nightsintheforest",
+          "#robloxnews",
+          "#gaming",
+          "#funny"
+        ],
+        "tiktok_hashtags": [
+          "#gaming",
+          "#funny",
+          "#Video"
+        ],
+        "first_comment": "Would you pay to watch this Roblox movie in theaters?"
+      },
+      "credits": [
+        "Katie Gieratz, U.S. Air Force (Public domain) https://commons.wikimedia.org/wiki/File:Camera_set_-_Army_wives.JPG",
+        "Internet Archive Book Images (No restrictions) https://commons.wikimedia.org/wiki/File:Forest_leaves_(1903)_(14774042464).jpg"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmFPSHIwT3FVNHlWMkdkeGdrOE1waE5qOFFyOUJxcnk1ZGhVTVhpSm9DMGpZVW1BUkNielhoTDhDLWlZaWJHYkZNSjYyNVQ4Z0tjcGhpdTRSUVZwdlJCYzRHU0tLS19JNFNFZ1FRS3JObEl0eUFaQjlkczdiSWVyeG5XbGdBZTFXWmpSaTIwSW9KSU1veWxGbUxLUlJTd1BjaXRlMkNTMzJndmQwTDlWejVUeHp6YnJHVXNMcXRnWGQ5djRJSndV?oc=5"
+      ],
+      "woop_media": {
+        "198156386503229440": "204181268936523776"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/204181268936523776/original"
     }
   ],
-  "scanned_at": 1796754071.0289657,
+  "scanned_at": 1796811529.0037801,
   "channel_stats": {
-    "subscribers": 10,
-    "views": 37614,
-    "videos": 59,
-    "at": 1796764590.5731947
+    "subscribers": 11,
+    "views": 38194,
+    "videos": 60,
+    "at": 1796811808.9046686
   },
   "tiktok_tags": [
     "#lunchinmycity",
     "#spotifywrapped",
     "#vlogmas"
   ],
-  "tiktok_tags_at": 1796753993.504842,
+  "tiktok_tags_at": 1796811423.2776937,
   "tune": {
-    "at": 1796764591.156346,
+    "at": 1796811809.309216,
     "platforms": {
       "youtube": {
-        "avg": 710.4,
-        "posts": 52,
+        "avg": 696.0,
+        "posts": 54,
         "best": 7016
       },
       "instagram": {
-        "avg": 125.4,
-        "posts": 49,
+        "avg": 123.9,
+        "posts": 51,
         "best": 414
       },
       "tiktok": {
-        "avg": 78.7,
-        "posts": 50,
+        "avg": 84.0,
+        "posts": 52,
         "best": 359
       }
     },
-    "posts_measured": 52,
+    "posts_measured": 54,
     "changes": [],
     "status": "tuning",
     "by_length": {
-      "25": 1.16,
-      "22": 0.99,
+      "25": 1.19,
+      "22": 0.98,
       "30": 0.96
     },
     "by_niche": {
       "sports": 1.26,
-      "movies & tv": 0.96,
-      "gaming": 0.94,
-      "tech": 0.65,
-      "internet culture": 1.08,
-      "science": 2.02,
-      "roblox": 0.92,
-      "money & business": 0.46,
+      "movies & tv": 1.0,
+      "gaming": 0.97,
+      "tech": 0.62,
+      "internet culture": 1.05,
+      "science": 2.01,
+      "roblox": 0.86,
+      "money & business": 0.44,
       "entertainment": 0.12
     },
     "favour": [
       "science",
       "sports",
-      "internet culture"
+      "internet culture",
+      "movies & tv"
     ],
     "avoid": [
       "money & business"
     ],
     "trend": {
-      "recent": 0.87,
+      "recent": 0.88,
       "earlier": 1.09
     }
   },
   "health": {
     "youtube": {
-      "at": 1796764763.1205328,
+      "at": 1796811885.8550863,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796764763.1205356
+      "last_ok": 1796811885.8550887
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796764824.2813284,
+      "at": 1796811936.7502828,
       "ok": true,
-      "last_ok": 1796764824.2813294,
+      "last_ok": 1796811936.7502835,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796764895.6938035,
+      "at": 1796812018.0039284,
       "ok": true,
-      "last_ok": 1796764895.6938045,
+      "last_ok": 1796812018.0039291,
       "error": "",
       "fix": ""
     }
@@ -6339,53 +6437,53 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796764758.6806126,
+    "at": 1796811806.4969165,
     "did": []
   },
   "growth": {
-    "at": 1796162717.2793913,
+    "at": 1796811810.0211906,
     "report": {
       "youtube": {
-        "views_per_post": 822,
-        "posts": 18,
-        "last_week": 872,
-        "last_week_posts": 9,
-        "followers": 7
+        "views_per_post": 577,
+        "posts": 24,
+        "last_week": 756,
+        "last_week_posts": 21,
+        "followers": 11
       },
       "instagram": {
-        "views_per_post": 152,
-        "posts": 18,
-        "last_week": 151,
-        "last_week_posts": 6,
+        "views_per_post": 97,
+        "posts": 24,
+        "last_week": 147,
+        "last_week_posts": 21,
         "followers": 0,
         "week_change": 0
       },
       "tiktok": {
-        "views_per_post": 68,
-        "posts": 18,
-        "last_week": 99,
-        "last_week_posts": 7,
-        "followers": 0,
+        "views_per_post": 94,
+        "posts": 24,
+        "last_week": 67,
+        "last_week_posts": 21,
+        "followers": 1,
         "week_change": 0
       }
     },
-    "summary": "YouTube showed clear traction when pivoting to odd real-world science and high-hype gaming hooks under 25 seconds, driven by the meteorite video reaching 7,000+ views. Instagram and TikTok remain completely flatlined with zero follower conversions due to lack of distinct account identity and repetitive low-retention formats. Videos over 30 seconds and low-hype niches like tech mergers and routine sports news flopped across all platforms.",
+    "summary": "The curiosity-driven meteorite story exploded to 7,000 views on YouTube, proving that weird real-world discoveries vastly outperform generic industry news. Follower conversion is completely dead across all three platforms (0 new on IG, 1 on TikTok) because the content feels like disposable reposted trivia rather than a distinct series. TikTok is ghosting half your catalog with literal zero-view posts caused by redundant gaming topics and automated posting patterns.",
     "per_platform": {
-      "youtube": "Double down on 18-24 second scripts covering wild real-world science and major GTA 6 mysteries, cutting generic sports news entirely.",
-      "instagram": "Remove '#Shorts' from title uploads completely and use bold top-center hook captions to stop feed scrolling.",
-      "tiktok": "Increase visual pacing to a clip/text transition every 1.5 seconds to bypass the low-retention 0-view filter."
+      "youtube": "Kill routine entertainment news and focus solely on bizarre real-world discoveries and high-stakes mysteries, which drove over 70% of total channel traffic.",
+      "instagram": "Add a prominent 2-line curiosity question sticker/text overlay in the first frame to stop feed scrolling and drive profile visits.",
+      "tiktok": "Cut generic Roblox and GTA 6 news that get flagged as low-effort spam/zero views, and lean into internet mysteries and science anomalies that reach 250-320 views."
     },
     "rules": [
-      "Strictly cap video length between 18 and 24 seconds.",
-      "Limit topic selection to wild real-world events/science and high-hype gaming (GTA 6, Minecraft).",
-      "Hooks must frame a curiosity story (e.g., 'He thought it was X, but...') instead of delivering headline news.",
-      "Never include '#Shorts' in titles, descriptions, or on-screen script cues.",
-      "Start every script with the persistent top banner text 'TRENDPULSE EXPLAINS' and end with on-screen text 'Follow for daily trends explained'.",
-      "Include a visual or on-screen text change prompt every 1.5 to 2 seconds in the script."
+      "Lock video duration strictly between 18 and 22 seconds with brisk voiceover pacing.",
+      "Hook must follow an irony or mystery formula ('He thought it was X, but...') instead of stating what happened.",
+      "Restrict topics exclusively to bizarre real-world discoveries, viral internet mysteries, and crazy high-stakes events—zero trailer drops or corporate news.",
+      "Frame every video as part of a single franchise: prefix titles with 'TrendPulse Mystery:' and permanently purge '#Shorts'.",
+      "Display bold, high-contrast captions centered on-screen with visual cuts or text changes triggered every 1.5 seconds.",
+      "Standardize the final 2 seconds with the identical spoken and visual CTA: 'Follow TrendPulse for tomorrow's mystery.'"
     ],
     "owner_todo": [
-      "Update Instagram and TikTok bio descriptions to: 'Daily viral trends & mysteries explained in 20s. Follow for daily pulses.'",
-      "Ensure the automated Uploader strips '#Shorts' from post captions when syndicating to Instagram Reels and TikTok."
+      "Update bio on all three platforms to a unified value proposition: 'Daily mysteries & wild events explained in 20 seconds. New story every day.'",
+      "Open TikTok account analytics/status to check for unoriginal content flags causing the 0-view distribution blocks."
     ]
   },
   "growth_history": [
@@ -6444,69 +6542,97 @@
           "week_change": 0
         }
       }
+    },
+    {
+      "at": 1796811810.0211906,
+      "report": {
+        "youtube": {
+          "views_per_post": 577,
+          "posts": 24,
+          "last_week": 756,
+          "last_week_posts": 21,
+          "followers": 11
+        },
+        "instagram": {
+          "views_per_post": 97,
+          "posts": 24,
+          "last_week": 147,
+          "last_week_posts": 21,
+          "followers": 0,
+          "week_change": 0
+        },
+        "tiktok": {
+          "views_per_post": 94,
+          "posts": 24,
+          "last_week": 67,
+          "last_week_posts": 21,
+          "followers": 1,
+          "week_change": 0
+        }
+      }
     }
   ],
   "trend_tags": [
-    "#SonicMovie4",
-    "#minecraft",
-    "#flamefrags",
-    "#2027",
     "#marvel",
-    "#comics",
-    "#bestchristmassongs",
-    "#SpiderVerse",
-    "#ComingSoon",
-    "#DanStevens",
-    "#DelroyLindo",
-    "#Film",
-    "#GodzillaxKong2",
-    "#GodzillaxKong",
-    "#gta6",
     "#gaming",
-    "#Video",
-    "#markiplier",
-    "#backrooms",
-    "#playrooms",
-    "#schoolrooms",
-    "#poolrooms",
-    "#backroomsgame",
-    "#topchristmassong",
-    "#christmassongs",
-    "#topchristmassongsofalltime",
-    "#top100christmassongsofalltime",
-    "#bestchristmassongsofalltime",
-    "#flamefragsminecraft",
-    "#flameminecraft",
-    "#minecraftpvp",
-    "#dontoliver",
-    "#okIpullup",
-    "#afterparty",
-    "#DonToliverdonda",
-    "#cardigan",
-    "#cactusjack",
+    "#SonicMovie4",
+    "#GodzillaxKong",
+    "#funny",
     "#hbomax",
     "#hbo",
     "#hbooriginals",
     "#hbotrailer",
     "#newonhbo",
     "#hbomaxoriginals",
+    "#bestchristmassongs",
+    "#comics",
+    "#SpiderVerse",
+    "#minecraft",
+    "#Video",
+    "#BUNGULATE",
+    "#MachineGunKelly",
+    "#MGK",
+    "#DoeBoy",
+    "#DoeBoyFBG",
+    "#06Cleveland",
+    "#06Clevelandmusicvideo",
+    "#topchristmassong",
+    "#christmassongs",
+    "#topchristmassongsofalltime",
+    "#top100christmassongsofalltime",
+    "#bestchristmassongsofalltime",
     "#marvelrivals",
+    "#season11",
+    "#dracula",
+    "#pvp",
+    "#heroes",
+    "#dontoliver",
+    "#okIpullup",
+    "#afterparty",
+    "#DonToliverdonda",
+    "#cardigan",
+    "#cactusjack",
+    "#newrockstars",
+    "#newrockstarsyoutube",
+    "#youtubenewrockstars",
+    "#gothamchess",
+    "#gothamchesslondon",
+    "#gothamchesscarokann",
+    "#gothamchessopenings",
+    "#gothamchessvienna",
+    "#worldchesschampionship",
     "#FullyChop",
-    "#roadhouse2officialteaser",
-    "#roadhouse2teaser",
-    "#roadhouse2026",
-    "#officialteaser",
-    "#teaser2026",
-    "#roadhouse2primevideo",
+    "#Olamide",
+    "#FOLA",
     "#Cash",
     "#Minecraft",
-    "#gta5",
+    "#flamefrags",
     "#easportsfc26",
-    "#Khesari",
     "#Ashish",
     "#Khushi",
     "#Magahi",
-    "#carrydepie"
+    "#Khesari",
+    "#comicverse"
   ],
-  "trend_tags_at": 1796753993.5132477
+  "trend_tags_at": 1796811423.2838728
 }
