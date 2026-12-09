@@ -4581,6 +4581,125 @@
     ]
    },
    "youtube_id": "CAKSugE1EVQ"
+  },
+  {
+   "id": "20261209-090822",
+   "status": "scheduled",
+   "made_at": 1796803702.331537,
+   "topic": "NORKA Roots Germany Recruitment",
+   "title": "0 Rupee Cost-il Germany! 🇩🇪 NORKA Triple Win Recruitment Malayalam #shorts",
+   "script": {
+    "topic": "NORKA Roots Germany Recruitment",
+    "title": "0 Rupee Cost-il Germany! 🇩🇪 NORKA Triple Win Recruitment Malayalam #shorts",
+    "desc": "Kerala Government-inte NORKA Roots vazhi free-aayi Germany-yil nursing job kittan ulla Triple Win programme details. Share with friends!",
+    "tags": [
+     "norka roots germany",
+     "germany nursing malayalam",
+     "kerala to germany",
+     "norka recruitment",
+     "free germany visa",
+     "germany malayalam"
+    ],
+    "broll": [
+     "Kerala Government NORKA office building",
+     "Nurse working in modern German hospital corridor",
+     "Airplane taking off against blue sky",
+     "Frankfurt main train station exterior"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "PAISA KODUKKANDE",
+         "size": 90
+        },
+        {
+         "t": "GERMANY-LEKKU!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ഒരു പൈസ ഏജന്റിന് കൊടുക്കാതെ ജർമ്മനിയിൽ പോകാൻ ഒരു വഴി അറിയാമോ?",
+      "cap": "Oru paisa agent-nu kodukkathe Germany-yil povan oru vazhi ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "NORKA ROOTS",
+         "size": 120
+        },
+        {
+         "t": "TRIPLE WIN PROGRAMME",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേരാണ് നോർക്ക റൂട്ട്സ് ട്രിപ്പിൾ വിൻ. കേരള സർക്കാരിന്റെ ഒഫീഷ്യൽ പദ്ധതിയാണ്.",
+      "cap": "Ithinte peru NORKA Roots Triple Win. Kerala govt-inte official scheme aanu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "FREE GERMAN CLASS",
+         "size": 100
+        },
+        {
+         "t": "+ AIR TICKET FREE!",
+         "size": 90
+        }
+       ]
+      },
+      "ml": "ഫ്രീയായി ജർമ്മൻ കോഴ്സ് പഠിപ്പിക്കും. എക്സാം ഫീസും ഫ്ലൈറ്റ് ടിക്കറ്റും വരെ ഫ്രീ!",
+      "cap": "Free-aayi German course padippikkum. Exam fee-yum flight ticket-um vare free!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "BSc / GNM NURSING",
+        "FREE LANGUAGE TRAI",
+        "ZERO AGENT COMMISS",
+        "DIRECT GERMAN HOSP"
+       ],
+       "line1": "ELIGIBILITY & BENEFITS",
+       "line1_y": 330,
+       "footer": "norkaroots.org site-il app"
+      },
+      "ml": "ബിഎസ്സി അല്ലെങ്കിൽ ജിഎൻഎം നഴ്സിങ് കഴിഞ്ഞവർക്ക് അപ്ലൈ ചെയ്യാം. ഏജന്റിന് പൈസ കൊടുക്കരുത്.",
+      "cap": "BSc allengil GNM Nursing kazhinjavarkku apply cheyyam. Agent-nu paisa kodukkaruthe."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Nurse ulla friend-nu ayach",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "ഈ ഇൻഫോ അറിയാത്ത ഒത്തിരി നേഴ്സ് ഫ്രണ്ട്സ് കാണും. ഇപ്പോൾ തന്നെ ഷെയർ ചെയ്യൂ!",
+      "cap": "Ee info ariyatha othiri nurse friends kaanum. Ippol thanne share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "I70_UuvQFqY"
   }
  ],
  "analysis": {
