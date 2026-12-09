@@ -4700,6 +4700,138 @@
     ]
    },
    "youtube_id": "I70_UuvQFqY"
+  },
+  {
+   "id": "20261209-122727",
+   "status": "scheduled",
+   "made_at": 1796815647.646857,
+   "topic": "Germany Visa Rejection Reasons",
+   "title": "Germany Visa Reject Aakumo? 😱 3 Big Mistakes To Avoid! | Visa Tips Malayalam #shorts",
+   "script": {
+    "topic": "Germany Visa Rejection Reasons",
+    "title": "Germany Visa Reject Aakumo? 😱 3 Big Mistakes To Avoid! | Visa Tips Malayalam #shorts",
+    "desc": "Germany visa apply cheyyumbol ee 3 mistakes varutharuthe! Save this video for your visa application.",
+    "tags": [
+     "germany visa malayalam",
+     "germany student visa",
+     "germany visa rejection",
+     "kerala to germany",
+     "germany Malayalam shorts",
+     "germany visa tips"
+    ],
+    "broll": [
+     "German embassy counter",
+     "passport with visa stamp",
+     "person typing on laptop with documents",
+     "Frankfurt airport arrival hall"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY VISA",
+         "size": 110
+        },
+        {
+         "t": "REJECT AAKUMO?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി വിസ റിജക്ട് ആകാതിരിക്കാൻ ഈ മൂന്ന് തെറ്റുകൾ വരുത്തരുത്!",
+      "cap": "Germany visa reject aakaathirikkan ee 3 thettukal varutharuthe!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "ANABIN PROOF",
+         "size": 130
+        },
+        {
+         "t": "Degree Recognition",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: അനാബിൻ പ്രൂഫ്. നിങ്ങളുടെ യൂണിവേഴ്സിറ്റിക്കും ഡിഗ്രിക്കും എച്ച് പ്ലസ് സ്റ്റാറ്റസ് വേണം.",
+      "cap": "Onnu: Anabin proof. Ningalude university-kkum degree-kkum H+ status venam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "BLOCKED ACCOUNT",
+         "size": 110
+        },
+        {
+         "t": "Exact Amount Venam!",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ബ്ലോക്ക്ഡ് അക്കൗണ്ട്. തുകയിൽ ഒരു യൂറോ കുറഞ്ഞാലും വിസ സീൻ ആകും!",
+      "cap": "Randu: Blocked account. Thukayil oru Euro kuranjalum visa scene aakum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "MOTIVATION LETTER",
+         "size": 96
+        },
+        {
+         "t": "Copy Paste Cheyyaruthe!",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ കാര്യം ഏറ്റവും ഇമ്പോർട്ടന്റ്: മോട്ടിവേഷൻ ലെറ്റർ ഒരിക്കലും ചാറ്റ് ജിപിടിയിൽ നിന്ന് കോപ്പി പേസ്റ്റ് ചെയ്യരുത്!",
+      "cap": "Avasanathe karyam ettavum important: Motivation letter ennum copy paste cheyyaruthe!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Visa apply cheyyumbol nokk",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "വിസ അപ്ലൈ ചെയ്യുമ്പോൾ എടുത്തു നോക്കാൻ ഇപ്പോൾ തന്നെ സേവ് ചെയ്തു വെച്ചോ!",
+      "cap": "Visa apply cheyyumbol eduthu nokkan ippol thanne save cheythu vecho!"
+     }
+    ]
+   },
+   "youtube_id": "Gx1NdlQeHaQ"
   }
  ],
  "analysis": {
