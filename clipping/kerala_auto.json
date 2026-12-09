@@ -4832,6 +4832,156 @@
     ]
    },
    "youtube_id": "Gx1NdlQeHaQ"
+  },
+  {
+   "id": "20261209-152936",
+   "status": "scheduled",
+   "made_at": 1796826576.705656,
+   "topic": "Sick Leave Rules and Full Salary in Germany",
+   "title": "Pani Vannaal Full Salary? 🤒 German Sick Leave Rules Malayalam #shorts",
+   "script": {
+    "topic": "Sick Leave Rules and Full Salary in Germany",
+    "title": "Pani Vannaal Full Salary? 🤒 German Sick Leave Rules Malayalam #shorts",
+    "desc": "Germany-yil pani vannaal 6 aazhcha vare 100% full salary kittum! Spoken guide on German sick leave rules (Krankmeldung) for Malayalis.",
+    "tags": [
+     "germany malayalam",
+     "sick leave germany",
+     "germany work culture",
+     "kerala to germany",
+     "jobs in germany",
+     "germany rules malayalam"
+    ],
+    "broll": [
+     "German doctor clinic interior",
+     "person resting warm tea at home",
+     "modern German office desk",
+     "smartphone electronic app notification"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "PANI PIDICHAAL",
+         "size": 100
+        },
+        {
+         "t": "FULL SALARY!",
+         "size": 140
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പനി പിടിച്ച് കിടന്നാൽ ഫുൾ സാലറി കിട്ടും, അറിയാമോ?",
+      "cap": "Germany-yil pani pidichu kidannaal full salary kittum, ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "3 SICK RULES",
+         "size": 110
+        },
+        {
+         "t": "KRITHYAMAAYI ARIYOO",
+         "size": 84
+        }
+       ]
+      },
+      "ml": "പക്ഷേ മൂന്ന് റൂളുകൾ അറിയണം. മൂന്നാമത്തെ പോയിന്റാണ് ഏറ്റവും ഇംപോർട്ടന്റ്!",
+      "cap": "Pakshe 3 rules ariyanam. Moonnamathe point aanu ettavum important!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "OFFICE-IL POKARUTHU",
+         "size": 84
+        },
+        {
+         "t": "Boss veettilekku vidum",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: അസുഖമാണെങ്കിൽ ഓഫീസിൽ പോകരുത്. ബോസ് തന്നെ തിരിച്ചു വിടും!",
+      "cap": "Onnu: Asukhamaanenkil office-il pokaruthu. Boss thanne thirichu vidum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "6 WEEKS",
+         "size": 130
+        },
+        {
+         "t": "100% full salary!",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ആറ് ആഴ്ച വരെ കമ്പനി നിങ്ങൾക്ക് ഫുൾ സാലറി തരും!",
+      "cap": "Randu: Aaru aazhcha vare company ningalkku full salary tharum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "ONLINE SICK NOTE",
+         "size": 96
+        },
+        {
+         "t": "Paper venda · eAU",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: ഡോക്ടർ തരുന്ന സിക്ക് നോട്ട് ഇപ്പോൾ ഓൺലൈനായി കമ്പനിയിൽ എത്തും.",
+      "cap": "Moonnu: Doctor tharunna sick note ippol online aayi company-il ethum."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി പ്ലാൻ ഉള്ള കൂട്ടുകാർക്ക് ഇത് ഇപ്പോൾ തന്നെ ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany plan ulla koottukaarkku ithu ippol thanne share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "rcHvaQt__GQ"
   }
  ],
  "analysis": {
