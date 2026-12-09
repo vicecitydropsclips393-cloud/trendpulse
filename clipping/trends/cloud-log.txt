@@ -236,3 +236,11 @@
 [2026-12-09 14:02:11] Instagram: https://www.instagram.com/reel/Dguo2qDBBSj/
 [2026-12-09 14:10:08] TikTok: https://www.tiktok.com/@trendpulse3767
 [2026-12-09 14:10:08] POSTED 20261209-111850-roblox-sam-raimi-99-nights-mov: https://youtube.com/shorts/2XQPtw3HB1k
+[2026-12-09 17:03:30] roblox trends: 29 items
+[2026-12-09 17:06:21] scan: 134 trend items -> 12 topics: Godzilla x Kong: Supernova Official Teaser Trailer Drops; HBO Max Releases Official Final Trailer for Harry Potter Reboot Series; Roblox Rolls Out AI Game-Creation Tool 'Build' in the US; Spaceballs 2: The New One Official Trailer Brings Back Dark Helmet; Tyson Fury and Anthony Joshua Face Off for All-British Heavyweight Clash; Fortnite Players Test New First-Person Gameplay Mode
+[2026-12-09 17:09:29] fact-check removed: ['Claim that 12 million people dialed the hotline (12.8 million views were on YouTube)', 'Claim that fans thought this was just another trailer', 'Claim that the hotline proves something huge is ending']
+[2026-12-09 17:10:53] made 20261209-170622-godzilla-x-kong-supernova-trai (25s): TrendPulse Mystery: Godzilla x Kong Supernova Trailer Hotline
+[2026-12-09 17:10:59] YouTube: https://youtube.com/shorts/ICTEgw9GCMo
+[2026-12-09 17:11:40] Instagram: https://www.instagram.com/reel/Dgu-lMtMjfm/
+[2026-12-09 17:12:41] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717337732300721441
+[2026-12-09 17:12:41] POSTED 20261209-135609-nasa-roman-telescope-first-ima: https://youtube.com/shorts/ICTEgw9GCMo
