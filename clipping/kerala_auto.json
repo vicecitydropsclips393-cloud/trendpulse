@@ -5406,6 +5406,130 @@
     ]
    },
    "youtube_id": "hkKWA6mIkIw"
+  },
+  {
+   "id": "20261210-122042",
+   "status": "scheduled",
+   "made_at": 1796901642.513443,
+   "topic": "Rent and WG rooms in Germany",
+   "title": "Room Kittan Ethra Masam Venam? Germany WG Room Reality #shorts",
+   "script": {
+    "topic": "Rent and WG rooms in Germany",
+    "title": "Room Kittan Ethra Masam Venam? Germany WG Room Reality #shorts",
+    "desc": "Germany-yil room kittan enthu cheyyanam? WG room hunting tips for Malayalis. Save cheyyu!\n#germany #malayalam #germanyjobs #keralatotgermany",
+    "tags": [
+     "Germany Malayalam",
+     "Kerala to Germany",
+     "WG Room Germany",
+     "Germany Rent",
+     "Study in Germany",
+     "Germany Accommodation",
+     "Malayalam Vlogs"
+    ],
+    "broll": [
+     "empty German apartment room interior",
+     "student searching laptop apartment WGed",
+     "city street Frankfurt buildings",
+     "happy student getting keys"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "ROOM KITTAN",
+         "size": 110
+        },
+        {
+         "t": "MONTHS VEDUM!",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ റൂം കിട്ടാൻ മാസങ്ങളോടോ? ആരും പറഞ്ഞില്ലേ?",
+      "cap": "Germany-yil room kittan months vedum! Aarum paranjille?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "WG CULTURE",
+         "size": 120
+        },
+        {
+         "t": "Shared flat life",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "മിക്കവരും ഡബ്ല്യു ജി അഥവാ ഷെയേർഡ് ഫ്ലാറ്റിലാണ് താമസിക്കുന്നത്.",
+      "cap": "Mikkavarum WG athava shared flat-il aanu thamasikkunnathu."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "WG-GESUCHT",
+        "IMMOBILIENSCOUT",
+        "EBAY KLEINANZEIGEN"
+       ],
+       "line1": "3 BEST WEBSITES",
+       "line1_y": 330,
+       "footer": "Scam-il sookshikkuka"
+      },
+      "ml": "ഡബ്ല്യുജി ഗെസൂക്ത്, ഇമ്മോബിലിയൻ, ഇബേ. ഫേക്ക് അഡ്വെർടൈസ്മെന്റ് സൂക്ഷിക്കുക.",
+      "cap": "WG-Gesucht, Immoscout24, eBay. Fake ads-il sookshikkuka!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "AVASANATHE POINT",
+         "size": 90
+        },
+        {
+         "t": "Schufa score venam",
+         "size": 76
+        },
+        {
+         "t": "Credit history check",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഏറ്റവും പ്രധാനം, നിങ്ങളുടെ ശുഫ സ്കോർ ചോദിക്കും. ക്രെഡിറ്റ് ഹിസ്റ്ററി വേണം.",
+      "cap": "Ettavum important, ningalude Schufa score chodikkum."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി വരുന്ന ഫ്രണ്ടിന് ഷെയർ ചെയ്യൂ!",
+      "cap": "Ee video save cheyyu. Germany varunna friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "pGSIEfca5xU"
   }
  ],
  "analysis": {
