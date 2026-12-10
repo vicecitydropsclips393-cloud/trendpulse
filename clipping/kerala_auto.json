@@ -5653,6 +5653,138 @@
     ]
    },
    "youtube_id": "8Wu6ZfF_uYs"
+  },
+  {
+   "id": "20261210-174735",
+   "status": "scheduled",
+   "made_at": 1796921255.419955,
+   "topic": "Anmeldung and Bank Account First Week in Germany",
+   "title": "Anmeldung cheyythelle? Germany-yil first week ee 2 karyangal cheyyanam #shorts",
+   "script": {
+    "topic": "Anmeldung and Bank Account First Week in Germany",
+    "title": "Anmeldung cheyythelle? Germany-yil first week ee 2 karyangal cheyyanam #shorts",
+    "desc": "First week in Germany essentials: Anmeldung appointment and opening a German bank account. Step by step guide for Malayalis.\n#GermanyMalayalam #LifeInGermany",
+    "tags": [
+     "GermanyMalayalam",
+     "LifeInGermany",
+     "AnmeldungGermany",
+     "GermanBankAccount",
+     "MalayalisInGermany",
+     "GermanyVlog",
+     "StudyInGermany"
+    ],
+    "broll": [
+     "German town hall office",
+     "German bank interior",
+     "signing documents paperwork",
+     "walking in German city street"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "FIRST WEEK IN GERMANY",
+         "size": 84
+        },
+        {
+         "t": "EE 2 KARYANGAL",
+         "size": 110
+        },
+        {
+         "t": "FASTER CHEYYU!",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ എത്തിയാൽ ആദ്യത്തെ ആഴ്ച തന്നെ ഈ രണ്ട് കാര്യങ്ങൾ ചെയ്യണം.",
+      "cap": "Germany-yil ethyal aadyathe aazhcha thanne ee 2 karyangal cheyyanam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "ANMELDUNG",
+         "size": 130
+        },
+        {
+         "t": "Address registration",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: അൻമെൽഡുങ്. അതായത് അഡ്രസ് രജിസ്ട്രേഷൻ. സിറ്റി ഹാഫിൽ പോണം.",
+      "cap": "Onnu: Anmeldung. Address registration city hall-il cheyyanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "BANK ACCOUNT",
+         "size": 120
+        },
+        {
+         "t": "Salary & rent-inu venam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ജർമ്മൻ ബാങ്ക് അക്കൗണ്ട്. സാലറിയും വാടകയും കൊടുക്കാൻ ഇത് മസ്റ്റ് ആണ്.",
+      "cap": "Randu: German bank account. Salary and rent-inu ithu must aanu."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "PASSPORT",
+        "VISA",
+        "RENT CONTRACT",
+        "WOHNGEBERBESTÄTIGU"
+       ],
+       "line1": "NEEDED DOCUMENTS",
+       "line1_y": 330,
+       "footer": "Avasanathe point aanu etta"
+      },
+      "ml": "പാസ്പോർട്ട്, വിസ, റെന്റ് കോൺട്രാക്ട്, പിന്നെ ലാൻഡ്‌ലോർഡ് തരുന്ന പേപ്പർ. ഇത് മസ്റ്റ്!",
+      "cap": "Passport, visa, rent contract, landlord paper. Ellam handy veykku!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി പോകുന്ന നിങ്ങളുടെ ഫ്രണ്ടിന് ഷെയർ ചെയ്യൂ.",
+      "cap": "Ee video save cheyyu. Germany plan ulla friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "0SQnowhdcj8"
   }
  ],
  "analysis": {
