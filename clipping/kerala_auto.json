@@ -5530,6 +5530,129 @@
     ]
    },
    "youtube_id": "pGSIEfca5xU"
+  },
+  {
+   "id": "20261210-153646",
+   "status": "scheduled",
+   "made_at": 1796913406.520458,
+   "topic": "Anabin university and degree recognition in Germany",
+   "title": "Degree check cheyyathe Germany-yil pokalle! 🛑 Anabin Database #shorts",
+   "script": {
+    "topic": "Anabin university and degree recognition in Germany",
+    "title": "Degree check cheyyathe Germany-yil pokalle! 🛑 Anabin Database #shorts",
+    "desc": "Check if your Indian degree is recognized in Germany using the Anabin database before applying for jobs or visas. Essential step for Malayalis.",
+    "tags": [
+     "Anabin Germany",
+     "Degree Recognition India",
+     "Germany Visa Malayalam",
+     "Kerala to Germany",
+     "Study in Germany",
+     "Work in Germany"
+    ],
+    "broll": [
+     "person using laptop checking university database",
+     "graduation certificate close up",
+     "modern german university building",
+     "happy malayali student in europe"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "DEGREE REJECTED?",
+         "size": 92
+        },
+        {
+         "t": "CHECK ANABIN!",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ഡിഗ്രി റിജക്റ്റ് ആകാൻ കാരണം അറിയാമോ? അനബിൻ ചെക്ക് ചെയ്തില്ലെങ്കിൽ തീർന്നു!",
+      "cap": "Degree reject aakan kaaranam ariyamo? Anabin check cheythillenkil theernu!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "lines": [
+        {
+         "t": "ANABIN DATABASE",
+         "size": 110
+        },
+        {
+         "t": "Official German Portal",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേര് അനബിൻ ഡാറ്റാബേസ്. ജർമ്മൻ ഗവൺമെന്റിന്റെ ഒഫീഷ്യൽ വെബ്സൈറ്റ്.",
+      "cap": "Ithinte peru Anabin Database. German government-ude official website."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "UNIVERSITY SEARCH",
+        "DEGREE CHECK",
+        "H+ STATUS"
+       ],
+       "line1": "3 STEPS",
+       "line1_y": 330,
+       "footer": "H+ venam!"
+      },
+      "ml": "യൂണിവേഴ്സിറ്റി സെർച്ച് ചെയ്യുക, ഡിഗ്രി നോക്കുക. എച്ച് പ്ലസ് സ്റ്റാറ്റസ് ഉണ്ടോ എന്ന് നോക്കണം.",
+      "cap": "University search cheyyuka, degree nokka. H+ status undo ennu nokkanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "H-MINUS ENNAL",
+         "size": 86
+        },
+        {
+         "t": "BIG PROBLEM!",
+         "size": 110
+        },
+        {
+         "t": "Avasanathe point important",
+         "size": 50
+        }
+       ]
+      },
+      "ml": "സ്റ്റാറ്റസ് എച്ച് മൈനസ് ആണെങ്കിൽ വിസ കിട്ടാൻ വലിയ പാടാണ്. അവധാനത്തെ പോയിന്റ് ആണ് ഇത്.",
+      "cap": "Status H-minus aanillenkil visa kittan valiya paadanu. Ee point marakkalle."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Friend-nu anuppu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ വീഡിയോ സേവ് ചെയ്യൂ. ജർമ്മനി പോകാൻ നിൽക്കുന്ന ഫ്രണ്ടിന് ഷെയർ ചെയ്യൂ.",
+      "cap": "Ee video save cheyyu. Germany pokan nilkkunna friend-nu share cheyyu."
+     }
+    ]
+   },
+   "youtube_id": "8Wu6ZfF_uYs"
   }
  ],
  "analysis": {
