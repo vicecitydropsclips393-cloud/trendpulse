@@ -5287,6 +5287,125 @@
     ]
    },
    "youtube_id": "HId5CMTkyH8"
+  },
+  {
+   "id": "20261210-091953",
+   "status": "scheduled",
+   "made_at": 1796890793.619894,
+   "topic": "Kindergeld Child Allowance in Germany",
+   "title": "Germany-yil Kuttikalkku Maasam Paisa! 👶 Kindergeld Rules Malayalam #shorts",
+   "script": {
+    "topic": "Kindergeld Child Allowance in Germany",
+    "title": "Germany-yil Kuttikalkku Maasam Paisa! 👶 Kindergeld Rules Malayalam #shorts",
+    "desc": "Did you know Germany gives child allowance every month for kids? Check out Kindergeld rules for Indian families in Germany. #germany #malayalam #kindergeld",
+    "tags": [
+     "Germany Malayalam",
+     "Kindergeld Germany",
+     "Kerala to Germany",
+     "Germany Family Visa",
+     "Life in Germany Malayalam",
+     "Germany Benefits",
+     "Study in Germany"
+    ],
+    "broll": [
+     "happy family walking in German park",
+     "mother and child in European city",
+     "euro bank notes cash hands",
+     "German government building office"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "KUTTIKAL UNDO?",
+         "size": 110
+        },
+        {
+         "t": "GERMANY PAISA THARUM!",
+         "size": 96
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ കുട്ടികൾ ഉള്ളവർക്ക് ഗവൺമെന്റ് മാസം പൈസ തരും എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil kuttikal ullavarkku government maasam paisa tharum ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "KINDERGELD",
+         "size": 130
+        },
+        {
+         "t": "Child Benefit Allowance",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേരാണ് കിൻഡർഗെൽഡ്! ഗവൺമെന്റ് തരുന്ന ഒഫീഷ്യൽ ചൈൽഡ് അലവൻസ്.",
+      "cap": "Ithinte peraanu Kindergeld! Government tharunna official child allowance."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "250 EURO / MONTH",
+         "size": 104
+        },
+        {
+         "t": "Oru kuttikku ₹22,000!",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഒരു കുട്ടിക്ക് മാസം ഇരുനൂറ്റമ്പത് യൂറോ കിട്ടും! അതായത് ഇരുപത്തിരണ്ടായിരത്തിലധികം രൂപ!",
+      "cap": "Oru kuttikku maasam 250 Euro kittum! Athayathu 22,000-thil adhikam roopa!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "WORK VISA",
+        "BLUE CARD",
+        "PR HOLDERS"
+       ],
+       "line1": "ARKKOKKE KITTUM?",
+       "line1_y": 330,
+       "footer": "Familymayi thamasikkumbol "
+      },
+      "ml": "വർക്ക് വിസയിലോ ബ്ലൂ കാർഡിലോ ഉള്ള മലയാളി കുടുംബങ്ങൾക്കും ഇത് ക്ലെയിം ചെയ്യാം.",
+      "cap": "Work visa-yilo Blue Card-ilo ulla Malayali families-num ithu claim cheyyam."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Family ulla friend-nu ayya",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി പ്ലാൻ ചെയ്യുന്ന ഫാമിലി ഉള്ള ഫ്രണ്ട്സിന് ഈ വീഡിയോ ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany plan cheyyunna family ulla friends-nu ee video share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "hkKWA6mIkIw"
   }
  ],
  "analysis": {
