@@ -5910,6 +5910,131 @@
     ]
    },
    "youtube_id": "lFmejDPvgUo"
+  },
+  {
+   "id": "20261211-090734",
+   "status": "scheduled",
+   "made_at": 1796976454.26097,
+   "topic": "Germany Radio Tax Rundfunkbeitrag GEZ explained",
+   "title": "TV Kandillelum ₹1,600 Maasam Kodukkanam?! 📺 Germany Radio Tax #shorts",
+   "script": {
+    "topic": "Germany Radio Tax Rundfunkbeitrag GEZ explained",
+    "title": "TV Kandillelum ₹1,600 Maasam Kodukkanam?! 📺 Germany Radio Tax #shorts",
+    "desc": "Germany Rundfunkbeitrag explained in Malayalam. How the 18.36 euro TV and radio tax works and how WG students can save money.",
+    "tags": [
+     "germany malayalam",
+     "rundfunkbeitrag",
+     "life in germany",
+     "study in germany malayalam",
+     "kerala to germany",
+     "germany tips"
+    ],
+    "broll": [
+     "German apartment mailbox letters",
+     "Living room TV in Germany",
+     "Students hanging out in German WG kitchen",
+     "Checking letter envelope at home"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "TV KANDILLELUM",
+         "size": 100
+        },
+        {
+         "t": "PAISA KODUKKANAM?!",
+         "size": 110
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ടിവി കണ്ടില്ലെങ്കിലും മാസം ₹1,600 കൊടുക്കണോ? സത്യമാണ്!",
+      "cap": "Germany-yil TV kandillelum maasam 1,600 roopa kodukkano? Sathyam aanu!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "RUNDFUNKBEITRAG",
+         "size": 100
+        },
+        {
+         "t": "Germany Radio Tax",
+         "size": 75
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേര് Rundfunkbeitrag. ജർമ്മനിയിലെ ഒഫീഷ്യൽ റേഡിയോ ടാക്സ് ആണിത്.",
+      "cap": "Ithinte peru Rundfunkbeitrag. Germany-le official radio tax aanu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "€18.36 / MONTH",
+         "size": 120
+        },
+        {
+         "t": "Oru veettil ninnu compulso",
+         "size": 65
+        }
+       ]
+      },
+      "ml": "റൂമിൽ ടിവി ഇല്ലെങ്കിലും ഓരോ വീടിനും മാസം 18.36 യൂറോ അടയ്ക്കണം!",
+      "cap": "Room-il TV illenkilum oro veettinum maasam 18.36 euro adakkanam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "WG ROOM TRICK",
+         "size": 110
+        },
+        {
+         "t": "ORAL ADACHAL MATHI!",
+         "size": 95
+        },
+        {
+         "t": "Bakkullavarkku free",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "പക്ഷേ WG റൂമിൽ ഒരാൾ അടച്ചാൽ ബാക്കിയുള്ളവർക്ക് ഫ്രീ ആയി കണക്ട് ചെയ്യാം!",
+      "cap": "Pakshe WG room-il oral adachal baakkiyullavarkku free aayi connect cheyyam!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ലെറ്റർ വരുമ്പോൾ ടെൻഷൻ ആവാതിരിക്കാൻ Germany പ്ലാൻ ഉള്ള ഫ്രണ്ടിന് ഷെയർ ചെയ്യൂ!",
+      "cap": "Letter varumbol tension aavaathirikkaan Germany plan ulla friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "HR-0uWzwjXY"
   }
  ],
  "analysis": {
