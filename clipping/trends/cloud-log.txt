@@ -1,9 +1,3 @@
-[2026-12-01 23:15:38] fact-check returned too little text - topic skipped as too thin
-[2026-12-01 23:15:38] make FAILED for 'Star Wars: Starfighter Trailer Drops With Ryan Gosling': not enough verified facts for this topic
-[2026-12-01 23:17:58] fact-check removed: ['Claim that someone thought one simple jump would conquer the mountain', 'Claim of spending twenty painful minutes scaling blocks', 'Claim that an avatar tripped at ninety-nine percent']
-[2026-12-01 23:20:19] made 20261201-231539-roblox-climb-mountain-obby (34s): Roblox Mountain Climb Fails Are Taking Over YouTube
-[2026-12-01 23:20:21] preview upload failed 20261201-231539-roblox-climb-mountain-obby: [Errno 2] No such file or directory: '/home/runner/work/trendpulse/trendpulse/clipping/clips/../trends/videos/20261201-231539-roblox-climb-mountain-ob
-[2026-12-01 23:43:39] fact-check removed: ['Claim that fans thought Henry Cavill was done with sci-fi', 'Claim that Cavill is officially commanding another colossal sci-fi franchise']
 [2026-12-01 23:49:49] made 20261201-234238-voltron-live-action-trailer (78s): Henry Cavill Voltron trailer reveals unexpected sci-fi role
 [2026-12-01 23:53:17] skipped 20261201-234238-voltron-live-action-trailer (from the app)
 [2026-12-02 00:08:25] fact-check returned too little text - topic skipped as too thin
@@ -295,3 +289,12 @@
 [2026-12-11 13:56:52] Instagram: https://www.instagram.com/reel/Dgzx4sPq_Gw/
 [2026-12-11 13:57:53] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718029720067018023
 [2026-12-11 13:57:53] POSTED 20261211-110903-sonic-the-hedgehog-4-movie-202: https://youtube.com/shorts/aB9OBB4Bo_k
+[2026-12-11 16:56:27] roblox trends: 24 items
+[2026-12-11 17:00:21] scan: 132 trend items -> 12 topics: Avengers: Doomsday Teased to Feature Wolverine and Spider-Man; GTA 6 Official Soundtrack Album Drops Tracks by Fuerza Regida and Morgan Wallen; Injustice 3 Officially Revealed Featuring Batman vs Superman Chaos; NBA Arena Introduces Touch-Based Haptic Tech for Visually Impaired Fans; Live-Action How to Train Your Dragon 2 Announced for Summer 2027; Game of Thrones Prequel 'Knight of the Seven Kingdoms' Drops Season 2 Teaser
+[2026-12-11 17:02:06] fact-check removed: ["Director Joe Russo and Winston Duke just heavily teased Hugh Jackman's Wolverine appearing alongside Tom Holland's Spider-Man in Avengers Doomsday"]
+[2026-12-11 17:03:16] made 20261211-170022-avengers-doomsday-wolverine-sp (22s): TrendPulse Mystery: Spider-Man and Wolverine in Avengers Doomsday
+[2026-12-11 17:03:18] preview upload failed 20261211-170022-avengers-doomsday-wolverine-sp: WoopSocial upload part 1 failed: 503
+[2026-12-11 17:03:20] YouTube: https://youtube.com/shorts/SD9Uez4HIkM
+[2026-12-11 17:04:01] Instagram: https://www.instagram.com/reel/Dg0HSlVMeik/
+[2026-12-11 17:15:20] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718080612988407079
+[2026-12-11 17:15:20] POSTED 20261211-135104-roblox-peppas-house-anomaly-ga: https://youtube.com/shorts/SD9Uez4HIkM
