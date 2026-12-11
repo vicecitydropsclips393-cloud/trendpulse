@@ -5785,85 +5785,210 @@
     ]
    },
    "youtube_id": "0SQnowhdcj8"
+  },
+  {
+   "id": "20261211-065256",
+   "status": "scheduled",
+   "made_at": 1796968376.512836,
+   "topic": "Werkstudent jobs for students in Germany",
+   "title": "Maasam 1 Lakh+ Salary! 🎓 Werkstudent Jobs in Germany #shorts",
+   "script": {
+    "topic": "Werkstudent jobs for students in Germany",
+    "title": "Maasam 1 Lakh+ Salary! 🎓 Werkstudent Jobs in Germany #shorts",
+    "desc": "Werkstudent job rules for students in Germany. 20 hours rule and pay explained in Malayalam. #germany #studyingermany",
+    "tags": [
+     "germany student job",
+     "werkstudent germany malayalam",
+     "study in germany malayalam",
+     "part time job germany",
+     "kerala to germany"
+    ],
+    "broll": [
+     "German university campus students",
+     "student working on laptop in modern office",
+     "euro bank notes money",
+     "students walking in Munich city"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY-YIL PADIKKUMBOL",
+         "size": 84
+        },
+        {
+         "t": "MAASAM 1 LAKH+ ?",
+         "size": 120
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കുമ്പോൾ തന്നെ മാസത്തിൽ ലക്ഷത്തിൽ കൂടുതൽ ഉണ്ടാക്കാം! അറിയാമോ?",
+      "cap": "Germany-yil padikkumbol thanne maasathil 1 lakh-inu mele undakkaam! Ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "WERKSTUDENT",
+         "size": 130
+        },
+        {
+         "t": "Working Student Job",
+         "size": 76
+        },
+        {
+         "t": "Max 20 Hours / Week",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഇതിന്റെ പേരാണ് വർക്ക്സ്റ്റുഡന്റ് ജോലി! ആഴ്ചയിൽ 20 മണിക്കൂർ വരെ വർക്ക് ചെയ്യാം.",
+      "cap": "Ithinte peru Werkstudent job! Week-il 20 hours vare work cheyyam."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "14 TO 20 EURO / HO",
+        "SAME FIELD EXPERIE",
+        "TAX SAVINGS BENEFI"
+       ],
+       "line1": "BENEFITS",
+       "line1_y": 330
+      },
+      "ml": "മണിക്കൂറിന് 14 മുതൽ 20 യൂറോ വരെ സാലറി കിട്ടും. നിങ്ങളുടെ ഫീൽഡിൽ എക്സ്പീരിയൻസും കിട്ടും!",
+      "cap": "Hour-nu 14 muthal 20 Euro vare salary kittum. Field experience-um kittum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "HOLIDAY TIME-IL",
+         "size": 88
+        },
+        {
+         "t": "FULL-TIME WORK!",
+         "size": 120
+        },
+        {
+         "t": "Avasanathe main point",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അവസാനത്തെ പോയിന്റാണ് ഏറ്റവും ഇമ്പോർട്ടന്റ്: വെക്കേഷൻ ടൈമിൽ ഫുൾടൈം വർക്ക് ചെയ്യാം!",
+      "cap": "Avasanathe point aanu ettavum important: Vacation time-il full-time work cheyyam!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Student friends-nu share c",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി പ്ലാൻ ചെയ്യുന്ന കൂട്ടുകാർക്കായി ഈ വീഡിയോ ഇപ്പോൾ തന്നെ സേവ് ചെയ്തു വെച്ചോളൂ!",
+      "cap": "Germany plan cheyyunna friends-nu vendi ee video ippol thanne save cheytho!"
+     }
+    ]
+   },
+   "youtube_id": "lFmejDPvgUo"
   }
  ],
  "analysis": {
-  "at": 1796882105.14047,
+  "at": 1796968380.146157,
   "top": [
-   {
-    "title": "ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!",
-    "channel": "Mathew Samuel official",
-    "views": 256882,
-    "id": "47vGG1MAqGQ",
-    "short": true
-   },
    {
     "title": "ഹിറ്റ്ലർ മടങ്ങി എത്തുന്നു, ജർമനിയിൽ ഭൂകമ്പം I Far-right politics strong in Germany",
     "channel": "Marunadan Malayali",
-    "views": 242987,
+    "views": 265092,
     "id": "IijHlogy9A8",
+    "short": true
+   },
+   {
+    "title": "ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!",
+    "channel": "Mathew Samuel official",
+    "views": 257188,
+    "id": "47vGG1MAqGQ",
     "short": true
    },
    {
     "title": "German Car's Reliable ആണോ.? #malayalam #german #japanese #cars #reliability #germancars #toyota #bmw",
     "channel": "DUDES WITH DREAM",
-    "views": 147991,
+    "views": 150786,
     "id": "C9YAJw11B20",
     "short": true
    },
    {
     "title": "ആദ്യമായിട്ടാണ് ഇങ്ങനെ വരുന്നത് | Kerala to Germany ￼Courier |#germany #germanymalayalam",
     "channel": "Cloudline Cargo & International Courier",
-    "views": 130122,
+    "views": 130172,
     "id": "zDfwKM3ohLQ",
     "short": true
    },
    {
     "title": "Nursing Ausbildung Germany Malayalam  Podcast LIVE Q&A",
     "channel": "Aans Arakkal",
-    "views": 99569,
+    "views": 99576,
     "id": "0EJQJq4huaM",
     "short": false
    },
    {
     "title": "Mutta Puffs🥚story #germany #cooking #muttapuffs#malayalam",
     "channel": "wayfarers2gether",
-    "views": 84507,
+    "views": 84509,
     "id": "_Cqr2pch5SQ",
     "short": true
    },
    {
     "title": "ഏജൻസിക്ക് പണം കൊടുക്കാതെ Germany-ലേക്ക് പോകാം! 🇩🇪 NORKA Free Recruitment",
     "channel": "CurlyDE",
-    "views": 53802,
+    "views": 54335,
     "id": "9SjO4lNcey4",
     "short": true
    },
    {
     "title": "ഒട്ടും ചിലവു ചെയ്യാതെ എങ്ങനെ Germany-ൽ പഠിക്കാം? ROSAMMA JOSE | DHANYA VARMA | STUDY ABROAD ",
     "channel": "I AM with Dhanya Varma",
-    "views": 51393,
+    "views": 52412,
     "id": "WKdFEICYu20",
     "short": true
    },
    {
     "title": "Daily vlog|യൂറോ കിട്ടിയിട്ടും ബുദ്ധിമുട്ടോ? Reality #germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 46076,
+    "views": 47089,
     "id": "DjX4jY-zrDo",
     "short": true
    },
    {
     "title": "ഒന്ന് കുളിപ്പിച്ചാലോ -6 ഡിഗ്രീ തണുപ്പിൽ | Car Wash in Germany | Life in Germany | Malayalam Vlog",
     "channel": "European Sanchari",
-    "views": 45508,
+    "views": 45633,
     "id": "gJc7uQA7UHo",
     "short": true
    },
    {
     "title": "ജർമനിയിൽ ജോലിക്ക് വരാൻ ശ്രമിക്കുന്നവരോട്!",
     "channel": "The Mallu Analyst",
-    "views": 40957,
+    "views": 41184,
     "id": "0-VUhFEP4RM",
     "short": true
    },
@@ -5875,94 +6000,94 @@
     "short": true
    },
    {
+    "title": "ജർമ്മനിയിലെ ക്രിസ്തുമസ് വിസ്മയം 🎄| German Christmas market | Malayalam | Frankfurt Rooftop Market",
+    "channel": "European Sanchari",
+    "views": 26795,
+    "id": "Wan2bUjEoWo",
+    "short": true
+   },
+   {
     "title": "ജർമ്മനി എല്ലാ ചെലവുകളും വഹിക്കും",
     "channel": "Victor George",
-    "views": 25181,
+    "views": 25183,
     "id": "BdfPJoaecQY",
     "short": true
    },
    {
-    "title": "ജർമ്മനിയിലെ ക്രിസ്തുമസ് വിസ്മയം 🎄| German Christmas market | Malayalam | Frankfurt Rooftop Market",
-    "channel": "European Sanchari",
-    "views": 24865,
-    "id": "Wan2bUjEoWo",
+    "title": "Daily vlog| ഒറ്റയ്ക്ക് ഇരുന്നിരുന്നു ഇപ്പോൾ ആൾക്കാരെ കണ്ടൂടാനായി🙂#germany #malayalam ",
+    "channel": "Sherin Robin",
+    "views": 23171,
+    "id": "BQVynLE6vGU",
     "short": true
    },
    {
     "title": "എന്തിനാ വിസ ജർമ്മനി പോകാൻ?? 😂😂😂 #animation #dubai #germany",
     "channel": "Ss Tales’s ",
-    "views": 22457,
+    "views": 22461,
     "id": "iUX9SeWLP3Q",
     "short": false
    },
    {
     "title": "Germany Ausbildung January Interview 🇩🇪 - Malayalam - Alphonsa Foreign Language Academy #shorts",
     "channel": "Alphonsa Foreign Language Academy",
-    "views": 20484,
+    "views": 20491,
     "id": "yZih9cRL8hQ",
     "short": false
    },
    {
-    "title": "Daily vlog| ഒറ്റയ്ക്ക് ഇരുന്നിരുന്നു ഇപ്പോൾ ആൾക്കാരെ കണ്ടൂടാനായി🙂#germany #malayalam ",
-    "channel": "Sherin Robin",
-    "views": 20243,
-    "id": "BQVynLE6vGU",
-    "short": true
-   },
-   {
     "title": "വിധിയുടെ നിക്കാഹ് |  ഫർഹയുടെ മനസ്സിലെ ആ ജർമ്മനി രഹസ്യം അറിഞ്ഞാൽ എന്ത് സംഭവിക്കും? 👀💔#shorts",
     "channel": "Nɪsʜɪ Vɪʙᴇs",
-    "views": 17847,
+    "views": 17922,
     "id": "Mb0uh8yAi8Q",
     "short": false
    },
    {
     "title": "ജർമ്മൻ ഓഫീസ് ക്രിസ്തുമസ് പാർട്ടി | German Office Christmas Party | Germany Daily Life | Malayalam",
     "channel": "European Sanchari",
-    "views": 16945,
+    "views": 17437,
     "id": "9K4hp5z5z5A",
     "short": true
    },
    {
     "title": "Daily vlog|ജർമൻയില്ലോട്ടു 🇩🇪വരുന്നത് worth ആണോ? #germany ",
     "channel": "Sherin Robin",
-    "views": 12433,
+    "views": 12474,
     "id": "JdOsVkS0AK4",
     "short": true
    },
    {
+    "title": "അയ്യോ Germany കാരൻ പോണ്ട..🤣😁🫣 #Instagram#Reel#Edit#Vibe#Funny#Malayalam#Trend#YT#Shorts",
+    "channel": "Just_Saniyyeh",
+    "views": 12384,
+    "id": "StEtmJFD-Hs",
+    "short": false
+   },
+   {
     "title": "ഇന്ത്യക്കാർ ജർമ്മനി വിട്ടുപോകുന്നുണ്ടോ? വ്യാജപ്രചാരണങ്ങളും യഥാർത്ഥ കണക്കുകളും! | Germany",
     "channel": "Pravasionline",
-    "views": 6694,
+    "views": 6702,
     "id": "mQkj5ywuShk",
     "short": true
    },
    {
     "title": "Daily vlog|ഞങ്ങൾ Perfect അല്ല 🙂പഠിച്ചു വരുന്നേ ഉള്ളു #germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 6384,
+    "views": 6432,
     "id": "f2FNYNdgHZ4",
-    "short": true
-   },
-   {
-    "title": "മലയാളികളുടെ പ്രതീക്ഷകൾ ജർമ്മനിയിൽ സഫലമാവുമോ? സത്യവും മിഥ്യയും! | Germany Today Special",
-    "channel": "Pravasionline",
-    "views": 6151,
-    "id": "UsFcT_0EtXc",
     "short": true
    },
    {
     "title": "എങ്ങനെ Germany-ൽ free ആയിട്ട് പഠിക്കാം…#shorts  #rosammajose #dhanyavarma #nursing",
     "channel": "I AM with Dhanya Varma",
-    "views": 6142,
+    "views": 6188,
     "id": "wzS8bNIEMj4",
     "short": false
    },
    {
-    "title": "My Room in Germany 🇩🇪 | Room Tour |Rent🤔😱 | Warme Miete vs Kalte Miete? MALAYALAM ",
-    "channel": "Shabna Sulthana",
-    "views": 5742,
-    "id": "nV6GfsMd8CM",
+    "title": "മലയാളികളുടെ പ്രതീക്ഷകൾ ജർമ്മനിയിൽ സഫലമാവുമോ? സത്യവും മിഥ്യയും! | Germany Today Special",
+    "channel": "Pravasionline",
+    "views": 6161,
+    "id": "UsFcT_0EtXc",
     "short": true
    }
   ]
