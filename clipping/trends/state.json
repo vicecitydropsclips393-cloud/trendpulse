@@ -1,209 +1,199 @@
 {
   "topics": [
     {
-      "key": "gta-6-what-is-actually-illegal",
-      "topic": "What Laws Actually Trigger the Cops in GTA 6?",
+      "key": "sonic-the-hedgehog-4-movie-2027",
+      "topic": "Sonic the Hedgehog 4 Official Trailer Drops Ahead of March 2027 Release",
+      "niche": "movies & tv",
+      "why_trending": "Paramount Pictures released the official trailer for Sonic the Hedgehog 4, drawing massive view counts and instant internet hype as fans get a first look at the 2027 film.",
+      "angle": "Break down what the trailer reveals about Sonic's biggest adventure yet in Green Hills before it hits theaters in March 2027.",
+      "facts": [
+        "Sonic the Hedgehog 4 official trailer was released by Paramount Pictures.",
+        "The movie is scheduled to hit theaters on March 19, 2027.",
+        "The plot follows Sonic as life in Green Hills faces a brand new massive adventure."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=14683577"
+      ],
+      "score": 10,
+      "safe": true
+    },
+    {
+      "key": "spaceballs-the-new-one-trailer",
+      "topic": "Spaceballs: The New One Teaser Trailer Brings Back Dark Helmet for 2027",
+      "niche": "movies & tv",
+      "why_trending": "Amazon MGM Studios shocked the internet by dropping a teaser trailer for Spaceballs: The New One, announcing the sci-fi comedy sequel's arrival for April 2027.",
+      "angle": "Explore how the legendary sci-fi parody is returning 40 years later with Dark Helmet making a surprise comeback.",
+      "facts": [
+        "Spaceballs: The New One teaser trailer was released by Amazon MGM Studios.",
+        "The film is set to release in theaters on April 23, 2027.",
+        "The sequel takes place forty years after the events of the original Spaceballs."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=10902109"
+      ],
+      "score": 10,
+      "safe": true
+    },
+    {
+      "key": "injustice-3-the-game-awards-2026",
+      "topic": "Injustice 3 Officially Revealed at The Game Awards 2026",
       "niche": "gaming",
-      "why_trending": "Creator Any Austin's breakdown exploring the bizarre simulated legal and wanted system of GTA 6 hit nearly 2 million views.",
-      "angle": "Testing the exact limits of what crimes Vice City police ignore versus what gets you instantly swarmed.",
+      "why_trending": "IGN and the Game Awards broadcasted the worldwide premiere reveal trailer for Injustice 3, sending comic book and fighting game fans into a frenzy.",
+      "angle": "Showcase how Batman is assembling an all-new team featuring characters like John Constantine and Beast Boy to take on Superman.",
       "facts": [
-        "Any Austin's analysis of GTA 6's criminal and wanted mechanics amassed over 1.97 million views.",
-        "The video investigates systemic NPC reactions, traffic laws, and specific wanted star triggers.",
-        "Rockstar's latest engine features revised NPC law enforcement AI and criminal behavior logic."
+        "Injustice 3 was officially revealed with an announcement trailer at The Game Awards 2026.",
+        "The trailer shows Batman bringing together a new team to fight the tyranny of Superman.",
+        "Confirmed characters appearing in the game include John Constantine, Batwoman, and Beast Boy."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYlpEODRIdG8zUVFlU1NBajlCanZzaGxaNlhEUXJfWXJURkViN0NxWER2Z3FlNndCQWpQVFhteXBuSnRKRnQxajlJTzdSaHVV"
-      ],
-      "score": 10,
-      "safe": true
-    },
-    {
-      "key": "hbo-max-harry-potter-final-trailer",
-      "topic": "HBO Max Unveils Final Trailer for New Harry Potter Series",
-      "niche": "movies & tv",
-      "why_trending": "HBO Max debuted the official final trailer for 'Harry Potter and the Philosopher’s Stone', generating over 18 million views almost immediately.",
-      "angle": "The first definitive full look at the brand-new cast and visuals for the television reboot heading to screens Christmas morning.",
-      "facts": [
-        "HBO Max released the official final trailer for the series adaptation of Harry Potter and the Philosopher’s Stone.",
-        "The trailer pulled over 18.7 million views on YouTube within 24 hours.",
-        "The TV reboot is set to premiere as a special two-episode holiday event on Christmas morning."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYlpEODRIdG8zUVFlU1NBajlCanZzaGxaNlhEUXJfWXJURkViN0NxWER2Z3FlNndCQWpQVFhteXBuSnRKRnQxajlJTzdSaHVV"
-      ],
-      "score": 10,
-      "safe": true
-    },
-    {
-      "key": "roblox-peppa-pig-anomaly-horror",
-      "topic": "The Absurd Rise of Roblox's Peppa Pig Anomaly Horror",
-      "niche": "roblox",
-      "why_trending": "Gaming creators like Foltyn are pulling hundreds of thousands of views diving into the bizarre 'Peppa's House Anomaly' horror trend in Roblox.",
-      "angle": "Why Roblox players keep turning innocent children's cartoon characters into terrifying psychological horror maps.",
-      "facts": [
-        "Roblox creators are driving massive view counts exploring 'Peppa's House Anomaly'.",
-        "Foltyn's playthrough surpassed 470,000 views within hours.",
-        "The game genre blends childhood nostalgia with uncanny anomaly detection mechanics."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYlpEODRIdG8zUVFlU1NBajlCanZzaGxaNlhEUXJfWXJURkViN0NxWER2Z3FlNndCQWpQVFhteXBuSnRKRnQxajlJTzdSaHVV"
+        "https://www.youtube.com/watch?v=1338391"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "neuromancer-apple-tv-teaser-debut",
-      "topic": "Sci-Fi Classic 'Neuromancer' Gets Its First Teaser on Apple TV",
-      "niche": "movies & tv",
-      "why_trending": "Apple TV released the official teaser for William Gibson's iconic 1984 novel adaptation starring Callum Turner, scoring nearly 9 million views.",
-      "angle": "How the book that literally invented the concept of 'the Matrix' and cyberpunk is finally getting an on-screen adaptation 40 years later.",
+      "key": "kingdom-hearts-iv-tga-2026",
+      "topic": "Kingdom Hearts IV Trailer Teases Haunted Mansion World and Final Fantasy Crossover",
+      "niche": "gaming",
+      "why_trending": "The official Kingdom Hearts IV trailer dropped at The Game Awards 2026, revealing new spooky architectural settings and classic character returns.",
+      "angle": "Highlight Sora's bizarre new crossover journey through haunted halls and bustling cities alongside Final Fantasy favorites.",
       "facts": [
-        "Apple TV published the official 'Vitals' teaser for Neuromancer, garnering 8.99 million views.",
-        "Callum Turner stars in the live-action adaptation of William Gibson's 1984 genre-defining sci-fi novel.",
-        "The series officially begins streaming on Apple TV on January 22."
+        "Kingdom Hearts IV showed a new trailer during The Game Awards 2026.",
+        "Sora's next adventure takes him through haunted halls and a bustling city.",
+        "FINAL FANTASY character Vincent Valentine makes an appearance in the trailer."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYlpEODRIdG8zUVFlU1NBajlCanZzaGxaNlhEUXJfWXJURkViN0NxWER2Z3FlNndCQWpQVFhteXBuSnRKRnQxajlJTzdSaHVV"
+        "https://www.youtube.com/watch?v=569026"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "avengers-doomsday-theatrical-release-push",
-      "topic": "Marvel Unleashes Official Avengers: Doomsday Theatrical Trailer",
+      "key": "knight-of-seven-kingdoms-season-2",
+      "topic": "A Knight of the Seven Kingdoms Season 2 Official Teaser Drops on HBO Max",
       "niche": "movies & tv",
-      "why_trending": "Marvel Entertainment triggered widespread hype with a major official push and trailer confirming the December 18 theatrical premiere.",
-      "angle": "Marvel begins the final promotional blitz for Avengers: Doomsday as advance tickets go live worldwide.",
+      "why_trending": "HBO Max released the official teaser for Season 2 of A Knight of the Seven Kingdoms, generating millions of views from fantasy fans tracking Dunk and Egg's journey.",
+      "angle": "Tease where Dunk and Egg are heading next when Season 2 premieres on HBO Max in February 2027.",
       "facts": [
-        "Marvel Entertainment's latest trailer launch for Avengers: Doomsday gained roughly 9 million views in rapid succession.",
-        "The film is slated for an worldwide theatrical release on December 18.",
-        "Advance ticket bookings opened simultaneously across major ticketing platforms."
+        "HBO Max released the official teaser for Season 2 of A Knight of the Seven Kingdoms.",
+        "Season 2 is scheduled to premiere on February 21 on HBO Max."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYlpEODRIdG8zUVFlU1NBajlCanZzaGxaNlhEUXJfWXJURkViN0NxWER2Z3FlNndCQWpQVFhteXBuSnRKRnQxajlJTzdSaHVV"
+        "https://www.youtube.com/watch?v=4869634"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "roblox-watch-game-awards-live",
-      "topic": "Gamers Are Watching The Game Awards Inside Roblox",
+      "key": "roblox-peppas-house-anomaly-game",
+      "topic": "Roblox Players Are Absolutely Terrified of the New Peppa's House Anomaly Game",
       "niche": "roblox",
-      "why_trending": "IGN published an official guide on how gamers can watch the 2026 Game Awards ceremony entirely within Roblox.",
-      "angle": "The surreal experience of watching Geoff Keighley present Game of the Year while standing around as a blocky avatar.",
+      "why_trending": "Horror game creators on Roblox have struck gold again, with viral gameplay videos of the strange Peppa's House Anomaly trend pulling in millions of views overnight.",
+      "angle": "Why do Roblox players keep turning innocent childhood cartoons into absolute psychological horror nightmares?",
       "facts": [
-        "Roblox partnered with The Game Awards 2026 to stream the event in a dedicated virtual venue.",
-        "Players can participate in interactive red carpets and award viewing hubs in-game.",
-        "IGN released a full walkthrough guide for players joining the ceremony inside Roblox."
+        "Creators have published horror-themed experiences on Roblox featuring anomaly concepts based on cartoon settings.",
+        "Videos covering Roblox horror anomalies have generated over a million views on YouTube gaming channels."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnQTlXVnltQ3pvVkdaSnlKRGRZT3p0Z3JNT3RYV1lfeTBTUW9aZWo1cUFtWHF3WW1ycVJfSEQ5d0JJUF9vM3dzS3BtcDNfRXl4dTljYXVZdUdBUEdKSjdTTzN3Wkp3MGtBNXdBYUxlcFU5SElk"
+        "https://www.youtube.com/watch?v=1019155"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "roblox-monkey-tag-frenzy",
-      "topic": "Roblox Monkey Tag Is Pure Server Chaos",
+      "key": "roblox-pool-rooms-dog-entity",
+      "topic": "Trying to Survive the Dog Entity in Roblox's New Don't Slip Pool Rooms Game",
       "niche": "roblox",
-      "why_trending": "Trending videos from top streamers like ItsFunneh showcase the chaotic viral wave of Monkey Tag lobbies across Roblox.",
-      "angle": "How a simple game of monkey tag turned Roblox servers into complete, unhinged physical pandemonium.",
+      "why_trending": "Creator videos featuring the frantic escape gameplay of Roblox's 'Don't Slip' pool rooms map are dominating YouTube's gaming trends.",
+      "angle": "When you think liminal spaces couldn't get any worse, Roblox adds a chasing dog entity to make sure you slip up.",
       "facts": [
-        "ItsFunneh's 'Roblox Monkey Tag' video generated over 340,000 views in one day.",
-        "The game mode relies on fast-paced parkour evasion physics and tag dynamics.",
-        "Lobbies quickly escalate into hundreds of blocky primates chasing players across vertical jungle maps."
+        "Popular Roblox creators Tyler and Snowi published gameplay escaping a dog entity in a pool rooms map.",
+        "The game mechanics center around navigating obstacle levels without slipping to make it back home."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wOHBZb202UjgxRE81akQ4cU5zMGwzTFllQ2YtNkp3dXJ6YWt0U2hTRUFZY01KQzYzM1JCcGdnS3VGQkpvS2JRZDdnN0RvbVFGRlFBWHp0OFpCZkQ2Z3lFSlFQR2VGOGFLQXVPUU1CVXo4d2M"
+        "https://www.youtube.com/watch?v=531644"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "byu-frozen-grass-field-cfp-controversy",
-      "topic": "BYU's Frozen Grass Field Sparks Massive CFP Debate",
-      "niche": "sports",
-      "why_trending": "Videos of BYU's frozen natural grass field went viral ahead of their College Football Playoff showdown against Indiana.",
-      "angle": "The icy condition of BYU's field in sub-freezing Utah weather has football fans and analysts debating extreme home-field advantage.",
-      "facts": [
-        "BYU coach Kalani Sitake addressed field conditions for the upcoming College Football Playoff game against Indiana.",
-        "Viral clips surfaced showing the frozen natural grass surface amid below-freezing temperatures in Provo.",
-        "Sports analysts and fans raised debate over player footing and cold-weather playing surface protocols."
-      ],
-      "sources": [
-        "https://bleacherreport.com/articles/25543717-byus-frozen-field-shown-video-amid-preparations-cfp-game-vs-curt-cignetti-indiana",
-        "https://www.espn.com/video/clip/_/id/50743200/byu-coach-not-worrying-field-conditions-cfp-matchup-vs-indiana"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "jynxzi-chess-speedrunning-gothamchess",
-      "topic": "Jynxzi Attempts Speedrunning Chess and GothamChess Reacts",
+      "key": "jelly-roll-weight-loss-setback",
+      "topic": "Jelly Roll Openly Shares Weight Loss Setback and Asks Fans for Support",
       "niche": "internet culture",
-      "why_trending": "Popular streamer Jynxzi went viral in the chess community after GothamChess covered his chaotic, hyper-speed chess games.",
-      "angle": "What happens when one of Twitch's loudest tactical shooter streamers tries to speedrun competitive chess openings.",
+      "why_trending": "Country music star Jelly Roll trended across major search and news outlets after posting a candid update detailing a recent weight loss setback.",
+      "angle": "Look at how the music star turned to his fanbase for transparency and motivation during his fitness journey.",
       "facts": [
-        "GothamChess released an analysis of streamer Jynxzi speedrunning online chess matches, gaining 1.48 million views.",
-        "Jynxzi utilized aggressive blitz opening strategies rather than traditional slow-paced positional chess.",
-        "The collaboration crossed over Twitch gaming culture directly with mainstream online chess communities."
+        "Jelly Roll shared a weight loss update and spoke about experiencing a setback.",
+        "Billboard and other entertainment outlets reported on the singer's open remarks asking for fans' support."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYlpEODRIdG8zUVFlU1NBajlCanZzaGxaNlhEUXJfWXJURkViN0NxWER2Z3FlNndCQWpQVFhteXBuSnRKRnQxajlJTzdSaHVV"
+        "https://www.billboard.com/music/country/jelly-roll-weight-gain-fans-help-1236402825/"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "rockstar-gta-6-official-album-release",
-      "topic": "Rockstar Officially Drops Music from the GTA 6 Album",
-      "niche": "music",
-      "why_trending": "Music tracks from 'Grand Theft Auto VI: The Album' by Fuerza Regida and Atlantic Records hit YouTube trending with millions of plays.",
-      "angle": "Rockstar Games begins rolling out the official soundtrack for GTA 6, revealing the sonic world of Vice City.",
+      "key": "terence-crawford-eddie-hearn-weigh-in",
+      "topic": "Terence Crawford and Eddie Hearn's Viral Confrontation at Boxing Weigh-In",
+      "niche": "sports",
+      "why_trending": "A tense face-to-face interaction between boxing star Terence Crawford and promoter Eddie Hearn caught on camera during a major weigh-in exploded across sports news.",
+      "angle": "Break down the viral weigh-in moment that caught everyone off guard ahead of the big fight weekend.",
       "facts": [
-        "Fuerza Regida's track 'Suzuki' was officially released under license from Atlantic Recording Corporation and Rockstar Games.",
-        "The track is explicitly marked as part of 'Grand Theft Auto VI: The Album'.",
-        "The release garnered over 2.7 million views on YouTube within days of its drop."
+        "Terence Crawford and Eddie Hearn had a confrontation captured on video at a weigh-in event.",
+        "The viral footage circulated widely across sports media platforms including Bleacher Report."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zYlpEODRIdG8zUVFlU1NBajlCanZzaGxaNlhEUXJfWXJURkViN0NxWER2Z3FlNndCQWpQVFhteXBuSnRKRnQxajlJTzdSaHVV"
+        "https://bleacherreport.com/articles/25543730-watch-terence-crawford-eddie-hearn-confrontation-viral-video-fury-joshua-weigh"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "roblox-replay-year-end-wrap",
-      "topic": "Roblox Replay Reveals What Gamers Actually Played in 2026",
+      "key": "padres-star-signs-with-yankees",
+      "topic": "San Diego Padres Star Signs Massive New Deal With the New York Yankees",
+      "niche": "sports",
+      "why_trending": "Major League Baseball fans flooded search engines following the unexpected signing of a star San Diego Padres player by the New York Yankees.",
+      "angle": "Analyze how this multi-year star switch shakes up the upcoming MLB roster dynamics for New York.",
+      "facts": [
+        "A San Diego Padres star player signed a new deal with the New York Yankees.",
+        "Yahoo Sports and other sporting outlets reported on the high-profile player movement."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mlb/articles/san-diego-padres-2-star-202329976.html"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-retention-high-2027-outlook",
+      "topic": "Roblox Just Dropped Its Highest User Retention Rate Since 2021",
       "niche": "roblox",
-      "why_trending": "Roblox Replay released its 2026 year-end charts, highlighting the most played experiences globally and in regional breakdowns.",
-      "angle": "The hilarious contrast between big budget mainstream games and the bizarre titles Roblox players actually spent thousands of hours playing.",
+      "why_trending": "Financial reports from Nasdaq, Yahoo Finance, and Motley Fool highlighted that Roblox just hit player retention milestones not seen since 2021.",
+      "angle": "Even after all these years, Roblox retention is skyrocketing to post-pandemic highs as players refuse to log off.",
       "facts": [
-        "Roblox Replay launched official 2026 recap rankings detailing top games played by country.",
-        "Regional data revealed sudden surges in anime battle arenas and quirky sports simulators.",
-        "Players spent millions of cumulative hours across user-created minigames throughout the year."
+        "Roblox posted its best player retention metrics since 2021 according to financial analysts.",
+        "Reports from Nasdaq and The Motley Fool analyze what these retention stats mean for the platform heading toward 2027."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQWE4aVdIRzlDNDROV3FmYkp1bVFaaWZwOC1nbmhnOEtEWDQ5cWY1enM0b1Jhb0FLQ2RRUk83S3JiRVc1YUlpQ01hbTZsZWg1Y1VRaWM0TW9IOWczNkp0TFBMVFJMUjRIMTNQTWx4SDNYb0h6dzlueGhIRkRwbHI4MzRJUHdZRmpBcHdCUg"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHBUdHI0SkhFaFNSVGRObEtxTjRHNGhCN2FnbUNabURpNVc3M3pwQWE4ZjNESVQ2elNVeW1EZF9HMXlEbHNpV1QzS3Y4aXpoaXQtZjRQbHdSVnRGX0J4cXRhTU9jbXRCM3U1S1dOZU04YndUSHVTY1ZocWFDd1JPdERDSVZscnJuMWxHSmtydWVPS05uNFJpVXEybkpPZw?oc=5"
       ],
-      "score": 7,
+      "score": 8,
       "safe": true
     },
     {
-      "key": "rebecca-ferguson-sci-fi-streaming-double",
-      "topic": "Rebecca Ferguson Dominates Sci-Fi Streaming Across Two Platforms",
-      "niche": "movies & tv",
-      "why_trending": "Rebecca Ferguson is simultaneously topping streaming charts on Apple TV (Silo) and HBO Max (Dune), causing major search spikes.",
-      "angle": "How Rebecca Ferguson quietly became the undisputed queen of modern sci-fi streaming with two smash hits at the exact same time.",
+      "key": "roblox-music-festival-tycoon-sequel",
+      "topic": "Music Festival Tycoon Returns to Roblox With a Star-Studded Sequel",
+      "niche": "roblox",
+      "why_trending": "Digital Music News reported that the popular Music Festival Tycoon on Roblox is getting a direct sequel featuring real-world music partnerships.",
+      "angle": "Because building a virtual concert empire from scratch in Roblox is apparently the ultimate entrepreneurial flex.",
       "facts": [
-        "Rebecca Ferguson's series 'Silo' returned to the top of Apple TV's global streaming charts.",
-        "Her $1.1B sci-fi epic 'Dune' surged back into the top ranks on HBO Max in December.",
-        "Entertainment outlets highlighted her rare feat of leading two top-charting sci-fi franchises simultaneously."
+        "A Music Festival Tycoon sequel has returned to Roblox.",
+        "The new experience features collaborations with music entities including Wexler and Republic's JYT."
       ],
       "sources": [
-        "https://collider.com/rebecca-ferguson-silo-streaming-success-december-2026/",
-        "https://www.cbr.com/dune-sci-fi-success-hbo-max-december-2026/"
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNenYzblZnMEJ4X04zRGpPckZjMlZIVU5iOWZTX3JQbkg3T0FkNmVoa3ZhUWVLRG5EZnRGSnFndVZkdWhGMTNQSjBPOHRHSmxrMXZ2RWk4Q0ZTbjZOUEVZenJtYS1QRDhzOFhFNTVTVmNRMzFmNU56Z2E5d1doZS1LLUtsaTBqdw?oc=5"
       ],
-      "score": 7,
+      "score": 8,
       "safe": true
     }
   ],
@@ -288,7 +278,8 @@
     "sonic-the-hedgehog-4-trailer-2027": "2026-12-09",
     "spaceballs-the-new-one-trailer": "2026-12-10",
     "roblox-space-egg-launch": "2026-12-10",
-    "gta-6-what-is-actually-illegal": "2026-12-10"
+    "gta-6-what-is-actually-illegal": "2026-12-10",
+    "sonic-the-hedgehog-4-movie-2027": "2026-12-11"
   },
   "videos": [
     {
@@ -428,7 +419,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796939045.1093366
+      "stats_at": 1796983743.5919518
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -492,7 +483,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1796939045.1093395
+      "stats_at": 1796983743.5919561
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -566,7 +557,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796939045.1093407,
+      "stats_at": 1796983743.5919583,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -647,7 +638,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1796939045.1093419,
+      "stats_at": 1796983743.5919597,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -743,11 +734,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgFagDynHuo/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7711347905143033121",
       "stats": {
-        "views": 226,
+        "views": 227,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1093433,
+      "stats_at": 1796983743.5919611,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -844,7 +835,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1796939045.1093442,
+      "stats_at": 1796983743.5919623,
       "tt_views": 0
     },
     {
@@ -938,7 +929,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796939045.1093454,
+      "stats_at": 1796983743.591964,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1031,7 +1022,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1093466,
+      "stats_at": 1796983743.5919657,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1133,7 +1124,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1796939045.109348,
+      "stats_at": 1796983743.5919669,
       "ig_views": 146,
       "tt_views": 359
     },
@@ -1224,11 +1215,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgKduHuB8DZ/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712075724768693543",
       "stats": {
-        "views": 220,
+        "views": 221,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796939045.1093497,
+      "stats_at": 1796983743.5919683,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1348,7 +1339,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1796939045.1093514,
+      "stats_at": 1796983743.5919693,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1447,7 +1438,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796939045.1093524,
+      "stats_at": 1796983743.591971,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1552,7 +1543,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1093535,
+      "stats_at": 1796983743.591972,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1656,7 +1647,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796939045.1093547,
+      "stats_at": 1796983743.5919735,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1749,11 +1740,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgM-HYTsGok/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712436895598316833",
       "stats": {
-        "views": 1310,
+        "views": 1311,
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796939045.1093557,
+      "stats_at": 1796983743.591975,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1851,7 +1842,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796939045.1093569,
+      "stats_at": 1796983743.591976,
       "ig_views": 123,
       "tt_views": 71
     },
@@ -1953,7 +1944,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1796939045.109358,
+      "stats_at": 1796983743.5919774,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2051,7 +2042,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1796939045.1093595,
+      "stats_at": 1796983743.591979,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2149,7 +2140,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.109361,
+      "stats_at": 1796983743.5919802,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2251,7 +2242,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1796939045.109362,
+      "stats_at": 1796983743.5919821,
       "ig_views": 150,
       "tt_views": 98
     },
@@ -2347,7 +2338,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1796939045.1093628,
+      "stats_at": 1796983743.5919833,
       "ig_views": 142,
       "tt_views": 82
     },
@@ -2446,7 +2437,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1796939045.1093645,
+      "stats_at": 1796983743.5919843,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2545,7 +2536,7 @@
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1796939045.1093657,
+      "stats_at": 1796983743.5919857,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2644,7 +2635,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796939045.109367,
+      "stats_at": 1796983743.5919871,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2742,7 +2733,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.1093678,
+      "stats_at": 1796983743.5919886,
       "ig_views": 133,
       "tt_views": 143
     },
@@ -2844,7 +2835,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796939045.1093688,
+      "stats_at": 1796983743.59199,
       "ig_views": 172,
       "tt_views": 194
     },
@@ -2942,7 +2933,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1093698,
+      "stats_at": 1796983743.5919912,
       "ig_views": 123,
       "tt_views": 65
     },
@@ -3038,7 +3029,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.109371,
+      "stats_at": 1796983743.5919929,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3135,7 +3126,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1796939045.1093721,
+      "stats_at": 1796983743.5919945,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3473,7 +3464,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796939045.1093738,
+      "stats_at": 1796983743.5919964,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3654,7 +3645,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1796939045.1093748,
+      "stats_at": 1796983743.5919979,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3750,7 +3741,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1796939045.109376,
+      "stats_at": 1796983743.5919993,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3845,11 +3836,11 @@
       "posted_at": 1796296034.1686113,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 542,
+        "views": 544,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796939045.109377,
+      "stats_at": 1796983743.5920005,
       "ig_views": 148,
       "tt_views": 326
     },
@@ -3948,7 +3939,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.109378,
+      "stats_at": 1796983743.5920017,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4051,11 +4042,11 @@
       "posted_at": 1796326200.6477861,
       "posted_day": "2026-12-03",
       "stats": {
-        "views": 134,
+        "views": 135,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796939045.109379,
+      "stats_at": 1796983743.5920036,
       "ig_views": 110,
       "tt_views": 1
     },
@@ -4152,7 +4143,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1796939045.1093802,
+      "stats_at": 1796983743.592005,
       "ig_views": 160,
       "tt_views": 2
     },
@@ -4248,7 +4239,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1093817,
+      "stats_at": 1796983743.592007,
       "ig_views": 2,
       "tt_views": 1
     },
@@ -4340,7 +4331,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796939045.109383,
+      "stats_at": 1796983743.592008,
       "ig_views": 107,
       "tt_views": 292
     },
@@ -4433,7 +4424,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1796939045.1093843,
+      "stats_at": 1796983743.5920095,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4528,7 +4519,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1796939045.1093853,
+      "stats_at": 1796983743.592011,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -4624,7 +4615,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796939045.109386,
+      "stats_at": 1796983743.592013,
       "ig_views": 122,
       "tt_views": 255
     },
@@ -4723,7 +4714,7 @@
         "likes": 18,
         "comments": 1
       },
-      "stats_at": 1796939045.1093867,
+      "stats_at": 1796983743.5920138,
       "ig_views": 151,
       "tt_views": 0
     },
@@ -4820,7 +4811,7 @@
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1796939045.109388,
+      "stats_at": 1796983743.5920153,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4912,11 +4903,11 @@
       "posted_at": 1796505568.8765159,
       "posted_day": "2026-12-05",
       "stats": {
-        "views": 991,
+        "views": 992,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.1093893,
+      "stats_at": 1796983743.5920165,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -5010,11 +5001,11 @@
       "posted_at": 1796549190.1971927,
       "posted_day": "2026-12-06",
       "stats": {
-        "views": 525,
+        "views": 526,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.1093907,
+      "stats_at": 1796983743.5920181,
       "ig_views": 78,
       "tt_views": 292
     },
@@ -5107,7 +5098,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796939045.109392,
+      "stats_at": 1796983743.5920196,
       "ig_views": 14,
       "tt_views": 253
     },
@@ -5208,7 +5199,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.1093931,
+      "stats_at": 1796983743.5920212,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5310,7 +5301,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1796939045.109394,
+      "stats_at": 1796983743.592023,
       "ig_views": 116,
       "tt_views": 280
     },
@@ -5404,7 +5395,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.1093955,
+      "stats_at": 1796983743.592024,
       "ig_views": 27,
       "tt_views": 0
     },
@@ -5504,7 +5495,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1093965,
+      "stats_at": 1796983743.5920253,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5596,7 +5587,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1796939045.1093974,
+      "stats_at": 1796983743.5920272,
       "ig_views": 46,
       "tt_views": 0
     },
@@ -5683,11 +5674,11 @@
       "posted_at": 1796668760.8178737,
       "posted_day": "2026-12-07",
       "stats": {
-        "views": 706,
+        "views": 718,
         "likes": 2,
         "comments": 3
       },
-      "stats_at": 1796939045.1093981,
+      "stats_at": 1796983743.5920286,
       "ig_views": 15,
       "tt_views": 277
     },
@@ -5781,7 +5772,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1093993,
+      "stats_at": 1796983743.59203,
       "ig_views": 120,
       "tt_views": 0
     },
@@ -5879,7 +5870,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1796939045.1094,
+      "stats_at": 1796983743.5920315,
       "ig_views": 116,
       "tt_views": 284
     },
@@ -5969,11 +5960,11 @@
       "posted_at": 1796733309.8954015,
       "posted_day": "2026-12-08",
       "stats": {
-        "views": 74,
+        "views": 76,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.109401,
+      "stats_at": 1796983743.592033,
       "ig_views": 49,
       "tt_views": 0
     },
@@ -6064,11 +6055,11 @@
       "posted_at": 1796754723.7398918,
       "posted_day": "2026-12-08",
       "stats": {
-        "views": 63,
+        "views": 65,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.1094022,
+      "stats_at": 1796983743.5920346,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -6166,11 +6157,11 @@
       "posted_at": 1796764895.6998336,
       "posted_day": "2026-12-08",
       "stats": {
-        "views": 221,
+        "views": 225,
         "likes": 3,
         "comments": 2
       },
-      "stats_at": 1796939045.1094031,
+      "stats_at": 1796983743.5920358,
       "ig_views": 11,
       "tt_views": 0
     },
@@ -6266,11 +6257,11 @@
       "posted_at": 1796812018.0081568,
       "posted_day": "2026-12-09",
       "stats": {
-        "views": 192,
+        "views": 194,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1796939045.1094038,
+      "stats_at": 1796983743.5920374,
       "ig_views": 135,
       "tt_views": 0
     },
@@ -6363,7 +6354,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.109405,
+      "stats_at": 1796983743.5920386,
       "ig_views": 4,
       "tt_views": 0
     },
@@ -6457,11 +6448,11 @@
       "posted_at": 1796832761.371701,
       "posted_day": "2026-12-09",
       "stats": {
-        "views": 31,
+        "views": 32,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1796939045.109406,
+      "stats_at": 1796983743.5920398,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -6554,11 +6545,11 @@
       "posted_at": 1796843187.0030353,
       "posted_day": "2026-12-09",
       "stats": {
-        "views": 1164,
+        "views": 1166,
         "likes": 32,
         "comments": 2
       },
-      "stats_at": 1796939045.109407,
+      "stats_at": 1796983743.5920417,
       "ig_views": 124,
       "tt_views": 0
     },
@@ -6649,11 +6640,11 @@
       "posted_at": 1796852322.1562665,
       "posted_day": "2026-12-09",
       "stats": {
-        "views": 907,
+        "views": 916,
         "likes": 5,
         "comments": 2
       },
-      "stats_at": 1796939045.1094077,
+      "stats_at": 1796983743.5920432,
       "ig_views": 12,
       "tt_views": 0
     },
@@ -6747,11 +6738,11 @@
       "posted_at": 1796898647.8286674,
       "posted_day": "2026-12-10",
       "stats": {
-        "views": 439,
-        "likes": 5,
+        "views": 575,
+        "likes": 6,
         "comments": 1
       },
-      "stats_at": 1796939045.109409
+      "stats_at": 1796983743.592045
     },
     {
       "id": "20261210-112555-spaceballs-the-new-one-trailer",
@@ -6841,11 +6832,11 @@
       "posted_at": 1796929062.9635,
       "posted_day": "2026-12-10",
       "stats": {
-        "views": 112,
-        "likes": 3,
+        "views": 240,
+        "likes": 2,
         "comments": 2
       },
-      "stats_at": 1796939045.1094098
+      "stats_at": 1796983743.5920467
     },
     {
       "id": "20261210-135827-roblox-space-egg-launch",
@@ -6936,7 +6927,13 @@
       "instagram_url": "https://www.instagram.com/reel/DgyJv8xpA1m/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7717795258548964641",
       "posted_at": 1796939289.3698967,
-      "posted_day": "2026-12-10"
+      "posted_day": "2026-12-10",
+      "stats": {
+        "views": 183,
+        "likes": 0,
+        "comments": 1
+      },
+      "stats_at": 1796983743.592048
     },
     {
       "id": "20261210-224405-gta-6-what-is-actually-illegal",
@@ -6944,7 +6941,7 @@
       "niche": "gaming",
       "seconds": 27,
       "file": "clipping/trends/videos/20261210-224405-gta-6-what-is-actually-illegal/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1796939171.5454085,
       "script": {
         "title": "TrendPulse Mystery: GTA 6 Cops Triggered",
@@ -7016,22 +7013,109 @@
       "woop_media": {
         "198156386503229440": "204715484061368320"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/204715484061368320/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/204715484061368320/original",
+      "url": "https://youtube.com/shorts/P0hw-i9HBA8",
+      "woop_posts": {
+        "instagram": "204903005584097280",
+        "tiktok": "204903175398883328"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DgzfAhds8Qw/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7717987290630409511",
+      "posted_at": 1796983994.649076,
+      "posted_day": "2026-12-11"
+    },
+    {
+      "id": "20261211-110903-sonic-the-hedgehog-4-movie-202",
+      "topic": "Sonic the Hedgehog 4 Official Trailer Drops Ahead of March 2027 Release",
+      "niche": "movies & tv",
+      "seconds": 18,
+      "file": "clipping/trends/videos/20261211-110903-sonic-the-hedgehog-4-movie-202/short.mp4",
+      "status": "ready",
+      "made_at": 1796983878.5836396,
+      "script": {
+        "title": "TrendPulse Mystery: Sonic 4 Trailer Drops Early!",
+        "hook_text": "Sonic 4 Trailer Dropped Early?",
+        "narration": "Paramount Pictures just released the official trailer for Sonic the Hedgehog 4, drawing instant internet hype. Fans got their first look at the 2027 film as life in Green Hills faces a brand new massive adventure. The movie is scheduled to hit theaters on March 19, 2027.",
+        "image_queries": [
+          "Sonic the Hedgehog movie trailer",
+          "Paramount Pictures logo studio",
+          "Green Hills movie landscape",
+          "Sonic the Hedgehog character"
+        ],
+        "description": "Sonic the Hedgehog 4 trailer released by Paramount Pictures. Sonic returns for his biggest adventure in Green Hills on March 19 2027.",
+        "keywords": [
+          "Sonic the Hedgehog 4 trailer",
+          "Sonic 4 trailer Paramount",
+          "Sonic 4 release date 2027",
+          "Sonic 4 Green Hills",
+          "Paramount Pictures Sonic 4"
+        ],
+        "tags": [
+          "Sonic the Hedgehog 4 trailer",
+          "Sonic 4 trailer",
+          "Sonic 4",
+          "Sonic 4 release date",
+          "Paramount Pictures",
+          "Sonic movie",
+          "Green Hills Sonic",
+          "Sonic 4 2027",
+          "Sonic news",
+          "Sonic 4 official trailer",
+          "Sonic trailer 2027",
+          "Paramount Sonic 4"
+        ],
+        "hashtags": [
+          "#SonicMovie4",
+          "#gaming",
+          "#Sonic"
+        ],
+        "ig_keywords": [
+          "Sonic 4 trailer",
+          "Sonic the Hedgehog 4",
+          "Sonic 4 movie"
+        ],
+        "ig_hashtags": [
+          "#sonicmovie4",
+          "#sonic4trailer",
+          "#sonicthehedgehog4",
+          "#paramountpictures",
+          "#gaming"
+        ],
+        "tiktok_hashtags": [
+          "#SonicMovie4",
+          "#gaming",
+          "#ign",
+          "#worldpremiere"
+        ],
+        "first_comment": "Are you hyped for Sonic 4?"
+      },
+      "credits": [
+        "Paramount Pictures (Public domain) https://commons.wikimedia.org/wiki/File:Veronica_Lake_still,_Paramount_Pictures.jpg",
+        "Kandinsky 2.1 by Sber AI; prompted by aGRa (Public domain) https://commons.wikimedia.org/wiki/File:Possible_depiction_of_LHS_1140_b_landscape_with_black_grass_and_red_starlight.jpg",
+        "SEGA Europe (CC BY 3.0) https://commons.wikimedia.org/wiki/File:Sonic_The_Hedgehog_(film_version).png"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=14683577"
+      ],
+      "woop_media": {
+        "198156386503229440": "204902994347556864"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/204902994347556864/original"
     }
   ],
-  "scanned_at": 1796928914.9698942,
+  "scanned_at": 1796983742.7188387,
   "channel_stats": {
     "subscribers": 13,
-    "views": 41246,
-    "videos": 67,
-    "at": 1796939045.210621
+    "views": 41977,
+    "videos": 68,
+    "at": 1796983743.648659
   },
   "tiktok_tags": [
-    "#spotifywrapped",
-    "#spotifywrapped2026",
-    "#wrapped"
+    "#iworeatie",
+    "#nfl",
+    "#uhiworeatie"
   ],
-  "tiktok_tags_at": 1796928795.8459496,
+  "tiktok_tags_at": 1796983688.2474837,
   "tune": {
     "at": 1796898354.9411345,
     "platforms": {
@@ -7087,26 +7171,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1796939177.4472623,
+      "at": 1796983883.3151047,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1796939177.447264
+      "last_ok": 1796983883.3151069
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1796939228.410027,
+      "at": 1796983923.7793608,
       "ok": true,
-      "last_ok": 1796939228.410028,
+      "last_ok": 1796983923.7793617,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1796939289.3647246,
+      "at": 1796983994.6407728,
       "ok": true,
-      "last_ok": 1796939289.3647256,
+      "last_ok": 1796983994.6407735,
       "error": "",
       "fix": ""
     }
@@ -7127,7 +7211,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1796939172.3082004,
+    "at": 1796983879.4084814,
     "did": []
   },
   "growth": {
@@ -7264,65 +7348,65 @@
   ],
   "trend_tags": [
     "#gaming",
-    "#christmassongs",
-    "#gta6",
-    "#sanjayleelabhansali",
-    "#carrydepie",
-    "#christmassongsplaylist",
-    "#christmasplaylist",
+    "#thegameawards",
     "#funny",
-    "#GodzillaxKong",
-    "#sanjayleelabhansalimovies",
-    "#sanjayleelabhansalimoviesongs",
-    "#Fomo",
-    "#Fomovideo",
-    "#Kaaka",
-    "#ThamanS",
-    "#Chiranjeevi",
-    "#Dhanush",
-    "#SonicMovie4",
-    "#illegal",
-    "#cops",
-    "#wanted",
-    "#holidaymusic",
-    "#christmassongsmedley",
-    "#top100christmassongs",
-    "#MGM",
-    "#MGMStudios",
-    "#MetroGoldwynMayer",
-    "#MetroPicturesCorporations",
-    "#GoldwynPictures",
-    "#LouisBMayerPictures",
-    "#Spaceballs",
-    "#2027",
-    "#BillPullman",
-    "#Comedy",
-    "#KinoCheck",
-    "#MelBrooks",
-    "#Movie",
+    "#gameawards",
+    "#juiceworld",
     "#smii7y",
     "#smii7yplus",
-    "#topchristmassong",
-    "#topchristmassongsofalltime",
-    "#top100christmassongsofalltime",
-    "#bestchristmassongsofalltime",
-    "#bestchristmassongs",
-    "#BringMeTheHorizon",
-    "#amo",
-    "#firstlove",
-    "#mantra",
-    "#BMTHS2",
-    "#brangmethehorizon",
+    "#sanjayleelabhansali",
+    "#roblox",
+    "#ign",
+    "#tgatrailers",
+    "#gameplay",
+    "#worldpremiere",
+    "#videogameawards",
+    "#xbox",
+    "#JYT",
+    "#Pop",
+    "#thegameawards2026",
+    "#JuiceWRLD",
+    "#juicewrld",
+    "#999",
+    "#klikearussian",
     "#hbomax",
     "#hbo",
     "#hbooriginals",
+    "#hbooriginalseries",
     "#hbotrailer",
     "#newonhbo",
-    "#hbomaxoriginals",
-    "#marvel",
-    "#comics",
+    "#AKOTSK",
+    "#steamgames",
+    "#pcgaming",
+    "#caseoh",
+    "#caseohgames",
+    "#case",
+    "#streamer",
+    "#christmassongs",
+    "#BUNGULATE",
+    "#SonicMovie4",
     "#Cash",
-    "#Minecraft"
+    "#Minecraft",
+    "#sanjayleelabhansalimovies",
+    "#sanjayleelabhansalimoviesongs",
+    "#gta5",
+    "#gtaonline",
+    "#gta6",
+    "#technogamerz",
+    "#carrydepie",
+    "#ranbirkapoor",
+    "#aliabhatt",
+    "#thePJ",
+    "#PJExplained",
+    "#SeanRii",
+    "#MemeTonight",
+    "#Injustice3",
+    "#Injustice3tga",
+    "#tga",
+    "#tga2026",
+    "#residentevilcodeveronica",
+    "#gta",
+    "#nocap"
   ],
-  "trend_tags_at": 1796928795.8532972
+  "trend_tags_at": 1796983688.2565746
 }
