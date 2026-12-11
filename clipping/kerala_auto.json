@@ -6035,6 +6035,138 @@
     ]
    },
    "youtube_id": "HR-0uWzwjXY"
+  },
+  {
+   "id": "20261211-121829",
+   "status": "scheduled",
+   "made_at": 1796987909.542839,
+   "topic": "Germany PR Rules and Timeline",
+   "title": "Germany-yil PR Kittan Ethra Maasam Venam? 🇩🇪 Fast Track Rules | PR Germany Malayalam #shorts",
+   "script": {
+    "topic": "Germany PR Rules and Timeline",
+    "title": "Germany-yil PR Kittan Ethra Maasam Venam? 🇩🇪 Fast Track Rules | PR Germany Malayalam #shorts",
+    "desc": "Germany Permanent Residency (Niederlassungserlaubnis) fast track rules explained in Malayalam for students and skilled workers.\n\n#germany #germanypr #niederlassungserlaubnis #keralatogermany #malayalamshorts",
+    "tags": [
+     "Germany PR Malayalam",
+     "Niederlassungserlaubnis Malayalam",
+     "Germany PR rules 2024",
+     "Blue Card Germany PR",
+     "Study in Germany to PR",
+     "Kerala to Germany PR"
+    ],
+    "broll": [
+     "German passport blue background",
+     "Modern office worker in Munich",
+     "German university campus students",
+     "German city streets night light"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY PR KITTAAN",
+         "size": 96
+        },
+        {
+         "t": "ETHRA MAASAM?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പെട്ടെന്ന് പി ആർ കിട്ടാൻ എത്ര സമയം വേണം എന്ന് അറിയാമോ?",
+      "cap": "Germany-yil pettennu PR kittan ethra maasam venam ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1 BLUE CARD",
+         "size": 120
+        },
+        {
+         "t": "21 - 27 MAASAM",
+         "size": 110
+        },
+        {
+         "t": "German B1/A1 venam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ബ്ലൂ കാർഡ് ഉണ്ടെങ്കിൽ ജർമ്മൻ ബി വൺ വച്ച് 21 മാസം കൊണ്ട് പി ആർ കിട്ടും!",
+      "cap": "Onnu: Blue Card undengil German B1 vachu 21 maasam kondu PR kittum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2 GERMAN DEGREE",
+         "size": 110
+        },
+        {
+         "t": "24 MAASAM MATHI",
+         "size": 110
+        },
+        {
+         "t": "Padutham kazhinju joli",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ജർമ്മനിയിൽ പഠിച്ചിറങ്ങി ജോലി ചെയ്യുന്നവർക്ക് 24 മാസം കൊണ്ട് പി ആർ റെഡി!",
+      "cap": "Randu: Germany-yil padichirangiyavarkku 24 maasam joli cheythal PR redi!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3 SKILLED WORKER",
+         "size": 100
+        },
+        {
+         "t": "3 VARSHAM MATHI",
+         "size": 110
+        },
+        {
+         "t": "Puthiya rule prakaaram",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: മറ്റ് സ്കിൽഡ് ജോലിക്കാർക്ക് പുതിയ നിയമപ്രകാരം 3 വർഷം മതി!",
+      "cap": "Moonnu: Mattu skilled workers-nu puthiya rule prakaaram 3 varsham mathi!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan-u venam!",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഈ ഇമ്പോർട്ടന്റ് ഇൻഫോ പിന്നീട് വേണം! ഇപ്പോൾ തന്നെ സേവ് ചെയ്തു വെച്ചോ കേട്ടോ!",
+      "cap": "Ee important info peedeethu venam! Ippol thanne SAVE cheythu vecho ketto!"
+     }
+    ]
+   },
+   "youtube_id": "p0Ig4NexPTw"
   }
  ],
  "analysis": {

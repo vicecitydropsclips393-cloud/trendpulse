@@ -154,3 +154,6 @@
 [2026-12-11 09:09:43] [auto] made 20261211-090734 (38.0s): TV Kandillelum ₹1,600 Maasam Kodukkanam?! 📺 Germany Radio Tax #shorts
 [2026-12-11 09:09:44] comment added on auto-20261210-174735 (0SQnowhdcj8)
 [2026-12-11 09:09:46] [auto] scheduled 20261211-090734 -> https://youtube.com/shorts/HR-0uWzwjXY public Fri 11 Dec 15:00 Berlin
+[2026-12-11 12:20:25] [auto] made 20261211-121829 (34.1s): Germany-yil PR Kittan Ethra Maasam Venam? 🇩🇪 Fast Track Rules | PR Germany Malayalam #shorts
+[2026-12-11 12:20:26] comment added on auto-20261211-065256 (lFmejDPvgUo)
+[2026-12-11 12:20:29] [auto] scheduled 20261211-121829 -> https://youtube.com/shorts/p0Ig4NexPTw public Fri 11 Dec 17:30 Berlin
