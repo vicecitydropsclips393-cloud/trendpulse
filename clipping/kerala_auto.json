@@ -6285,6 +6285,128 @@
     ]
    },
    "youtube_id": "K_5-wIAyqAs"
+  },
+  {
+   "id": "20261211-174110",
+   "status": "scheduled",
+   "made_at": 1797007270.990091,
+   "topic": "Train ticket checking fine Schwarzfahren in Germany",
+   "title": "Train-il Gate Illa, Pakshe 60€ Fine! 🚅 Germany Travel Trap #shorts",
+   "script": {
+    "topic": "Train ticket checking fine Schwarzfahren in Germany",
+    "title": "Train-il Gate Illa, Pakshe 60€ Fine! 🚅 Germany Travel Trap #shorts",
+    "desc": "Germany train ticket checking rules and Schwarzfahren 60 Euro fine explained in Malayalam. Germany public transport tips for Malayalis.",
+    "tags": [
+     "germany malayalam",
+     "germany train rules",
+     "schwarzfahren germany",
+     "life in germany malayalam",
+     "germany student life",
+     "deutschland ticket malayalam"
+    ],
+    "broll": [
+     "German subway train arriving",
+     "ticket inspector checking tickets",
+     "Berlin S-Bahn platform",
+     "passenger holding smartphone ticket"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "TICKET ILLAATHE",
+         "size": 100
+        },
+        {
+         "t": "60€ SPOT FINE!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിലെ ട്രെയിനിൽ ടിക്കറ്റില്ലാതെ കയറിയാൽ അറുപത് യൂറോ സ്പോട്ട് ഫൈൻ!",
+      "cap": "Germany-yile train-il ticket illathe keriyaal 60 Euro spot fine!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "GATE ILLA, PAKSHE...",
+         "size": 104
+        },
+        {
+         "t": "Checkers civil dress-il!",
+         "size": 74
+        }
+       ]
+      },
+      "ml": "സ്റ്റേഷനിൽ ചെക്കിങ് ഗേറ്റുകൾ ഒന്നുമില്ല. പക്ഷെ ചെക്കേഴ്സ് സാധാരണ ഡ്രസ്സിൽ കൂടെയുണ്ടാവും!",
+      "cap": "Station-il checking gates onnum illa. Pakshe checkers saadharana dress-il koodeyundaavum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "FAHRKARTEN, BITTE!",
+         "size": 94
+        },
+        {
+         "t": "Spot fine 60 Euro",
+         "size": 76
+        },
+        {
+         "t": "Oru dayayum kaanikkilla",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഫാർകാർട്ടൻ ബിറ്റെ എന്ന് പറഞ്ഞ് ഐഡി കാണിച്ച് ടിക്കറ്റ് ചോദിക്കും. ഒരു ദയയും കാണിക്കില്ല.",
+      "cap": "Fahrkarten bitte ennu paranju ID kaanikkum. Oru dayayum kaanikkilla."
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "MINIMUM 60€ FINE",
+        "REPEAT = POLICE CA",
+        "STAMP PAPER TICKET",
+        "PHONE CHARGE VENAM"
+       ],
+       "line1": "SOOKSHIKKUKA",
+       "line1_y": 330
+      },
+      "ml": "ആവർത്തിച്ചാൽ പോലീസ് കേസ് വരും. പേപ്പർ ടിക്കറ്റുകൾ മെഷീനിൽ സ്റ്റാമ്പ് ചെയ്യാൻ മറക്കരുത്.",
+      "cap": "Aavarthichaal police case varum. Paper tickets stamp cheyyaan marakkaruthu."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിലേക്ക് പോകുന്ന ഫ്രണ്ട്സിന് ഈ വീഡിയോ വേഗം ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany-lekku pokunna friends-nu ee video vegam share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "kx8suqo-Ic0"
   }
  ],
  "analysis": {
