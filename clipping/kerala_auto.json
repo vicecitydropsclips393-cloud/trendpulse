@@ -6167,6 +6167,124 @@
     ]
    },
    "youtube_id": "p0Ig4NexPTw"
+  },
+  {
+   "id": "20261211-152609",
+   "status": "scheduled",
+   "made_at": 1796999169.634768,
+   "topic": "Ruhezeit Quiet Hours and Noise Rules in Germany",
+   "title": "Germany-yil Sunday Mixer Adichal Police Varumo? 🤫 Ruhezeit Rules #shorts",
+   "script": {
+    "topic": "Ruhezeit Quiet Hours and Noise Rules in Germany",
+    "title": "Germany-yil Sunday Mixer Adichal Police Varumo? 🤫 Ruhezeit Rules #shorts",
+    "desc": "Ruhezeit quiet hours rules in Germany explained in Malayalam. Know the noise rules and avoid heavy fines.",
+    "tags": [
+     "Ruhezeit Germany",
+     "Germany quiet hours",
+     "Germany Malayalam",
+     "Kerala to Germany",
+     "Life in Germany Malayalam",
+     "Germany room rules"
+    ],
+    "broll": [
+     "German apartment balcony quiet street",
+     "German police car passing",
+     "Washing machine spinning in apartment",
+     "Young person talking on phone in room"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "SUNDAY MIXER ADICHAL",
+         "size": 90
+        },
+        {
+         "t": "POLICE VARUMO?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ഞായറാഴ്ച മിക്സി അടിച്ചാൽ അയൽക്കാർ പോലീസിനെ വിളിക്കുമോ?",
+      "cap": "Germany-yil Sunday mixer adichal neighbors police-ne vilikkumo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "RUHEZEIT",
+         "size": 140
+        },
+        {
+         "t": "Quiet Hours in Germany",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഇതിനാണ് റൂഹെസൈറ്റ് എന്ന് പറയുന്നത്. ജർമ്മനിയിലെ ക്വയറ്റ് ഹവേഴ്സ് റൂൾ!",
+      "cap": "Ithinanu Ruhezeit ennu parayunnath. Germany-yile Quiet Hours rule!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "SUNDAY FULL DAY",
+        "NIGHT 10 PM - 6 AM",
+        "NO LOUD MUSIC / DR"
+       ],
+       "line1": "NOISE RULES",
+       "line1_y": 330
+      },
+      "ml": "ഞായറാഴ്ച മുഴുവനും, രാത്രി പത്ത് മണി കഴിഞ്ഞാലും ഉറക്കെ പാട്ട് വെക്കരുത്.",
+      "cap": "Sunday muzhuvanum, night 10 PM kazhinnalum urakke paattu vekkaruth."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "HEAVY FINE VEEZHUM!",
+         "size": 100
+        },
+        {
+         "t": "Washing machine & drilling",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "വാഷിങ് മെഷീനും ഡ്രില്ലിങ്ങും ഒന്നും ഈ സമയത്ത് പാടില്ല. ഫൈൻ കിട്ടും കേട്ടോ!",
+      "cap": "Washing machine-um drilling-um onnum ee samayathu padilla. Fine kittum ketto!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany-yil ulla friend-nu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ഉള്ള നിങ്ങളുടെ ഫ്രണ്ട്സിന് ഉടനെ ഇത് ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany-yil ulla ningalude friends-nu udane ithu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "K_5-wIAyqAs"
   }
  ],
  "analysis": {
