@@ -6551,6 +6551,132 @@
     ]
    },
    "youtube_id": "AruQ46DTpvE"
+  },
+  {
+   "id": "20261212-085606",
+   "status": "scheduled",
+   "made_at": 1797062166.059667,
+   "topic": "30 Days Paid Vacation Leave in Germany (Urlaub)",
+   "title": "Varsham 30 Divasam PAID LEAVE? 🏖️ Germany Vacation Rules Malayalam #shorts",
+   "script": {
+    "topic": "30 Days Paid Vacation Leave in Germany (Urlaub)",
+    "title": "Varsham 30 Divasam PAID LEAVE? 🏖️ Germany Vacation Rules Malayalam #shorts",
+    "desc": "Germany-yil joli cheythal 30 days paid vacation leave kittumo? Official rules explained in Malayalam.",
+    "tags": [
+     "germany malayalam",
+     "kerala to germany",
+     "germany job malayalam",
+     "life in germany",
+     "germany leave rules",
+     "work life balance germany"
+    ],
+    "broll": [
+     "European summer beach vacation",
+     "German corporate modern office",
+     "Munich park relaxing people",
+     "airplane window cloud view"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "VARSHAM 30 DIVASAM",
+         "size": 96
+        },
+        {
+         "t": "PAID LEAVE!",
+         "size": 140
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ വർഷം മുപ്പത് ദിവസം ഫുൾ സാലറിയോടെ ലീവ് കിട്ടുമെന്ന് അറിയാമോ?",
+      "cap": "Germany-yil varsham 30 divasam paid leave kittum ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "WEEKENDS",
+         "size": 110
+        },
+        {
+         "t": "KOOTTILLA!",
+         "size": 130
+        },
+        {
+         "t": "Working days mathram",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "ശനി, ഞായർ ഇതിൽ കൂട്ടില്ല. വെറും വർക്കിങ് ഡെയ്സ് മാത്രമാണ് കൗണ്ട് ചെയ്യുന്നത്.",
+      "cap": "Saturday Sunday ithil koottilla, working days mathram count aakum!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "FULL SALARY",
+        "WEEKENDS FREE",
+        "PUBLIC HOLIDAYS EX"
+       ],
+       "line1": "LEAVE BENEFIT RULES",
+       "line1_y": 330
+      },
+      "ml": "ഫുൾ സാലറിയും കിട്ടും, പബ്ലിക് ഹോളിഡേയ്സ് ഇതിനു പുറമെ വേറെയും കിട്ടും, സീനില്ല!",
+      "cap": "Full salary kittum, public holidays ithinu purame vereyum kittum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "tick": true,
+       "lines": [
+        {
+         "t": "LEAVE-IL PANI VANNAL?",
+         "size": 80
+        },
+        {
+         "t": "LEAVE NASHTAPEDILLA!",
+         "size": 90
+        },
+        {
+         "t": "Doctor slip koduthal mathi",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "ലീവിലിരിക്കുമ്പോൾ പനി വന്നാൽ, ഡോക്ടർ സ്ലിപ്പ് കൊടുത്താൽ ആ ലീവ് തിരിച്ചുതരും!",
+      "cap": "Leave-il pani vannal doctor slip koduthal aa leave thirichu kittum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഇതാണ് ശരിക്കും വർക്ക് ലൈഫ് ബാലൻസ്. ഫ്രണ്ട്സിന് ഷെയർ ചെയ്യൂ!",
+      "cap": "Ithaanu work life balance! Germany plan ulla friend-nu share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "pLarTbU4Ja8"
   }
  ],
  "analysis": {
