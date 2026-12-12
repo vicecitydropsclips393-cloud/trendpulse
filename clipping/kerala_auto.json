@@ -6802,6 +6802,124 @@
     ]
    },
    "youtube_id": "dQSbIgn-jXI"
+  },
+  {
+   "id": "20261212-145935",
+   "status": "scheduled",
+   "made_at": 1797083975.029265,
+   "topic": "Lost Apartment Key and Liability Insurance in Germany",
+   "title": "Key Tholanjaal 3 Lakh Fine?! 🔑 Germany Liability Insurance Malayalam #shorts",
+   "script": {
+    "topic": "Lost Apartment Key and Liability Insurance in Germany",
+    "title": "Key Tholanjaal 3 Lakh Fine?! 🔑 Germany Liability Insurance Malayalam #shorts",
+    "desc": "Apartment key tholanjaal lakhs poyekkam! Germany-yile Haftpflichtversicherung private liability insurance rules in Malayalam.",
+    "tags": [
+     "germany malayalam",
+     "life in germany malayalam",
+     "haftpflichtversicherung germany",
+     "germany room key lost",
+     "malayalis in germany",
+     "study in germany malayalam"
+    ],
+    "broll": [
+     "apartment keys in door lock",
+     "modern apartment building entrance germany",
+     "smart phone screen cracked",
+     "young person smiling looking at phone"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "ORU KEY THOLANJAAL",
+         "size": 94
+        },
+        {
+         "t": "3 LAKH CHILAVU?!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ റൂമിന്റെ താക്കോൽ കളഞ്ഞുപോയാൽ ലക്ഷങ്ങൾ പോകും, അറിയാമോ?",
+      "cap": "Germany-yil room-inte thakkol kalanju poyal lakshangal pokum, ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "MASTER KEY SYSTEM",
+         "size": 104
+        },
+        {
+         "t": "Full building lock maatana",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "ഇവിടെ മാസ്റ്റർ കീ സിസ്റ്റം ആണ്. ഒരു കീ പോയാൽ ബിൽഡിങ്ങിലെ എല്ലാ ലോക്കും മാറ്റണം!",
+      "cap": "Ivide master key system aanu. Oru key poyal building-ile ella lock-um maatanam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "HAFTPFLICHT",
+         "size": 130
+        },
+        {
+         "t": "Liability Insurance",
+         "size": 80
+        }
+       ]
+      },
+      "ml": "ഇതിന് ഒരു സിമ്പിൾ പരിഹാരമുണ്ട്: ഹാഫ്റ്റ് ഫ്ലിഷ്റ്റ് ഇൻഷുറൻസ്!",
+      "cap": "Ithinu oru simple pariharam undu: Haftpflicht insurance!"
+     },
+     {
+      "scene": {
+       "type": "list",
+       "y": 560,
+       "items": [
+        "KEY REPLACEMENT",
+        "ACCIDENTAL DAMAGE",
+        "CYCLE ACCIDENTS",
+        "FULL PROTECTION"
+       ],
+       "line1": "MAASAM VERUM 4-5 EURO",
+       "line1_y": 330
+      },
+      "ml": "മാസം വെറും നാലോ അഞ്ചോ യൂറോ. താക്കോൽ പോയാലും അറിയാതെ പറ്റുന്ന ഡാമേജും കവർ ചെയ്യും.",
+      "cap": "Maasam verum 4-5 Euro. Thakkol poyalum ariyathe pattunna damage-um cover cheyyum."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany-yil ethiyal udane ",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ എത്തുന്ന ഉടനെ ഇത് എടുക്കുക. ഉപകാരപ്പെടും, ഇപ്പോൾ തന്നെ സേവ് ചെയ്യൂ!",
+      "cap": "Germany-yil ethiyal udane ithu edukku. Upakarappedum, ippol thanne SAVE cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "eETFRCDfbH4"
   }
  ],
  "analysis": {
