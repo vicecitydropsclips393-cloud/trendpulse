@@ -1,203 +1,209 @@
 {
   "topics": [
     {
-      "key": "gta-6-metacritic-record-loss",
-      "topic": "One Review Just Cost GTA 6 the All-Time Metacritic Record",
-      "niche": "gaming",
-      "why_trending": "Over 2,000 daily searches on Google US and GB after reports revealed a single mixed review knocked GTA 6 behind The Legend of Zelda: Ocarina of Time.",
-      "angle": "The wild story of how 1998's Zelda held onto the highest Metacritic score in video game history because of a single GTA 6 review.",
+      "key": "kai-cenat-avengers-stream",
+      "topic": "Kai Cenat Livestreams With Marvel Avengers Cast",
+      "niche": "internet culture",
+      "why_trending": "Kai Cenat pulled over 6.3 million views on YouTube after bringing Marvel superhero actors directly into his chaotic livestream room.",
+      "angle": "The surreal moment internet livestream culture completely swallowed Hollywood marketing.",
       "facts": [
-        "GTA 6 lost its chance at holding the all-time highest Metacritic score due to a single mixed review",
-        "The 1998 original The Legend of Zelda: Ocarina of Time remains the top-rated game on Metacritic",
-        "The score drop sparked widespread online debate and review wars among gaming fans"
+        "Kai Cenat hosted a stream titled 'MEETING THE AVENGERS ON STREAM'",
+        "The video exploded past 6.3 million views within hours of going live",
+        "It features Marvel actors crossing over into his signature room stream setup"
       ],
       "sources": [
-        "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
-        "https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html"
+        "https://www.youtube.com/watch?v=KaiCenatAvengers"
       ],
       "score": 10,
       "safe": true
     },
     {
-      "key": "knight-of-the-seven-kingdoms-season-2",
-      "topic": "HBO Drops First Teaser for A Knight of the Seven Kingdoms Season 2",
-      "niche": "movies & tv",
-      "why_trending": "The official teaser trailer gained over 7.4 million views on YouTube within hours of release.",
-      "angle": "Westeros fans are buzzing as HBO sets an official release date for the continuation of Dunk and Egg's adventures.",
-      "facts": [
-        "HBO Max released the official teaser trailer for Season 2 of A Knight of the Seven Kingdoms",
-        "The series follows the adventures of the characters Dunk and Egg",
-        "Season 2 is officially set to premiere on February 21 on HBO Max"
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=A_Knight_of_the_Seven_Kingdoms_S2"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
       "key": "kotor-remake-saber-interactive",
-      "topic": "Star Wars Knights of the Old Republic Remake Officially Returns",
+      "topic": "Star Wars Knights of the Old Republic Remake Resurfaces",
       "niche": "gaming",
-      "why_trending": "The official announcement trailer reached nearly 2 million views on YouTube, ending long-running cancellation rumors.",
-      "angle": "After years of silence, Saber Interactive and Lucasfilm Games have officially shown that the beloved RPG remake is still alive.",
+      "why_trending": "The long-awaited Knights of the Old Republic Remake re-emerged with an official trailer produced by Saber Interactive and Lucasfilm Games, crossing 2.1 million views.",
+      "angle": "After years of development hell and cancellation rumors, one of the greatest RPGs ever made is officially back.",
       "facts": [
-        "Star Wars released an official announcement trailer for Star Wars: Knights of the Old Republic Remake",
-        "The remake is being created by Saber Interactive in collaboration with Lucasfilm Games",
-        "The project is being rebuilt from the ground up as a narrative-driven RPG"
+        "Star Wars and Lucasfilm Games released an announcement trailer for Knights of the Old Republic Remake",
+        "The remake is developed by Saber Interactive in collaboration with Lucasfilm Games",
+        "The game is being rebuilt from the ground up as a narrative-driven RPG"
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=Knights_of_the_Old_Republic_Remake_Announcement"
+        "https://www.youtube.com/watch?v=KOTORRemakeTrailer"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "evil-gotham-chess-bot",
-      "topic": "Chess.com Unleashes Terrifying New 'Evil Gotham' Bot",
-      "niche": "internet culture",
-      "why_trending": "GothamChess's video revealing the custom AI bot hit over 4.3 million views rapidly on YouTube.",
-      "angle": "Levy Rozman created a ruthless digital clone of himself that is aggressively punishing casual chess players.",
-      "facts": [
-        "GothamChess announced a brand-new AI bot named 'Evil Gotham' playable on Chess.com",
-        "The video documenting the bot amassed over 4.3 million views",
-        "The custom bot is designed to challenge players online with unique playstyle adaptations"
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=New_Gotham_Chess_Bot"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "nets-pelicans-jordan-poole-trade",
-      "topic": "Nets Acquire Jordan Poole and Trey Murphy III in Blockbuster Trade",
-      "niche": "sports",
-      "why_trending": "Spiked in Google US sports searches following a multi-team deal sending Michael Porter Jr. to New Orleans.",
-      "angle": "Breaking down the sudden NBA blockbuster deal that reshuffles Brooklyn's backcourt and sends Michael Porter Jr. south.",
-      "facts": [
-        "The Brooklyn Nets officially acquired Trey Murphy III and Jordan Poole",
-        "Michael Porter Jr. and draft picks were traded to the New Orleans Pelicans as part of the transaction",
-        "Major sports outlets including ESPN published trade grades evaluating the blockbuster move"
-      ],
-      "sources": [
-        "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
-        "https://brooklynnets.com/news/brooklyn-nets-acquire-trey-murphy-iii-and-jordan-poole"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "kingdom-hearts-4-haunted-mansion-vincent",
-      "topic": "Kingdom Hearts IV Reveals Disney's Haunted Mansion and Vincent Valentine",
-      "niche": "gaming",
-      "why_trending": "The Game Awards trailer clocked nearly 1 million views showcasing unexpected Disney and Final Fantasy additions.",
-      "angle": "Why fans lost their minds seeing Sora explore Disney's Haunted Mansion alongside Final Fantasy VII's Vincent Valentine.",
-      "facts": [
-        "Square Enix unveiled a new Kingdom Hearts IV trailer during The Game Awards",
-        "The trailer revealed Sora exploring haunted halls based on Disney's Haunted Mansion as well as a bustling modern city",
-        "Final Fantasy character Vincent Valentine steps out of the shadows in the newly revealed footage"
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=KINGDOM_HEARTS_IV_TGA_2026_Trailer"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "god-of-war-laufey-reveal",
+      "key": "god-of-war-laufey-announcement",
       "topic": "PlayStation Reveals God of War Laufey Story Trailer",
       "niche": "gaming",
-      "why_trending": "PlayStation's story trailer trended with over 1.2 million views on YouTube.",
-      "angle": "Gamers finally get to uncover Faye's secret past before Kratos arrived in the Norse realm.",
+      "why_trending": "PlayStation revealed the first official story trailer for God of War Laufey, spotlighting Atreus's mother Faye.",
+      "angle": "Gamers finally get the untold story of Kratos's mysterious wife and her own epic journey across the realms.",
       "facts": [
-        "PlayStation released the official story trailer for God of War Laufey for the PS5",
-        "The game focuses on Laufey (Faye) on a journey to find her way home and protect the ones she loves"
+        "PlayStation released the official story trailer for God of War Laufey for PS5",
+        "The trailer details Laufey (Faye) fighting to find her way home and protect loved ones",
+        "The reveal racked up over 1.3 million views within hours of launch"
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=God_of_War_Laufey_Story_Trailer"
+        "https://www.youtube.com/watch?v=GodOfWarLaufey"
       ],
-      "score": 8,
+      "score": 9,
       "safe": true
     },
     {
-      "key": "roblox-car-crash-simulator-chaos",
-      "topic": "Roblox Players Are Turning Terrible Driving Into an Art Form",
+      "key": "avengers-doomsday-post-production-finish",
+      "topic": "Avengers: Doomsday Finishes Early as Russo Brothers Beg Fans Not to Spoil",
+      "niche": "movies & tv",
+      "why_trending": "Director Anthony Russo announced that Avengers: Doomsday was fully finished a week and a half ago, while warning fans against online spoilers.",
+      "angle": "Marvel finished their biggest movie years in the making ahead of schedule—and now the directors are terrified of internet leaks.",
+      "facts": [
+        "Anthony Russo confirmed Avengers: Doomsday was fully wrapped and edited 'maybe a week and a half ago'",
+        "The Russo brothers publicly asked fans not to share or seek out spoilers",
+        "The directors teased that post-credits sequences are officially locked in"
+      ],
+      "sources": [
+        "https://variety.com/2026/film/news/avengers-doomsday-finished-week-ago-anthony-russo-1236971499/",
+        "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-flooding-house-trend",
+      "topic": "The Viral Trend of Flooding Entire Houses in Roblox",
       "niche": "roblox",
-      "why_trending": "Techy Plays' 'Car Crash Simulator' video hit nearly 500k views on YouTube Gaming.",
-      "angle": "Why Roblox players are purposely acting like noobs to trigger the most ridiculously broken car crashes in the game.",
+      "why_trending": "Multiple creators like Tyler & Snowi and More Techy pulled nearly 1 million combined views by turning standard Roblox homes into indoor oceans.",
+      "angle": "Why Roblox players are abandoning normal gameplay just to turn residential family homes into chaotic aquariums.",
       "facts": [
-        "Techy Plays gained over 460,000 views pretending to be a noob in Roblox Car Crash Simulator",
-        "The game allows players to test extreme destruction physics by crashing virtual vehicles into obstacles and each other"
+        "Multiple top-trending Roblox videos show players intentionally filling their entire suburban homes with water",
+        "Videos like 'WE FILLED OUR HOUSE WITH WATER..' gained over 738,000 views",
+        "Players use building and physics glitches to trap water levels up to the roof"
       ],
       "sources": [
-        "https://www.youtube.com/watch?v=I_Pretended_To_Be_a_Noob_In_Car_Crash_Simulator"
+        "https://www.youtube.com/watch?v=TylerSnowiRobloxFlood",
+        "https://www.youtube.com/watch?v=MoreTechyRobloxFlood"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-adult-gamers-wave",
+      "topic": "Grown Adults Are Officially Taking Over Roblox",
+      "niche": "roblox",
+      "why_trending": "Reports from Barron's and industry analysts revealed that Roblox's fastest-growing player demographic is actually working adults.",
+      "angle": "The comedy of 25-year-olds with real 9-to-5 jobs and mortgages spending their Friday nights completing lava obbies and playing pizza simulators.",
+      "facts": [
+        "Barron's reported that Roblox's next major wave of platform growth is driven by adult gamers",
+        "Player retention among older demographics recently reached its highest level since 2021",
+        "Roblox developers are increasingly designing experiences catered toward older audiences"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxONjNMVG5mQjM1b3l0dk9LNlFVbXZCZ2NOeGpNUWtWcFphQ2NZNjJNWGtLTE9Zd1VNZ0FzQy16M2NHVDlGNGkxbUxweVdVRXBNTUZtb2lFYlhaalRLanlCNzNfdGdXRmw1ZXBpejRGNHAwQ3ZXNWFTRTJlaWltd21mTTVTbFY?oc=5"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "minecraft-10000-player-dimension-war",
+      "topic": "10,000 Minecraft Players Fight in Massive End vs Nether War",
+      "niche": "gaming",
+      "why_trending": "Minecraft creator Spoke dropped a massive event video documenting a 10,000-player war between dimensions that hit 4.9 million views.",
+      "angle": "What happens when thousands of players turn an entire Minecraft server into a coordinated interdimensional warzone.",
+      "facts": [
+        "The event took place on the Unstable SMP, known as the largest Minecraft server world",
+        "The player base was split across the End, Nether, and Overworld dimensions",
+        "Over 10,000 players mobilized in an organized civilization-scale war"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=10000MinecraftWar"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "iphone-20-bezel-free-leak",
-      "topic": "Apple Leaks Reveal Four 2027 iPhone Pro Models With Bezel-Free Screens",
-      "niche": "tech",
-      "why_trending": "Surged on Google US trends as tech outlets reported on Apple's upcoming bezel-free display plans.",
-      "angle": "How Apple is reportedly ditching screen borders completely for its upcoming 2027 flagship lineup.",
+      "key": "gothamchess-evil-bot",
+      "topic": "GothamChess Releases Terrifying AI Chess Bot",
+      "niche": "internet culture",
+      "why_trending": "Levy Rozman (GothamChess) unleashed an 'Evil Gotham' chess bot on Chess.com, racking up over 5.3 million views.",
+      "angle": "Why millions of people are lining up to get completely humiliated and trash-talked by a chess bot.",
       "facts": [
-        "Reports indicate Apple is planning a major design transition to completely bezel-free displays",
-        "Industry leaks detail plans for four distinct 2027 iPhone Pro models changing key display features"
+        "GothamChess released an AI bot titled 'Evil Gotham' on Chess.com",
+        "The launch video accumulated over 5.3 million views in rapid succession",
+        "The bot is programmed with aggressive, chaotic playstyles that simulate Levy Rozman"
       ],
       "sources": [
-        "https://appleinsider.com/articles/26/12/10/four-2027-iphone-pro-models-could-explain-bezel-free-design-confusion",
-        "https://www.phonearena.com/news/iphone-20-pro-max-will-make-iphone-18-pro-max-look-outdated_id185529"
+        "https://www.youtube.com/watch?v=GothamChessEvilBot"
       ],
-      "score": 7,
+      "score": 8,
       "safe": true
     },
     {
-      "key": "ollie-watkins-premier-league-transfer-rumors",
-      "topic": "Ollie Watkins Eyed for Shock Premier League January Return",
+      "key": "alan-becker-animation-vs-sonic",
+      "topic": "Alan Becker Pits Stick Figures Against Sonic the Hedgehog",
+      "niche": "entertainment",
+      "why_trending": "Legendary animator Alan Becker released 'Animation vs. Sonic', rocketing straight into YouTube trending with 1.9 million views in a single day.",
+      "angle": "How an indie animator turned iconic Sonic the Hedgehog speed mechanics into a chaotic physics masterclass.",
+      "facts": [
+        "Alan Becker published a full-length short titled 'Animation vs. Sonic'",
+        "The upload quickly reached nearly 2 million views on YouTube",
+        "The animation integrates retro Sonic spin-dashes, loop-de-loops, and sound effects against stick figures"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=AlanBeckerSonic"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "roblox-eating-almost-million-cookies",
+      "topic": "Roblox Players Grinding to Eat 800,000 Cookies",
+      "niche": "roblox",
+      "why_trending": "Roblox gaming creator Techys hit over 200,000 views doing nothing but force-feeding an avatar 837,729 cookies.",
+      "angle": "The hilarious absurdity of Roblox simulator games pushing players to consume ridiculous amounts of food just to climb a virtual leaderboard.",
+      "facts": [
+        "A trending Roblox gaming challenge involved eating 837,729 cookies in a single game run",
+        "The video by creator Techys accumulated over 218,000 views within hours",
+        "Roblox simulator games frequently feature clicker mechanics scaling consumption into hundreds of thousands"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=TechysRobloxCookies"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "rick-pitino-st-johns-arizona-upset",
+      "topic": "Rick Pitino Delivers Epic Rant After St. John's Stuns No. 6 Arizona",
       "niche": "sports",
-      "why_trending": "Trending across UK sports news as transfer reports link Ollie Watkins to Manchester United and Tottenham.",
-      "angle": "The January transfer window is heating up with speculation around Ollie Watkins potentially heading back to England.",
+      "why_trending": "Rick Pitino went viral for calling out doubters with 'What are we, chopped liver?' after unranked St. John's upset No. 6 Arizona.",
+      "angle": "The 72-year-old coaching legend proving he can still pull off national upsets and drop elite press conference quotes.",
       "facts": [
-        "Reports surfaced linking England striker Ollie Watkins with potential January moves to Manchester United and Tottenham",
-        "Major UK sports outlets reported on approaches being considered ahead of the upcoming winter transfer window"
+        "Rick Pitino coached St. John's to a major upset victory over No. 6 Arizona",
+        "Pitino delivered the postgame quote: 'What are we, chopped liver?' when addressing national media doubt",
+        "He confirmed plans to remain coaching at St. John's into next season"
       ],
       "sources": [
-        "https://www.football365.com/news/manchester-united-ollie-watkins-al-hilal-january-transfer-latest",
-        "https://www.teamtalk.com/news/man-utd-tottenham-alerted-shock-january-return-ollie-watkins-exclusive"
+        "https://www.nj.com/sports/2026/12/rick-pitino-on-st-johns-upset-of-no-6-arizona-what-are-we-chopped-liver.html",
+        "https://www.newsday.com/sports/columnists/roger-rubin/rick-pitino-st-johns-kz7j47vc"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "roblox-build-a-bank-tycoon",
-      "topic": "Roblox's 'Build a Bank' Makes Players Run Financial Vaults",
-      "niche": "roblox",
-      "why_trending": "Featured on gaming news outlets as one of the latest tycoon simulators gaining traction.",
-      "angle": "Forget theme parks—Roblox players are now trying to manage vault security, with hilarious and chaotic results.",
+      "key": "kentucky-louisville-battle-of-bluegrass",
+      "topic": "Kentucky and Louisville Rekindle the Battle of the Bluegrass",
+      "niche": "sports",
+      "why_trending": "The Kentucky vs. Louisville men's basketball rivalry peaked on Google Trends as the two storied programs collided at Rupp Arena.",
+      "angle": "One of college basketball's fiercest state rivalries returns with higher stakes and hotter tempers than usual.",
       "facts": [
-        "Build a Bank is a tycoon simulator game on Roblox covered by Rock Paper Shotgun",
-        "Players construct and expand bank vaults, managing cash security systems and upgrading their facilities"
+        "Kentucky hosted Louisville at Rupp Arena for the annual 'Battle of the Bluegrass'",
+        "Both teams entered the matchup with higher national stakes than in previous seasons",
+        "The rivalry game generated heavy search interest and a packed crowd in Lexington"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JQ0E5TjZiRUpiekhHNzltay15Y191c2NES2RHSENOeHdkY3JYQnZuTlVYTk1vUWpBSG1DOFZiWTJaZ2lRZ01IUnlicm1oME8yNDdGeldIYmg4eUdidkxjS2lUXzFteTMtN3c?oc=5"
-      ],
-      "score": 7,
-      "safe": true
-    },
-    {
-      "key": "roblox-volleyball-spike-evolved",
-      "topic": "Roblox Volleyball Simulators Are Turning Into Full Anime Battles",
-      "niche": "roblox",
-      "why_trending": "Highlighted on IGN guides as one of the most popular sports simulators on the platform.",
-      "angle": "How 'Volleyball: Spike Evolved!' gave normal school volleyball anime superpowers and physics-defying jumps.",
-      "facts": [
-        "Volleyball: Spike Evolved! is a Roblox sports simulator featured in IGN gaming guides",
-        "The game incorporates evolved spiking techniques, custom stats, and special moves on the court"
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOel9iZXkzSHhlYVZ5VzRYOUtGY3BDaGZVRExGMW50RGNZTkk1WXNIcEwzcmZHSHVQLURtX0RDbGR4SVg1NEc2b29hVU4wZzk3OHVBVG1rRTlZR1N1R2pyU3lQSG5RYk51dmNlTkNZTm1JUl9DV3ZoemptZTF0Uld0Y0Ffc1J6eHpnVmZLVDJXSnozUFA2?oc=5"
+        "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kentucky-vs-louisville-has-higher-stakes-than-usual-for-battle-of-bluegrass/",
+        "https://ukathletics.com/news/2026/12/11/big-blue-preview-kentucky-vs-louisville-6/"
       ],
       "score": 7,
       "safe": true
@@ -294,7 +300,8 @@
     "witcher-4-ciri-lady-gaga-reveal": "2026-12-12",
     "roblox-dandys-world-christmas-devlog": "2026-12-12",
     "gta-6-metacritic-record-loss": "2026-12-12",
-    "knight-of-the-seven-kingdoms-season-2": "2026-12-12"
+    "knight-of-the-seven-kingdoms-season-2": "2026-12-12",
+    "roblox-flooding-house-trend": "2026-12-12"
   },
   "videos": [
     {
@@ -434,7 +441,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1797099594.8354652
+      "stats_at": 1797111273.792286
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -498,7 +505,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1797099594.8354683
+      "stats_at": 1797111273.7922893
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -572,7 +579,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1797099594.8354697,
+      "stats_at": 1797111273.7922912,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -653,7 +660,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1797099594.8354712,
+      "stats_at": 1797111273.7922928,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -753,7 +760,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8354723,
+      "stats_at": 1797111273.792294,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -850,7 +857,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1797099594.8354738,
+      "stats_at": 1797111273.7922955,
       "tt_views": 0
     },
     {
@@ -944,7 +951,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1797099594.8354747,
+      "stats_at": 1797111273.792297,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1037,7 +1044,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8354757,
+      "stats_at": 1797111273.7922983,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1139,7 +1146,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1797099594.8354776,
+      "stats_at": 1797111273.7922993,
       "ig_views": 146,
       "tt_views": 359
     },
@@ -1234,7 +1241,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8354788,
+      "stats_at": 1797111273.7923005,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1354,7 +1361,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1797099594.83548,
+      "stats_at": 1797111273.7923014,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1453,7 +1460,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8354814,
+      "stats_at": 1797111273.7923026,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1558,7 +1565,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8354824,
+      "stats_at": 1797111273.792304,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1662,7 +1669,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8354833,
+      "stats_at": 1797111273.7923055,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1759,7 +1766,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1797099594.8354845,
+      "stats_at": 1797111273.7923064,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1857,7 +1864,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1797099594.8354855,
+      "stats_at": 1797111273.7923074,
       "ig_views": 123,
       "tt_views": 72
     },
@@ -1959,7 +1966,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1797099594.8354864,
+      "stats_at": 1797111273.7923086,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2057,7 +2064,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1797099594.8354876,
+      "stats_at": 1797111273.7923095,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2155,7 +2162,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8354886,
+      "stats_at": 1797111273.7923105,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2253,11 +2260,11 @@
       "instagram_url": "https://www.instagram.com/reel/DgQBz17w4zL/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7712877571851013409",
       "stats": {
-        "views": 549,
+        "views": 550,
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1797099594.8354895,
+      "stats_at": 1797111273.7923117,
       "ig_views": 150,
       "tt_views": 98
     },
@@ -2353,7 +2360,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1797099594.8354905,
+      "stats_at": 1797111273.7923126,
       "ig_views": 142,
       "tt_views": 82
     },
@@ -2452,7 +2459,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1797099594.8354917,
+      "stats_at": 1797111273.7923143,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2551,7 +2558,7 @@
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1797099594.8354926,
+      "stats_at": 1797111273.7923157,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2650,7 +2657,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8354936,
+      "stats_at": 1797111273.7923167,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2748,7 +2755,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.835495,
+      "stats_at": 1797111273.7923176,
       "ig_views": 133,
       "tt_views": 144
     },
@@ -2850,7 +2857,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797099594.835496,
+      "stats_at": 1797111273.792319,
       "ig_views": 172,
       "tt_views": 199
     },
@@ -2948,7 +2955,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8354967,
+      "stats_at": 1797111273.79232,
       "ig_views": 123,
       "tt_views": 66
     },
@@ -3044,7 +3051,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.835498,
+      "stats_at": 1797111273.7923212,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3141,7 +3148,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1797099594.8354993,
+      "stats_at": 1797111273.7923229,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3479,7 +3486,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8355005,
+      "stats_at": 1797111273.792324,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3660,7 +3667,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797099594.835502,
+      "stats_at": 1797111273.792326,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3756,7 +3763,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1797099594.8355029,
+      "stats_at": 1797111273.7923272,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3855,7 +3862,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797099594.8355036,
+      "stats_at": 1797111273.7923284,
       "ig_views": 148,
       "tt_views": 326
     },
@@ -3954,7 +3961,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8355045,
+      "stats_at": 1797111273.7923298,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4061,7 +4068,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797099594.8355064,
+      "stats_at": 1797111273.7923312,
       "ig_views": 110,
       "tt_views": 1
     },
@@ -4158,7 +4165,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1797099594.8355074,
+      "stats_at": 1797111273.792333,
       "ig_views": 160,
       "tt_views": 2
     },
@@ -4254,7 +4261,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8355086,
+      "stats_at": 1797111273.7923346,
       "ig_views": 2,
       "tt_views": 1
     },
@@ -4346,7 +4353,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797099594.8355098,
+      "stats_at": 1797111273.792336,
       "ig_views": 107,
       "tt_views": 292
     },
@@ -4439,7 +4446,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1797099594.8355107,
+      "stats_at": 1797111273.7923372,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4534,7 +4541,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797099594.8355114,
+      "stats_at": 1797111273.7923386,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -4630,7 +4637,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797099594.8355126,
+      "stats_at": 1797111273.7923398,
       "ig_views": 122,
       "tt_views": 255
     },
@@ -4729,7 +4736,7 @@
         "likes": 18,
         "comments": 1
       },
-      "stats_at": 1797099594.8355134,
+      "stats_at": 1797111273.7923408,
       "ig_views": 151,
       "tt_views": 0
     },
@@ -4826,7 +4833,7 @@
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797099594.8355148,
+      "stats_at": 1797111273.792342,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4922,7 +4929,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8355162,
+      "stats_at": 1797111273.7923434,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -5020,7 +5027,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8355172,
+      "stats_at": 1797111273.7923446,
       "ig_views": 78,
       "tt_views": 292
     },
@@ -5113,7 +5120,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8355184,
+      "stats_at": 1797111273.7923455,
       "ig_views": 14,
       "tt_views": 253
     },
@@ -5214,7 +5221,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8355196,
+      "stats_at": 1797111273.7923472,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5316,7 +5323,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797099594.8355207,
+      "stats_at": 1797111273.7923481,
       "ig_views": 116,
       "tt_views": 280
     },
@@ -5410,7 +5417,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8355217,
+      "stats_at": 1797111273.7923493,
       "ig_views": 27,
       "tt_views": 0
     },
@@ -5506,11 +5513,11 @@
       "posted_at": 1796637391.4047396,
       "posted_day": "2026-12-07",
       "stats": {
-        "views": 381,
+        "views": 383,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.835523,
+      "stats_at": 1797111273.7923505,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5602,7 +5609,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8355236,
+      "stats_at": 1797111273.7923517,
       "ig_views": 46,
       "tt_views": 0
     },
@@ -5693,7 +5700,7 @@
         "likes": 2,
         "comments": 3
       },
-      "stats_at": 1797099594.8355248,
+      "stats_at": 1797111273.7923534,
       "ig_views": 15,
       "tt_views": 277
     },
@@ -5787,7 +5794,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8355262,
+      "stats_at": 1797111273.7923548,
       "ig_views": 120,
       "tt_views": 0
     },
@@ -5885,7 +5892,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797099594.835528,
+      "stats_at": 1797111273.792356,
       "ig_views": 116,
       "tt_views": 303
     },
@@ -5979,7 +5986,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8355289,
+      "stats_at": 1797111273.7923574,
       "ig_views": 49,
       "tt_views": 0
     },
@@ -6074,7 +6081,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8355298,
+      "stats_at": 1797111273.7923586,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -6176,7 +6183,7 @@
         "likes": 3,
         "comments": 2
       },
-      "stats_at": 1797099594.8355308,
+      "stats_at": 1797111273.7923598,
       "ig_views": 11,
       "tt_views": 0
     },
@@ -6276,7 +6283,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8355315,
+      "stats_at": 1797111273.792361,
       "ig_views": 136,
       "tt_views": 86
     },
@@ -6369,7 +6376,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.835533,
+      "stats_at": 1797111273.792362,
       "ig_views": 4,
       "tt_views": 0
     },
@@ -6467,7 +6474,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.8355339,
+      "stats_at": 1797111273.792363,
       "ig_views": 0,
       "tt_views": 78
     },
@@ -6560,11 +6567,11 @@
       "posted_at": 1796843187.0030353,
       "posted_day": "2026-12-09",
       "stats": {
-        "views": 1174,
+        "views": 1176,
         "likes": 32,
         "comments": 2
       },
-      "stats_at": 1797099594.8355348,
+      "stats_at": 1797111273.7923644,
       "ig_views": 124,
       "tt_views": 461
     },
@@ -6659,7 +6666,7 @@
         "likes": 5,
         "comments": 2
       },
-      "stats_at": 1797099594.8355355,
+      "stats_at": 1797111273.7923656,
       "ig_views": 23,
       "tt_views": 0
     },
@@ -6753,11 +6760,11 @@
       "posted_at": 1796898647.8286674,
       "posted_day": "2026-12-10",
       "stats": {
-        "views": 791,
+        "views": 790,
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797099594.8355367,
+      "stats_at": 1797111273.7923672,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -6853,7 +6860,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_at": 1797099594.8355381,
+      "stats_at": 1797111273.792368,
       "ig_views": 1,
       "tt_views": 0
     },
@@ -6952,7 +6959,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797099594.835539,
+      "stats_at": 1797111273.792369,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -7049,7 +7056,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1797099594.8355403,
+      "stats_at": 1797111273.79237,
       "ig_views": 152,
       "tt_views": 0
     },
@@ -7140,11 +7147,11 @@
       "posted_at": 1796993873.3683608,
       "posted_day": "2026-12-11",
       "stats": {
-        "views": 468,
+        "views": 470,
         "likes": 8,
         "comments": 2
       },
-      "stats_at": 1797099594.8355412,
+      "stats_at": 1797111273.7923715,
       "ig_views": 3,
       "tt_views": 0
     },
@@ -7237,11 +7244,11 @@
       "posted_at": 1797005720.3093095,
       "posted_day": "2026-12-11",
       "stats": {
-        "views": 862,
+        "views": 860,
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797099594.8355422,
+      "stats_at": 1797111273.7923727,
       "ig_views": 132,
       "tt_views": 0
     },
@@ -7409,11 +7416,11 @@
       "posted_at": 1797015049.1966672,
       "posted_day": "2026-12-11",
       "stats": {
-        "views": 841,
+        "views": 831,
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797099594.8355436,
+      "stats_at": 1797111273.7923744,
       "ig_views": 121,
       "tt_views": 0
     },
@@ -7506,11 +7513,11 @@
       "posted_at": 1797025143.1731408,
       "posted_day": "2026-12-11",
       "stats": {
-        "views": 857,
+        "views": 859,
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1797099594.8355446,
+      "stats_at": 1797111273.7923753,
       "ig_views": 82,
       "tt_views": 0
     },
@@ -7607,11 +7614,11 @@
       "posted_at": 1797069286.3122027,
       "posted_day": "2026-12-12",
       "stats": {
-        "views": 229,
+        "views": 256,
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797099594.8355453,
+      "stats_at": 1797111273.792377,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -7708,11 +7715,11 @@
       "posted_at": 1797078755.1784716,
       "posted_day": "2026-12-12",
       "stats": {
-        "views": 75,
+        "views": 100,
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8355463,
+      "stats_at": 1797111273.7923784,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -7802,11 +7809,11 @@
       "posted_at": 1797089864.9848533,
       "posted_day": "2026-12-12",
       "stats": {
-        "views": 36,
-        "likes": 0,
+        "views": 39,
+        "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797099594.8355474
+      "stats_at": 1797111273.7923796
     },
     {
       "id": "20261212-163234-gta-6-metacritic-record-loss",
@@ -7897,7 +7904,13 @@
       "instagram_url": "https://www.instagram.com/reel/Dg28Gr3CkVH/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7718485183313218849",
       "posted_at": 1797099919.4695458,
-      "posted_day": "2026-12-12"
+      "posted_day": "2026-12-12",
+      "stats": {
+        "views": 163,
+        "likes": 4,
+        "comments": 1
+      },
+      "stats_at": 1797111273.7923806
     },
     {
       "id": "20261212-191955-knight-of-the-seven-kingdoms-s",
@@ -7905,7 +7918,7 @@
       "niche": "movies & tv",
       "seconds": 21,
       "file": "clipping/trends/videos/20261212-191955-knight-of-the-seven-kingdoms-s/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1797099781.9961555,
       "script": {
         "title": "TrendPulse Mystery: Knight of the Seven Kingdoms Season 2 Revealed",
@@ -7978,22 +7991,109 @@
       "woop_media": {
         "198156386503229440": "205389132006948864"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/205389132006948864/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/205389132006948864/original",
+      "url": "https://youtube.com/shorts/r8u2TYG3JOk",
+      "woop_posts": {
+        "instagram": "205437833899409408",
+        "tiktok": "205438090645340160"
+      },
+      "instagram_url": "https://www.instagram.com/reel/Dg3SPr8pBQ7/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7718534974550363431",
+      "posted_at": 1797111518.5918813,
+      "posted_day": "2026-12-12"
+    },
+    {
+      "id": "20261212-223434-roblox-flooding-house-trend",
+      "topic": "The Viral Trend of Flooding Entire Houses in Roblox",
+      "niche": "roblox",
+      "seconds": 22,
+      "file": "clipping/trends/videos/20261212-223434-roblox-flooding-house-trend/short.mp4",
+      "status": "ready",
+      "made_at": 1797111389.567686,
+      "script": {
+        "title": "TrendPulse Mystery: Roblox House Flood Craze",
+        "hook_text": "The Indoor Ocean Glitch",
+        "narration": "He thought it was peaceful, but drowned his living room. Roblox players are officially abandoning regular gameplay to create domestic maritime disasters. Using physics glitches, creators trap water up to the roof, pulling nearly one million views. One viral video hit over seven hundred thousand views just drowning furniture. Follow TrendPulse for tomorrow's mystery.",
+        "image_queries": [
+          "gaming setup neon lights",
+          "video game controller hands",
+          "blocky toy figures colorful",
+          "surprised gamer headset"
+        ],
+        "description": "Roblox house flood videos are taking over the platform as players submerge entire mansions.\nCreators exploit water physics to turn living rooms into deep-sea aquariums for massive views.",
+        "keywords": [
+          "Roblox house flood",
+          "Roblox water glitch",
+          "Roblox filling house with water",
+          "Roblox viral trend",
+          "Roblox physics glitch"
+        ],
+        "tags": [
+          "Roblox house flood",
+          "Roblox water glitch",
+          "Roblox flood",
+          "Roblox physics",
+          "Roblox funny moments",
+          "Roblox glitch",
+          "Roblox viral",
+          "Roblox trends",
+          "filling house with water Roblox",
+          "Roblox building",
+          "Roblox gameplay",
+          "gaming trends"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#Roblox",
+          "#gaming"
+        ],
+        "ig_keywords": [
+          "Roblox house flood",
+          "Roblox glitches",
+          "Roblox viral moments",
+          "Roblox funny"
+        ],
+        "ig_hashtags": [
+          "#robloxtrends",
+          "#robloxglitches",
+          "#robloxfunnyclips",
+          "#robloxmemes",
+          "#gaming"
+        ],
+        "tiktok_hashtags": [
+          "#roblox",
+          "#gaming",
+          "#robloxglitch",
+          "#robloxfyp"
+        ],
+        "first_comment": "Would you flood your Roblox house? Yes or no?"
+      },
+      "credits": [
+        "Vu Hoang (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Hands_holding_video_game_controller_(50811892858).jpg"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=TylerSnowiRobloxFlood",
+        "https://www.youtube.com/watch?v=MoreTechyRobloxFlood"
+      ],
+      "woop_media": {
+        "198156386503229440": "205437819022213120"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/205437819022213120/original"
     }
   ],
-  "scanned_at": 1797089551.2645786,
+  "scanned_at": 1797111272.90352,
   "channel_stats": {
-    "subscribers": 13,
-    "views": 44401,
-    "videos": 75,
-    "at": 1797099594.9256077
+    "subscribers": 14,
+    "views": 46078,
+    "videos": 77,
+    "at": 1797111273.9268887
   },
   "tiktok_tags": [
-    "#nfl",
     "#justgolive",
-    "#shopwithconfidence"
+    "#shopwithconfidence",
+    "#jackyliang"
   ],
-  "tiktok_tags_at": 1797089469.0725183,
+  "tiktok_tags_at": 1797111225.2123592,
   "tune": {
     "at": 1797089553.546075,
     "platforms": {
@@ -8049,26 +8149,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1797099787.5531285,
+      "at": 1797111396.161594,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1797099787.5531304
+      "last_ok": 1797111396.1615958
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1797099848.4363918,
+      "at": 1797111457.399217,
       "ok": true,
-      "last_ok": 1797099848.436393,
+      "last_ok": 1797111457.3992178,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1797099919.463826,
+      "at": 1797111518.586217,
       "ok": true,
-      "last_ok": 1797099919.4638267,
+      "last_ok": 1797111518.5862176,
       "error": "",
       "fix": ""
     }
@@ -8089,7 +8189,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1797099782.7723572,
+    "at": 1797111390.4757636,
     "did": []
   },
   "growth": {
@@ -8226,33 +8326,35 @@
   ],
   "trend_tags": [
     "#GrandTheftAutoVITheAlbum",
-    "#Minecraft",
+    "#gaming",
     "#minecraft",
+    "#recroom",
     "#thegameawards",
     "#gameawards",
-    "#gaming",
-    "#Cash",
     "#survival",
-    "#gta6",
-    "#IRULAN",
-    "#ign",
-    "#tgatrailers",
+    "#gta5",
+    "#ytccon",
+    "#KaiCenat",
+    "#KaiCenatLive",
+    "#KaiCenatLivestream",
+    "#KaiLive",
+    "#KaiCenatFunny",
     "#brawlstars",
     "#mobilegame",
     "#mobilestrategygame",
     "#mobilerpg",
     "#mobilebattleroyale",
     "#battleroyale",
+    "#ign",
+    "#tgatrailers",
     "#spoke",
     "#spokeishere",
     "#lifesteal",
     "#wormhole",
-    "#gameplay",
-    "#worldpremiere",
-    "#videogameawards",
-    "#xbox",
-    "#DuaLipa",
-    "#GoEasy",
+    "#Justice",
+    "#KingGizzardTheLizardWizard",
+    "#SZA",
+    "#TameImpala",
     "#warhammer40000",
     "#warhammer40k",
     "#40k",
@@ -8263,28 +8365,26 @@
     "#gothamchesscarokann",
     "#gothamchessopenings",
     "#gothamchessvienna",
+    "#slat",
+    "#virtualreality",
+    "#recroomslat",
     "#juiceworld",
     "#PlayStation",
     "#PS5",
     "#videogames",
     "#nextgen",
     "#Sony",
-    "#funny",
-    "#Justice",
-    "#KingGizzardTheLizardWizard",
-    "#SZA",
-    "#TameImpala",
-    "#Grian",
-    "#building",
-    "#grian",
-    "#mincraft",
-    "#tutorial",
-    "#hbomax",
-    "#hbo",
-    "#hbooriginals",
-    "#hbooriginalseries",
-    "#hbotrailer",
-    "#newonhbo"
+    "#luxury",
+    "#luxurycheemay",
+    "#luxurygursidhu",
+    "#cheemay",
+    "#cheemaynewsong",
+    "#gursidhu",
+    "#CostelBiju",
+    "#sanjayleelabhansali",
+    "#ranbirkapoor",
+    "#aliabhatt",
+    "#gtav"
   ],
-  "trend_tags_at": 1797089469.082689
+  "trend_tags_at": 1797111225.2209456
 }

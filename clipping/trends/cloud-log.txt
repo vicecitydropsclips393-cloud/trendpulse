@@ -1,10 +1,3 @@
-[2026-12-03 14:37:30] make FAILED for 'Cornell University Just Created an Official Roblox Club': not enough verified facts for this topic
-[2026-12-03 14:37:34] YouTube: https://youtube.com/shorts/14SPjAN2-MM
-[2026-12-03 14:38:35] Instagram: https://www.instagram.com/reel/DgfQReipSUg/
-[2026-12-03 14:39:56] TikTok: https://www.tiktok.com/@trendpulse3767/video/7715071856004369703
-[2026-12-03 14:39:56] POSTED 20261203-120140-star-wars-starfighter-ryan-gos: https://youtube.com/shorts/14SPjAN2-MM
-[2026-12-03 17:43:49] roblox trends: 26 items
-[2026-12-03 20:18:37] roblox trends: 26 items
 [2026-12-03 20:21:07] scan: 133 trend items -> 12 topics: EA Motive Formally Unveils Marvel's Iron Man Video Game for 2027; Warren Buffett Refused to Lend His Daughter $41K for a Kitchen Remodel; Netflix and WIT Studio Drop Official Trailer for 'THE ONE PIECE'; Taco Bell Brings Overseas Hit 'Butter Chicken Chalupa' to US; Creators Are Getting Terrified by 'Suzy Says' Horror Trend; Roblox Players Spend Hours Cutting Boulders for a 0.0001% Drop
 [2026-12-03 20:22:42] fact-check removed: ['Thousands are spending endless hours slicing virtual boulders in Roblox just to find out why.', 'Top creators stream continuous rock grinding for a tiny drop rate.']
 [2026-12-03 20:24:21] made 20261203-202108-roblox-cut-a-rock-obsession (21s): Roblox Players Spend Hours Cutting Boulders
@@ -298,3 +291,10 @@
 [2026-12-12 19:24:08] Instagram: https://www.instagram.com/reel/Dg28Gr3CkVH/
 [2026-12-12 19:25:19] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718485183313218849
 [2026-12-12 19:25:19] POSTED 20261212-163234-gta-6-metacritic-record-loss: https://youtube.com/shorts/PHHnEmRw1V4
+[2026-12-12 22:33:27] roblox trends: 27 items
+[2026-12-12 22:34:32] scan: 135 trend items -> 12 topics: Kai Cenat Livestreams With Marvel Avengers Cast; Star Wars Knights of the Old Republic Remake Resurfaces; PlayStation Reveals God of War Laufey Story Trailer; Avengers: Doomsday Finishes Early as Russo Brothers Beg Fans Not to Spoil; The Viral Trend of Flooding Entire Houses in Roblox; Grown Adults Are Officially Taking Over Roblox
+[2026-12-12 22:36:29] made 20261212-223434-roblox-flooding-house-trend (22s): TrendPulse Mystery: Roblox House Flood Craze
+[2026-12-12 22:36:36] YouTube: https://youtube.com/shorts/r8u2TYG3JOk
+[2026-12-12 22:37:37] Instagram: https://www.instagram.com/reel/Dg3SPr8pBQ7/
+[2026-12-12 22:38:38] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718534974550363431
+[2026-12-12 22:38:38] POSTED 20261212-191955-knight-of-the-seven-kingdoms-s: https://youtube.com/shorts/r8u2TYG3JOk
