@@ -176,3 +176,5 @@
 [2026-12-12 15:02:07] comment added on auto-20261212-064318 (AruQ46DTpvE)
 [2026-12-12 15:02:08] comment added on auto-20261212-085606 (pLarTbU4Ja8)
 [2026-12-12 15:02:11] [auto] scheduled 20261212-145935 -> https://youtube.com/shorts/eETFRCDfbH4 public Sun 13 Dec 06:30 Berlin
+[2026-12-12 17:23:05] [auto] made 20261212-171926 (43.0s): Students-nu Puthiya Rule! 🎓 Germany Part-Time Work Limits #shorts
+[2026-12-12 17:23:07] [auto] scheduled 20261212-171926 -> https://youtube.com/shorts/VLsKxvv40Ro public Sun 13 Dec 08:30 Berlin

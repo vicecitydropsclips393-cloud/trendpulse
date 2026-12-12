@@ -6920,6 +6920,162 @@
     ]
    },
    "youtube_id": "eETFRCDfbH4"
+  },
+  {
+   "id": "20261212-171926",
+   "status": "scheduled",
+   "made_at": 1797092366.10328,
+   "topic": "Student Part-Time Job 140 Days Rule in Germany",
+   "title": "Students-nu Puthiya Rule! 🎓 Germany Part-Time Work Limits #shorts",
+   "script": {
+    "topic": "Student Part-Time Job 140 Days Rule in Germany",
+    "title": "Students-nu Puthiya Rule! 🎓 Germany Part-Time Work Limits #shorts",
+    "desc": "Germany-yil study cheyyunna students-nu ippo 140 full days work cheyyam! Official rules and hourly minimum salary explained in Malayalam.",
+    "tags": [
+     "germany student part time job",
+     "study in germany malayalam",
+     "germany 140 days rule",
+     "werkstudent malayalam",
+     "germany student visa malayalam",
+     "kerala to germany",
+     "germany part time salary"
+    ],
+    "broll": [
+     "German university students campus walking",
+     "student working in cafe counter Europe",
+     "warehouse worker scanning parcels Germany",
+     "young person checking euro banknotes"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "STUDENTS-NU JOLI?",
+         "size": 105
+        },
+        {
+         "t": "140 DAYS RULE!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പഠിക്കുമ്പോൾ എത്ര ദിവസം ജോലി ചെയ്യാം? പുതിയ റൂൾ അറിയാമോ?",
+      "cap": "Germany-yil padikkumbol ethra divasam joli cheyyam? Puthiya rule ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "OLD: 120 DAYS",
+         "size": 84
+        },
+        {
+         "t": "NOW: 140 DAYS!",
+         "size": 130
+        },
+        {
+         "t": "Allenkil 280 half days",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "പണ്ട് 120 ദിവസമായിരുന്നു. ഇപ്പോൾ വർഷത്തിൽ 140 ഫുൾ ഡേയ്സ് ജോലി ചെയ്യാം!",
+      "cap": "Pandu 120 days aayirunnu. Ippol varshathil 140 full days work cheyyam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "CLASS TIME-IL",
+         "size": 90
+        },
+        {
+         "t": "MAX 20 HOURS/WEEK",
+         "size": 105
+        },
+        {
+         "t": "Padippu aanu main!",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "ക്ലാസ് ഉള്ളപ്പോൾ ആഴ്ചയിൽ മാക്സിമം 20 മണിക്കൂർ മാത്രമേ ജോലി ചെയ്യാവൂ, കേട്ടോ.",
+      "cap": "Class ullappol aazhchayil maximum 20 hours maathrame work cheyyavoo, ketto."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "SEMESTER BREAK",
+         "size": 110
+        },
+        {
+         "t": "FULL TIME WORK!",
+         "size": 120
+        },
+        {
+         "t": "20 hours limit illa",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "പക്ഷേ സെമസ്റ്റർ അവധിക്ക് 20 മണിക്കൂർ ലിമിറ്റ് ഇല്ല. ഫുൾ ടൈം വർക്ക് ചെയ്യാം!",
+      "cap": "Pakshe semester avadhikku 20 hours limit illa. Full time work cheyyam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "lines": [
+        {
+         "t": "MINIMUM WAGE",
+         "size": 110
+        },
+        {
+         "t": "€12.82 / HOUR",
+         "size": 130
+        },
+        {
+         "t": "Maasam living cost kittum",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "മിനിമം വേജ് മണിക്കൂറിന് 12 യൂറോയ്ക്ക് മുകളിലാണ്. സ്വന്തം ചിലവ് തനിയെ നടക്കും!",
+      "cap": "Minimum wage hour-nu 12 euro-kk mukalilaanu. Swantham chilavu thaniye nadakkum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 130
+        },
+        {
+         "t": "Germany padikkan pokunnava",
+         "size": 58
+        }
+       ]
+      },
+      "ml": "ജർമ്മനി പഠനം മനസ്സിലുള്ളവർ ഈ റൂൾ മറക്കാതിരിക്കാൻ ഇപ്പോൾ തന്നെ സേവ് ചെയ്യൂ!",
+      "cap": "Germany padanam manassilullavar ee rule marakkaathirikkan ippol thanne save cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "VLsKxvv40Ro"
   }
  ],
  "analysis": {
