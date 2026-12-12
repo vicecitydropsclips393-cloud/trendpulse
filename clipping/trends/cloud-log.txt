@@ -1,9 +1,3 @@
-[2026-12-03 12:04:56] made 20261203-120140-star-wars-starfighter-ryan-gos (20s): Star Wars Starfighter Trailer Reveals Ryan Gosling Casting
-[2026-12-03 12:05:01] YouTube: https://youtube.com/shorts/cF5JAY3_69c
-[2026-12-03 12:06:02] Instagram: https://www.instagram.com/reel/Dge-06AiQ-s/
-[2026-12-03 12:07:14] TikTok: https://www.tiktok.com/@trendpulse3767/video/7715032560593620257
-[2026-12-03 12:07:14] POSTED 20261202-202000-fujifilm-xt6-camera: https://youtube.com/shorts/cF5JAY3_69c
-[2026-12-03 14:37:30] fact-check returned too little text - topic skipped as too thin
 [2026-12-03 14:37:30] make FAILED for 'Cornell University Just Created an Official Roblox Club': not enough verified facts for this topic
 [2026-12-03 14:37:34] YouTube: https://youtube.com/shorts/14SPjAN2-MM
 [2026-12-03 14:38:35] Instagram: https://www.instagram.com/reel/DgfQReipSUg/
@@ -298,3 +292,9 @@
 [2026-12-12 16:36:33] Instagram: https://www.instagram.com/reel/Dg2o7iUhBbV/
 [2026-12-12 16:37:44] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718441932048911655
 [2026-12-12 16:37:44] POSTED 20261212-132752-roblox-dandys-world-christmas-: https://youtube.com/shorts/ApehWcOGtAY
+[2026-12-12 19:21:37] fact-check removed: ['Fans thought Westeros was quiet (unsupported)', 'teaser dropped out of nowhere (unsupported)', 'references to Westeros (Westeros is not mentioned in the sources)', "Follow TrendPulse for tomorrow's mystery (replaced with looping line)"]
+[2026-12-12 19:23:01] made 20261212-191955-knight-of-the-seven-kingdoms-s (21s): TrendPulse Mystery: Knight of the Seven Kingdoms Season 2 Revealed
+[2026-12-12 19:23:07] YouTube: https://youtube.com/shorts/PHHnEmRw1V4
+[2026-12-12 19:24:08] Instagram: https://www.instagram.com/reel/Dg28Gr3CkVH/
+[2026-12-12 19:25:19] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718485183313218849
+[2026-12-12 19:25:19] POSTED 20261212-163234-gta-6-metacritic-record-loss: https://youtube.com/shorts/PHHnEmRw1V4
