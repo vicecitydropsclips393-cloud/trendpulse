@@ -1,12 +1,3 @@
-[2026-12-02 11:52:29] roblox trends: 25 items
-[2026-12-02 14:26:34] roblox trends: 25 items
-[2026-12-02 17:36:37] roblox trends: 25 items
-[2026-12-02 17:37:47] scan: 130 trend items -> 12 topics: The Wild AI Race to Unofficially Port GTA 6 to PC; Roblox Now Lets You Load Games Directly In Your Web Browser; Players Are Already Recreating GTA 6 Inside Roblox; Fujifilm Just Dropped the X-T6 Camera With a Weird Secret Weapon; 100 Climate Experts Just Ran a 'Wargame' for the Collapse of Earth's Vital Ocean Current; Ryan Gosling is Starring in a Brand New Star Wars Movie
-[2026-12-02 17:39:53] fact-check removed: ['Publishers just nuked 7,900 repositories to stop an unauthorized computer version']
-[2026-12-02 17:41:11] made 20261202-173748-gta-6-pc-clone-race (20s): GTA 6 PC Port Race Sparks Digital War
-[2026-12-02 17:43:47] fact-check removed: ['zero desktop downloads', 'no crashing installers', 'zero excuses when your squad says hop on', 'Engineers somehow crammed the entire engine into a browser tab']
-[2026-12-02 17:45:01] made 20261202-174111-roblox-browser-loading (19s): Roblox browser beta lets you play instantly
-[2026-12-02 17:45:09] YouTube: https://youtube.com/shorts/D-3zC5bekBY
 [2026-12-02 17:46:10] Instagram: https://www.instagram.com/reel/DgdA9LvhdUi/
 [2026-12-02 17:47:54] TikTok: https://www.tiktok.com/@trendpulse3767/video/7714749170589977889
 [2026-12-02 17:47:54] POSTED 20261202-173748-gta-6-pc-clone-race: https://youtube.com/shorts/D-3zC5bekBY
@@ -298,3 +289,12 @@
 [2026-12-11 22:37:51] Instagram: https://www.instagram.com/reel/Dg0tgcNzh0m/
 [2026-12-11 22:39:03] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718163987967380769
 [2026-12-11 22:39:03] POSTED 20261211-194624-roblox-slipping-in-bathroom-ga: https://youtube.com/shorts/s1Y8ilKAZJI
+[2026-12-12 10:48:58] roblox source google news failed: not well-formed (invalid token): line 1, column 252
+[2026-12-12 10:48:59] roblox trends: 4 items
+[2026-12-12 10:49:56] scan: 112 trend items -> 12 topics: The Witcher 4 Officially Revealed Starring Ciri and Lady Gaga; HBO Max Drops Teaser for A Knight of the Seven Kingdoms Season 2; Star Wars Knights of the Old Republic Remake Returns Under Saber Interactive; Roblox Dandy's World Christmas 2026 Devlog Blows Up; Kingdom Hearts IV Shows Off Haunted Mansion and Final Fantasy's Vincent; BioShock: Memento Mori Officially Unveiled
+[2026-12-12 10:50:38] fact-check removed: ['Claim that gamers expected Geralt']
+[2026-12-12 10:51:59] made 20261212-104957-witcher-4-ciri-lady-gaga-revea (22s): TrendPulse Mystery: Witcher 4 Lady Gaga Shock
+[2026-12-12 10:52:04] YouTube: https://youtube.com/shorts/pe5-WoimO9w
+[2026-12-12 10:53:35] Instagram: https://www.instagram.com/reel/Dg2BrsoJbLe/
+[2026-12-12 10:54:46] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718353550354517287
+[2026-12-12 10:54:46] POSTED 20261211-223426-injustice-3-revealed-the-game-: https://youtube.com/shorts/pe5-WoimO9w
