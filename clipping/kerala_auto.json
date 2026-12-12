@@ -6677,6 +6677,131 @@
     ]
    },
    "youtube_id": "pLarTbU4Ja8"
+  },
+  {
+   "id": "20261212-114722",
+   "status": "scheduled",
+   "made_at": 1797072442.329189,
+   "topic": "Probezeit Probation Period Rules in Germany",
+   "title": "Germany-yil Joli Kittiyal 6 Maasam Scene Aano? 💼 Probezeit Rules #shorts",
+   "script": {
+    "topic": "Probezeit Probation Period Rules in Germany",
+    "title": "Germany-yil Joli Kittiyal 6 Maasam Scene Aano? 💼 Probezeit Rules #shorts",
+    "desc": "Germany job probation period (Probezeit) explained in simple Malayalam. Notice period and job security rules for Malayalis moving to Germany.",
+    "tags": [
+     "GermanyMalayalam",
+     "JobsInGermany",
+     "ProbezeitGermany",
+     "KeralaToGermany",
+     "MalayalisInGermany",
+     "GermanyJobVisa"
+    ],
+    "broll": [
+     "German modern office",
+     "colleagues shaking hands Germany",
+     "laptop working Berlin office",
+     "signing job contract Germany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "PROBEZEIT SCENE AANO?",
+         "size": 86
+        },
+        {
+         "t": "FIRST 6 MONTHS!",
+         "size": 124
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പുതിയ ജോലി കിട്ടിയാൽ ആദ്യത്തെ ആറ് മാസം പേടിക്കണോ?",
+      "cap": "Germany-yil puthiya joli kittiyal aadyathe 6 maasam pedikkano?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "PROBEZEIT",
+         "size": 130
+        },
+        {
+         "t": "Probation · 6 maasam vare",
+         "size": 72
+        }
+       ]
+      },
+      "ml": "ഇതിനെ പ്രോബെസൈറ്റ് എന്ന് പറയും. പരമാവധി ആറ് മാസത്തെ പ്രൊബേഷൻ.",
+      "cap": "Ithine Probezeit ennu parayum. Paramavadhi 6 maasathe probation."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2 WEEKS NOTICE",
+         "size": 110
+        },
+        {
+         "t": "Karanam illathe pirichuvid",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "ഈ സമയത്ത് കമ്പനിക്ക് കാരണം പറയാതെ രണ്ട് ആഴ്ചയിൽ പിരിച്ചുവിടാം. നിങ്ങൾക്കും മാറാം!",
+      "cap": "Ee samayathu company-kku karanam illathe 2 weeks-il pirichuvidaam. Ningalkkum maaraam!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "tick": true,
+       "lines": [
+        {
+         "t": "6 MAASAM KAZHINJAAL",
+         "size": 84
+        },
+        {
+         "t": "FULL SAFETY!",
+         "size": 126
+        },
+        {
+         "t": "German labour protection",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "പക്ഷേ ആറ് മാസം കഴിഞ്ഞാൽ പിന്നെ കമ്പനിക്ക് പെട്ടെന്ന് മാറ്റാൻ പറ്റില്ല. ഫുൾ ജോബ് സെക്യൂരിറ്റി!",
+      "cap": "Pakshe 6 maasam kazhinjal pine company-kku pettannu maattan pattilla. Full job security!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany joli plan ulla fri",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ജോലി പ്ലാൻ ചെയ്യുന്ന ഫ്രണ്ട്സിന് ഷെയർ ചെയ്യൂ! കേരള ടു ജർമ്മനി.",
+      "cap": "Germany joli plan ulla friends-nu share cheyyu! Kerala to Germany."
+     }
+    ]
+   },
+   "youtube_id": "dQSbIgn-jXI"
   }
  ],
  "analysis": {
