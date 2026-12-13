@@ -7227,6 +7227,127 @@
     ]
    },
    "youtube_id": "hx4SKlO70VQ"
+  },
+  {
+   "id": "20261213-091739",
+   "status": "scheduled",
+   "made_at": 1797149859.47519,
+   "topic": "Pfand bottle deposit system in Germany",
+   "title": "Bottle Kalayaruthu! 🍾 Germany Pfand Money Trick | Kerala to Germany #shorts",
+   "script": {
+    "topic": "Pfand bottle deposit system in Germany",
+    "title": "Bottle Kalayaruthu! 🍾 Germany Pfand Money Trick | Kerala to Germany #shorts",
+    "desc": "Germany-yil plastic bottles kalanjal paisa pokum! Learn how Pfand system works in German supermarkets.",
+    "tags": [
+     "germany malayalam",
+     "pfand germany",
+     "life in germany",
+     "study in germany",
+     "kerala to germany",
+     "germany shopping tips"
+    ],
+    "broll": [
+     "German supermarket bottle return machine",
+     "plastic bottles recycling pfand",
+     "supermarket cashier checkout germany",
+     "Munich city street recycling bin"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "BOTTLE KALAYARUTHU!",
+         "size": 90
+        },
+        {
+         "t": "PAISA POKUM!",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പ്ലാസ്റ്റിക് കുപ്പികൾ വേസ്റ്റിൽ എറിയരുത്! പൈസ പോകും!",
+      "cap": "Germany-yil plastic bottles waste-il eriyaruthu! Paisa pokum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "PFAND SYSTEM",
+         "size": 120
+        },
+        {
+         "t": "Oro bottililum 25 Cents!",
+         "size": 74
+        }
+       ]
+      },
+      "ml": "ഇതിനെ ഫാൻഡ് എന്ന് പറയും. ഓരോ കുപ്പിക്കും കാൽ യൂറോ എക്സ്ട്രാ കൊടുത്തിട്ടുണ്ട്.",
+      "cap": "Ithine Pfand ennu parayum. Oro kuppikkum 25 cents extra koduthittundu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "RETURN MACHINE",
+         "size": 100
+        },
+        {
+         "t": "Supermarket-il undu",
+         "size": 84
+        }
+       ]
+      },
+      "ml": "സൂപ്പർമാർക്കറ്റിലെ മെഷീനിൽ കുപ്പി ഇട്ടുകൊടുത്താൽ ഒരു സ്ലിപ്പ് കിട്ടും.",
+      "cap": "Supermarket-ile machine-il kuppi ittu koduthal oru slip kittum."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "tick": true,
+       "lines": [
+        {
+         "t": "CASH THIRICHU KITTUM!",
+         "size": 96
+        },
+        {
+         "t": "Allekil grocery bill kuray",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "ഈ സ്ലിപ്പ് ക്യാഷ് കൗണ്ടറിൽ കൊടുത്താൽ പൈസ തിരിച്ചു കിട്ടും!",
+      "cap": "Ee slip cash counter-il koduthal paisa thirichu kittum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പോകുന്ന ഫ്രണ്ട്സിന് ഷെയർ ചെയ്യൂ, പൈസ കളയാതിരിക്കട്ടെ!",
+      "cap": "Germany-il pokunna friends-nu share cheyyu, paisa kalayathirikkatte!"
+     }
+    ]
+   },
+   "youtube_id": "OsZZwQvUPSs"
   }
  ],
  "analysis": {
