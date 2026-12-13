@@ -1,11 +1,3 @@
-[2026-12-04 13:36:32] POSTED 20261203-231145-warren-buffett-daughter-kitche: https://youtube.com/shorts/LZRMJmm-rmo
-[2026-12-04 16:29:37] roblox trends: 27 items
-[2026-12-04 19:20:37] roblox trends: 27 items
-[2026-12-04 19:21:38] scan: 133 trend items -> 12 topics: Netflix Drops Official Trailer for 'THE ONE PIECE' Anime Remake; Angry Birds Officially Joins Roblox; Avengers: Doomsday Trailer Reveals Doctor Doom's Dark Magic; Creators Attempt 100% Stealth Heist Speedrun in GTA 6; German Broadcaster DW Launches Its Own Roblox Game 'City Hero'; Building the 'Perfect' Bridge in Roblox
-[2026-12-04 19:24:12] fact-check removed: ['Fans thought One Piece never needed rebooting, until today', 'remaking the entire East Blue arc from scratch', 'getting completely modernized animation, resetting the entire story, even though']
-[2026-12-04 19:25:25] made 20261204-192139-netflix-the-one-piece-remake-t (18s): One Piece Anime Remake: Why Netflix Rebooted East Blue
-[2026-12-04 19:25:32] YouTube: https://youtube.com/shorts/bpk6Q2qhzFw
-[2026-12-04 19:26:45] Instagram: https://www.instagram.com/reel/DgiWCgdI6nT/
 [2026-12-04 19:28:20] TikTok: https://www.tiktok.com/@trendpulse3767/video/7715517196696603937
 [2026-12-04 19:28:20] POSTED 20261204-132807-roblox-suzy-says-horror-craze: https://youtube.com/shorts/bpk6Q2qhzFw
 [2026-12-04 22:19:10] fact-check removed: ["Claim that nobody noticed Doctor Doom's dark magic warning", 'Claim that recent footage hid terrifying spellcasting', 'Claim that the song signals ultimate destruction']
@@ -298,3 +290,11 @@
 [2026-12-13 19:22:58] Instagram: https://www.instagram.com/reel/Dg5gxggoAVm/
 [2026-12-13 19:24:09] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718855907559427361
 [2026-12-13 19:24:09] POSTED 20261213-132616-kotor-remake-announcement-trai: https://youtube.com/shorts/Qz8QTuccLVA
+[2026-12-13 22:26:26] roblox trends: 32 items
+[2026-12-13 22:27:35] scan: 135 trend items -> 12 topics: Manchester United Suffers 15-Game Defensive Collapse in 56-Year Historic Low; Joe Burrow's Rain Fumble Triggers Tom Brady Analysis; Fortnite Teaming Up with Sony Pictures Animation for Winterfest 2026; GTA 6 Album Pulls Off Unlikely Justice, SZA, and Tame Impala Super-Track; Buccaneers Players Get Paranoid Over Viral Social Media Question; Gamers Analyze GTA 6's Airport to Test Its Real-World Accuracy
+[2026-12-13 22:28:31] fact-check removed: ["Mention of the specific year 1968 (sources state '56 years', not '1968')", "Characterization of United as a 'giant' (not stated in sources)"]
+[2026-12-13 22:29:48] made 20261213-222737-man-united-historic-clean-shee (23s): TrendPulse Mystery: Manchester United Clean Sheet Drought Hits Low
+[2026-12-13 22:29:55] YouTube: https://youtube.com/shorts/PbRyHKsoBm4
+[2026-12-13 22:31:06] Instagram: https://www.instagram.com/reel/Dg52Thyh881/
+[2026-12-13 22:32:07] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718904389670407463
+[2026-12-13 22:32:07] POSTED 20261213-191941-roblox-flooded-house-comedy: https://youtube.com/shorts/PbRyHKsoBm4
