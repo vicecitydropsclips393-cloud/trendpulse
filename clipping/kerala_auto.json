@@ -7474,6 +7474,140 @@
     ]
    },
    "youtube_id": "MTEjWlQPumE"
+  },
+  {
+   "id": "20261213-150111",
+   "status": "scheduled",
+   "made_at": 1797170471.095459,
+   "topic": "German Citizenship 2024 New Law Explained",
+   "title": "German Passport Verum 5 Varsham Kond! 🇩🇪 New Citizenship Rule Malayalam #shorts",
+   "script": {
+    "topic": "German Citizenship 2024 New Law Explained",
+    "title": "German Passport Verum 5 Varsham Kond! 🇩🇪 New Citizenship Rule Malayalam #shorts",
+    "desc": "Germany new citizenship law explained in Malayalam. German passport in 5 years or 3 years with new rules.",
+    "tags": [
+     "germancitizenship",
+     "germanypassport",
+     "germanymalayalam",
+     "keralatogermany",
+     "lifeingermany",
+     "chancenkarte",
+     "germanyvisa"
+    ],
+    "broll": [
+     "German passport cover closeup",
+     "Berlin Bundestag parliament building",
+     "person writing german language exam",
+     "young immigrant smiling in germany"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMAN PASSPORT",
+         "size": 96
+        },
+        {
+         "t": "5 VARSHAM KOND!",
+         "size": 115
+        }
+       ]
+      },
+      "ml": "ജർമ്മൻ പാസ്‌പോർട്ട് വെറും അഞ്ച് വർഷം കൊണ്ട് കിട്ടുമോ? പുതിയ റൂൾ വന്നു കേട്ടോ!",
+      "cap": "German passport verum 5 varsham kond kittumo? Puthiya rule vannu ketto!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "PAZHE RULE: 8 YEARS",
+         "size": 76
+        },
+        {
+         "t": "NOW: 5 YEARS!",
+         "size": 130
+        },
+        {
+         "t": "Official New Law",
+         "size": 64
+        }
+       ]
+      },
+      "ml": "പണ്ട് എട്ട് വർഷം നിൽക്കണമായിരുന്നു. ഇപ്പോൾ അത് നേരെ അഞ്ച് വർഷമാക്കി കുറച്ചു.",
+      "cap": "Pandu 8 varsham nilkkanamayirunnu. Ippol athu nere 5 varsham aakki kurachu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "C1 GERMAN UNDO?",
+         "size": 90
+        },
+        {
+         "t": "VERUM 3 YEARS!",
+         "size": 120
+        },
+        {
+         "t": "Fast-track option",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "നിങ്ങൾക്ക് സി വൺ ജർമ്മനും സ്വന്തമായി ജോലിയും ഉണ്ടെങ്കിൽ, വെറും മൂന്ന് വർഷം മതി!",
+      "cap": "Ningalkku C1 German-um swantham joliyum undenkil, verum 3 varsham mathi!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "DUAL CITIZENSHIP",
+         "size": 100
+        },
+        {
+         "t": "ALLOWED IN GERMANY",
+         "size": 84
+        },
+        {
+         "t": "Job + No welfare venam",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "കൂടാതെ ഡ്യുവൽ സിറ്റിസൺഷിപ്പും ജർമ്മനി ഇപ്പോൾ അലൗ ചെയ്തു. ഇനി ടെൻഷൻ വേണ്ട.",
+      "cap": "Koodathe dual citizenship-um Germany ippol allow cheythu. Ini tension venda."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Germany plan ulla friend-n",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിലേക്ക് വരാൻ പ്ലാൻ ചെയ്യുന്ന ഫ്രണ്ട്സിന് ഈ വീഡിയോ ഷെയർ ചെയ്യൂ!",
+      "cap": "Germany-lekku varan plan cheyyunna friends-nu ee video share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "E3mcLj8I4ww"
   }
  ],
  "analysis": {
