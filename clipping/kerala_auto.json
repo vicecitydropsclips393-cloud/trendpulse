@@ -7348,6 +7348,132 @@
     ]
    },
    "youtube_id": "OsZZwQvUPSs"
+  },
+  {
+   "id": "20261213-115941",
+   "status": "scheduled",
+   "made_at": 1797159581.092445,
+   "topic": "DB Train Delay Refund Rules in Germany",
+   "title": "Train Late Aayal Paisa Refund Kittum! 🚆 Germany DB Rules #shorts",
+   "script": {
+    "topic": "DB Train Delay Refund Rules in Germany",
+    "title": "Train Late Aayal Paisa Refund Kittum! 🚆 Germany DB Rules #shorts",
+    "desc": "Germany Deutsche Bahn train delay refund rules explained in Malayalam. How to get 25% and 50% cash back on DB Navigator app.",
+    "tags": [
+     "germany malayalam",
+     "life in germany",
+     "kerala to germany",
+     "deutsche bahn delay",
+     "germany travel hacks",
+     "malayalis in germany",
+     "germany shorts"
+    ],
+    "broll": [
+     "German ICE train on platform",
+     "Frankfurt Hauptbahnhof station display board",
+     "Passenger checking DB Navigator smartphone app",
+     "German train arriving at station in winter"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "TRAIN LATE AAYO?",
+         "size": 96
+        },
+        {
+         "t": "PAISA REFUND!",
+         "size": 140
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ ട്രെയിൻ ലേറ്റ് ആയാൽ റെയിൽവേ പൈസ തിരിച്ചു തരുമെന്ന് അറിയാമോ?",
+      "cap": "Germany-yil train late aayal railway paisa thirichu tharum ennu ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "lines": [
+        {
+         "t": "DEUTSCHE BAHN",
+         "size": 110
+        },
+        {
+         "t": "Scene aakkanda, rule undu!",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "ട്രെയിൻ ലേറ്റ് ആവുന്നത് ഇവിടെ സ്ഥിരമാണ്. പക്ഷെ വെറുതെ വിടണ്ട, നോക്കിക്കോ!",
+      "cap": "Train late aavunnathu ivide sthiramaanu. Pakshe veruthe vidanda, nokkikko!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "60 MIN LATE",
+         "size": 110
+        },
+        {
+         "t": "= 25% CASH BACK",
+         "size": 84
+        },
+        {
+         "t": "120 MIN = 50% REFUND",
+         "size": 72
+        }
+       ]
+      },
+      "ml": "ഒരു മണിക്കൂർ ലേറ്റ് ആയാൽ ഇരുപത്തിയഞ്ച് ശതമാനവും, രണ്ട് മണിക്കൂർ ആണെങ്കിൽ പകുതി പൈസയും കിട്ടും!",
+      "cap": "1 hour late aayal 25%-um, 2 hours aanenkil 50% paisayum thirichu kittum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "tick": true,
+       "lines": [
+        {
+         "t": "DB NAVIGATOR",
+         "size": 120
+        },
+        {
+         "t": "App-il direct apply cheyya",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "ഡി ബി നാവിഗേറ്റർ ആപ്പിൽ പോയി രണ്ട് മിനിറ്റിൽ ക്ലെയിം ചെയ്യാം. പൈസ ബാങ്കിൽ വരും.",
+      "cap": "DB Navigator app-il poyi 2 minute-il claim cheyyam. Paisa bank-il varum."
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU!",
+         "size": 120
+        },
+        {
+         "t": "Adutha travel-il upakaarap",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "അടുത്ത ട്രെയിൻ യാത്രയിൽ ഓർക്കാൻ ഇത് സേവ് ചെയ്തു വെച്ചോളൂ! ഫോളോ കേരള ടു ജർമ്മനി!",
+      "cap": "Adutha train travel-il orkkan ithu SAVE cheytho! Follow Kerala to Germany!"
+     }
+    ]
+   },
+   "youtube_id": "MTEjWlQPumE"
   }
  ],
  "analysis": {
