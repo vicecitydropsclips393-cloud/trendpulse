@@ -7608,6 +7608,128 @@
     ]
    },
    "youtube_id": "E3mcLj8I4ww"
+  },
+  {
+   "id": "20261213-171610",
+   "status": "scheduled",
+   "made_at": 1797178570.776094,
+   "topic": "Doctor & Emergency Rules in Germany (Hausarzt vs 116 117)",
+   "title": "Pani Vannaal Hospital-il Pokalle! 🏥 Germany Doctor Rules #shorts",
+   "script": {
+    "topic": "Doctor & Emergency Rules in Germany (Hausarzt vs 116 117)",
+    "title": "Pani Vannaal Hospital-il Pokalle! 🏥 Germany Doctor Rules #shorts",
+    "desc": "Germany-yil asukham vannaal hospital emergency-il povan padundo? Hausarzt and 116 117 medical helpline rules explained in Malayalam.",
+    "tags": [
+     "germany malayalam",
+     "kerala to germany",
+     "life in germany",
+     "germany healthcare malayalam",
+     "study in germany malayalam",
+     "germany shorts"
+    ],
+    "broll": [
+     "German hospital emergency entrance",
+     "Doctor clinic waiting room Germany",
+     "Calling emergency services phone screen",
+     "German city street ambulance driving"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "PANI VANNAAL",
+         "size": 110
+        },
+        {
+         "t": "HOSPITAL POKALLE!",
+         "size": 95
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ പനിയോ വയറുവേദനയോ വന്നാൽ നേരെ ഹോസ്പിറ്റലിൽ ഓടല്ലേ, സീൻ ആകും!",
+      "cap": "Germany-yil paniyo vayaruvodanayo vannaal neritte hospital-il odalle, scene aakum!"
+     },
+     {
+      "scene": {
+       "type": "stop",
+       "y": 520,
+       "line1": "6-8 HOURS WAITING!",
+       "line1_y": 960,
+       "line1_size": 84
+      },
+      "ml": "ഹോസ്പിറ്റൽ എമർജൻസി ജീവന് അപകടമുള്ളവർക്ക് മാത്രമാണ്. വെറുതെ പോയാൽ മണിക്കൂറുകൾ കാത്തിരിക്കേണ്ടി വരും!",
+      "cap": "Hospital emergency jeevanu danger ullavarkku mathramaa. Veruthe poyaal manikkoorukal wait cheyyendi varum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "DAY TIME",
+         "size": 74
+        },
+        {
+         "t": "HAUSARZT",
+         "size": 140
+        },
+        {
+         "t": "General Doctor (Free)",
+         "size": 72
+        }
+       ]
+      },
+      "ml": "സാധാരണ അസുഖങ്ങൾക്ക് പകൽ നിങ്ങളുടെ ഹൗസ് ആർട്സ്റ്, അതായത് ഫാമിലി ഡോക്ടറെയാണ് കാണേണ്ടത്.",
+      "cap": "Sadharana asukhangalkku pagal ningalude Hausarzt, athaayathu family doctor-e aanu kaanendathu."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 470,
+       "tick": true,
+       "lines": [
+        {
+         "t": "NIGHT & SUNDAY",
+         "size": 70
+        },
+        {
+         "t": "CALL 116 117",
+         "size": 130
+        },
+        {
+         "t": "Free Medical Helpline",
+         "size": 68
+        }
+       ]
+      },
+      "ml": "രാത്രിയോ ഞായറാഴ്ചയോ ആണെങ്കിൽ വൺ വൺ സിക്സ്, വൺ വൺ സെവനിലേക്ക് വിളിക്കുക. ഡോക്ടറെ കിട്ടും!",
+      "cap": "Raathriyo Sunday-o aanengil 116 117-il vilikkuka. Doctor help kittum!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Aavashyam varumbol thedall",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "ഈ നമ്പർ ഇപ്പോൾ തന്നെ ഫോണിൽ സേവ് ചെയ്യൂ. ജർമ്മനിയിലുള്ള ഫ്രണ്ട്സിനും ഷെയർ ചെയ്യൂ!",
+      "cap": "Ee number ippol thanne phone-il save cheyyu. Germany-lulla friends-num share cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "YwOtn1dcT1c"
   }
  ],
  "analysis": {
