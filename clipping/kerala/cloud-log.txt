@@ -204,3 +204,4 @@
 [2026-12-14 09:50:32] [auto] scheduled 20261214-094603 -> https://youtube.com/shorts/WThd4jerZJ8 public Mon 14 Dec 15:00 Berlin
 [2026-12-14 12:43:03] [auto] FAILED: AI script unusable (0 scenes)
 [2026-12-14 15:35:59] [auto] FAILED: 'topic'
+[2026-12-14 17:49:04] [auto] FAILED: 'topic'
