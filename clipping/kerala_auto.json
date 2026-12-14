@@ -7881,6 +7881,140 @@
     ]
    },
    "youtube_id": "Put_XAskGu0"
+  },
+  {
+   "id": "20261214-094603",
+   "status": "scheduled",
+   "made_at": 1797237963.663606,
+   "topic": "Anmeldung and Bank Account First Week in Germany",
+   "title": "Germany vannu aadyam cheyyenda 3 karyangal! 🇩🇪 First Week Checklist #shorts",
+   "script": {
+    "topic": "Anmeldung and Bank Account First Week in Germany",
+    "title": "Germany vannu aadyam cheyyenda 3 karyangal! 🇩🇪 First Week Checklist #shorts",
+    "desc": "Germany-yil land cheytha udane cheyyenda 3 most important karyangal. Save this checklist for your move!\n#germany #malayalam #keralatogermany",
+    "tags": [
+     "germany malayalam",
+     "anmeldung germany",
+     "german bank account",
+     "kerala to germany",
+     "life in germany",
+     "germany first week",
+     "germany checklist",
+     "shorts"
+    ],
+    "broll": [
+     "Germany airport arrival",
+     "Berlin city street walking",
+     "European bank interior",
+     "German apartment keys"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 520,
+       "shake": true,
+       "lines": [
+        {
+         "t": "GERMANY-YIL ETHIYA",
+         "size": 96
+        },
+        {
+         "t": "FIRST WEEK?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "ജർമ്മനിയിൽ എത്തി ആദ്യ ആഴ്ച ചെയ്യേണ്ട പ്രധാന കാര്യങ്ങൾ എന്തൊക്കെയാണെന്ന് അറിയാമോ?",
+      "cap": "Germany-yil ethi first week cheyyenda karyangal ariyamo?"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "ANMELDUNG",
+         "size": 130
+        },
+        {
+         "t": "Address registration",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: അൻമെൽഡുങ്. അതായത് നിങ്ങളുടെ അഡ്രസ് രജിസ്ട്രേഷൻ ചെയ്യണം.",
+      "cap": "Onnu: Anmeldung. Address registration must do!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "BANK ACCOUNT",
+         "size": 120
+        },
+        {
+         "t": "Girokonto open cheyyu",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "രണ്ട്: ജർമ്മൻ ബാങ്ക് അക്കൗണ്ട്. സാലറിക്കും റെന്റിനും ഇത് വേണം.",
+      "cap": "Randu: German bank account for salary and rent."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "3",
+         "size": 80
+        },
+        {
+         "t": "HEALTH INSURANCE",
+         "size": 100
+        },
+        {
+         "t": "Krankenkasse activation",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: ഹെൽത്ത് ഇൻഷുറൻസ് ആക്ടിവേറ്റ് ചെയ്യുക. ഇതാണ് ഏറ്റവും ഇംപോർട്ടന്റ്.",
+      "cap": "Moonnu: Health insurance activation. Avashyamulla karyam!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SAVE CHEYYU",
+         "size": 110
+        },
+        {
+         "t": "Marakkatherikkunnu",
+         "size": 62
+        }
+       ]
+      },
+      "ml": "ഈ ചെക്ക്‌ലിസ്റ്റ് സേവ് ചെയ്തു വെക്കൂ. ജർമ്മനി വരുമ്പോൾ മറക്കില്ലേ!",
+      "cap": "Save cheyyu – Germany plan ulla friend-nu send cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "WThd4jerZJ8"
   }
  ],
  "analysis": {
