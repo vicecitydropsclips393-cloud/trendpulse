@@ -7730,99 +7730,243 @@
     ]
    },
    "youtube_id": "YwOtn1dcT1c"
+  },
+  {
+   "id": "20261214-070127",
+   "status": "scheduled",
+   "made_at": 1797228087.157964,
+   "topic": "Nursing in Germany for Kerala nurses salary and rules",
+   "title": "Nurses-nu Germany-yil ₹3 Lakhs Salary? 🩺 Germany Nursing Malayalam #shorts",
+   "script": {
+    "topic": "Nursing in Germany for Kerala nurses salary and rules",
+    "title": "Nurses-nu Germany-yil ₹3 Lakhs Salary? 🩺 Germany Nursing Malayalam #shorts",
+    "desc": "Kerala nurses-nu Germany-yil work cheyyanulla 3 main rules. German B2, degree recognition, and free recruitment process explained.",
+    "tags": [
+     "germany nursing malayalam",
+     "nursing jobs in germany",
+     "kerala to germany",
+     "germany malayalam shorts",
+     "study in germany malayalam",
+     "germany salary malayalam"
+    ],
+    "broll": [
+     "German hospital corridor nurses",
+     "Nurse checking patient chart",
+     "German language classroom",
+     "Frankfurt airport arrivals"
+    ],
+    "scenes": [
+     {
+      "scene": {
+       "type": "lines",
+       "y": 500,
+       "shake": true,
+       "lines": [
+        {
+         "t": "NURSES-NU GERMANY-YIL",
+         "size": 94
+        },
+        {
+         "t": "₹3 LAKHS SALARY?",
+         "size": 130
+        }
+       ]
+      },
+      "ml": "കേരളത്തിലെ നേഴ്സുമാർക്ക് ജർമ്മനിയിൽ മൂന്ന് ലക്ഷം സാലറി കിട്ടുമോ? കിട്ടും!",
+      "cap": "Keralathile nurses-nu Germany-yil 3 lakh salary kittumo? Kittum!"
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 480,
+       "lines": [
+        {
+         "t": "PAKSE ORU SCENE UNDU",
+         "size": 100
+        },
+        {
+         "t": "Ee 3 karyangal ariyuka",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "പക്ഷേ ഒരു സീൻ ഉണ്ട്. ഏജന്റിന് പൈസ കൊടുക്കും മുൻപ് ഈ മൂന്ന് കാര്യങ്ങൾ അറിയണം.",
+      "cap": "Pakshe oru scene undu. Agent-nu paisa kodukkum munpu ee 3 karyangal ariyanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "1",
+         "size": 80
+        },
+        {
+         "t": "GERMAN B2 VENAM",
+         "size": 110
+        },
+        {
+         "t": "Language aanu key!",
+         "size": 70
+        }
+       ]
+      },
+      "ml": "ഒന്ന്: ജർമ്മൻ ലാംഗ്വേജ് മസ്റ്റ് ആണ്. മിനിമം ബി ടു ലെവൽ എങ്കിലും വേണം.",
+      "cap": "Onnu: German language must aanu. Minimum B2 level enkilum venam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "lines": [
+        {
+         "t": "2",
+         "size": 80
+        },
+        {
+         "t": "ANERKENNUNG",
+         "size": 120
+        },
+        {
+         "t": "Degree Recognition",
+         "size": 76
+        }
+       ]
+      },
+      "ml": "രണ്ട്: അനർക്കെന്നുങ്. നിങ്ങളുടെ ഇന്ത്യൻ നേഴ്സിങ് ഡിഗ്രി ജർമ്മനിയിൽ റെക്കഗ്നൈസ് ചെയ്യണം.",
+      "cap": "Randu: Anerkennung. Ningalude Indian nursing degree Germany-yil recognise cheyyanam."
+     },
+     {
+      "scene": {
+       "type": "lines",
+       "y": 460,
+       "tick": true,
+       "lines": [
+        {
+         "t": "3 FREE RECRUITMENT",
+         "size": 96
+        },
+        {
+         "t": "AGENT-NU PAISA KODUKKALLE",
+         "size": 82
+        },
+        {
+         "t": "Hospital sponsor cheyyum",
+         "size": 60
+        }
+       ]
+      },
+      "ml": "മൂന്ന്: നല്ല ഹോസ്പിറ്റലുകൾ ലാംഗ്വേജ് ഫീസും ഫ്ലൈറ്റ് ടിക്കറ്റും തരും. ഏജന്റിന് ലക്ഷങ്ങൾ കൊടുക്കല്ലേ!",
+      "cap": "Moonnu: Nalla hospitals language fees-um flight ticket-um tharum. Agent-nu lakhs kodukkalle!"
+     },
+     {
+      "scene": {
+       "type": "end",
+       "y": 330,
+       "lines": [
+        {
+         "t": "SHARE CHEYYU",
+         "size": 120
+        },
+        {
+         "t": "Nursing padicha friend-nu",
+         "size": 66
+        }
+       ]
+      },
+      "ml": "നേഴ്സിങ് പഠിച്ച കൂട്ടുകാർക്ക് ഇത് ഷെയർ ചെയ്യൂ. കേരള ടു ജർമ്മനി ഫോളോ ചെയ്യൂ!",
+      "cap": "Nursing padicha friend-nu share cheyyu. Kerala to Germany follow cheyyu!"
+     }
+    ]
+   },
+   "youtube_id": "Put_XAskGu0"
   }
  ],
  "analysis": {
-  "at": 1797142532.963856,
+  "at": 1797228091.294389,
   "top": [
    {
     "title": "ഹിറ്റ്ലർ മടങ്ങി എത്തുന്നു, ജർമനിയിൽ ഭൂകമ്പം I Far-right politics strong in Germany",
     "channel": "Marunadan Malayali",
-    "views": 278239,
+    "views": 279350,
     "id": "IijHlogy9A8",
     "short": true
    },
    {
     "title": "ജർമ്മനിയിൽ ആയിരക്കണക്കിന് വിദേശികളെ പുറത്താക്കുന്നു! ഏറ്റവും കൂടുതൽ ഇന്ത്യക്കാർ!",
     "channel": "Mathew Samuel official",
-    "views": 257875,
+    "views": 258144,
     "id": "47vGG1MAqGQ",
     "short": true
    },
    {
     "title": "German Car's Reliable ആണോ.? #malayalam #german #japanese #cars #reliability #germancars #toyota #bmw",
     "channel": "DUDES WITH DREAM",
-    "views": 156024,
+    "views": 157457,
     "id": "C9YAJw11B20",
-    "short": true
-   },
-   {
-    "title": "ആദ്യമായിട്ടാണ് ഇങ്ങനെ വരുന്നത് | Kerala to Germany ￼Courier |#germany #germanymalayalam",
-    "channel": "Cloudline Cargo & International Courier",
-    "views": 130309,
-    "id": "zDfwKM3ohLQ",
     "short": true
    },
    {
     "title": "Nursing Ausbildung Germany Malayalam  Podcast LIVE Q&A",
     "channel": "Aans Arakkal",
-    "views": 99584,
+    "views": 99585,
     "id": "0EJQJq4huaM",
     "short": false
    },
    {
     "title": "Mutta Puffs🥚story #germany #cooking #muttapuffs#malayalam",
     "channel": "wayfarers2gether",
-    "views": 84511,
+    "views": 84514,
     "id": "_Cqr2pch5SQ",
-    "short": true
-   },
-   {
-    "title": "ഏജൻസിക്ക് പണം കൊടുക്കാതെ Germany-ലേക്ക് പോകാം! 🇩🇪 NORKA Free Recruitment",
-    "channel": "CurlyDE",
-    "views": 54963,
-    "id": "9SjO4lNcey4",
-    "short": true
-   },
-   {
-    "title": "ഒട്ടും ചിലവു ചെയ്യാതെ എങ്ങനെ Germany-ൽ പഠിക്കാം? ROSAMMA JOSE | DHANYA VARMA | STUDY ABROAD ",
-    "channel": "I AM with Dhanya Varma",
-    "views": 54430,
-    "id": "WKdFEICYu20",
     "short": true
    },
    {
     "title": "എന്റെ Budget friendly Christmas tree 🌲 🤍 #minivlog #lifeingermany #vlog",
     "channel": "Miss Berlin Vlogs",
-    "views": 49145,
+    "views": 64803,
     "id": "uOQEIkNQcHk",
     "short": false
    },
    {
+    "title": "ഒട്ടും ചിലവു ചെയ്യാതെ എങ്ങനെ Germany-ൽ പഠിക്കാം? ROSAMMA JOSE | DHANYA VARMA | STUDY ABROAD ",
+    "channel": "I AM with Dhanya Varma",
+    "views": 55373,
+    "id": "WKdFEICYu20",
+    "short": true
+   },
+   {
+    "title": "ഏജൻസിക്ക് പണം കൊടുക്കാതെ Germany-ലേക്ക് പോകാം! 🇩🇪 NORKA Free Recruitment",
+    "channel": "CurlyDE",
+    "views": 55091,
+    "id": "9SjO4lNcey4",
+    "short": true
+   },
+   {
     "title": "Daily vlog|യൂറോ കിട്ടിയിട്ടും ബുദ്ധിമുട്ടോ? Reality #germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 48329,
+    "views": 48654,
     "id": "DjX4jY-zrDo",
     "short": true
    },
    {
     "title": "ഒന്ന് കുളിപ്പിച്ചാലോ -6 ഡിഗ്രീ തണുപ്പിൽ | Car Wash in Germany | Life in Germany | Malayalam Vlog",
     "channel": "European Sanchari",
-    "views": 45898,
+    "views": 45991,
     "id": "gJc7uQA7UHo",
     "short": true
    },
    {
     "title": "ജർമ്മനിയിലെ ക്രിസ്തുമസ് വിസ്മയം 🎄| German Christmas market | Malayalam | Frankfurt Rooftop Market",
     "channel": "European Sanchari",
-    "views": 29231,
+    "views": 30062,
     "id": "Wan2bUjEoWo",
     "short": true
    },
    {
     "title": "Daily vlog| ഒറ്റയ്ക്ക് ഇരുന്നിരുന്നു ഇപ്പോൾ ആൾക്കാരെ കണ്ടൂടാനായി🙂#germany #malayalam ",
     "channel": "Sherin Robin",
-    "views": 27002,
+    "views": 28544,
     "id": "BQVynLE6vGU",
     "short": true
    },
@@ -7836,79 +7980,86 @@
    {
     "title": "എന്തിനാ വിസ ജർമ്മനി പോകാൻ?? 😂😂😂 #animation #dubai #germany",
     "channel": "Ss Tales’s ",
-    "views": 22466,
+    "views": 22467,
     "id": "iUX9SeWLP3Q",
-    "short": false
-   },
-   {
-    "title": "Germany Ausbildung January Interview 🇩🇪 - Malayalam - Alphonsa Foreign Language Academy #shorts",
-    "channel": "Alphonsa Foreign Language Academy",
-    "views": 20499,
-    "id": "yZih9cRL8hQ",
     "short": false
    },
    {
     "title": "ജർമ്മൻ ഓഫീസ് ക്രിസ്തുമസ് പാർട്ടി | German Office Christmas Party | Germany Daily Life | Malayalam",
     "channel": "European Sanchari",
-    "views": 18662,
+    "views": 19030,
     "id": "9K4hp5z5z5A",
     "short": true
    },
    {
     "title": "വിധിയുടെ നിക്കാഹ് |  ഫർഹയുടെ മനസ്സിലെ ആ ജർമ്മനി രഹസ്യം അറിഞ്ഞാൽ എന്ത് സംഭവിക്കും? 👀💔#shorts",
     "channel": "Nɪsʜɪ Vɪʙᴇs",
-    "views": 18029,
+    "views": 18070,
     "id": "Mb0uh8yAi8Q",
     "short": false
    },
    {
     "title": "അയ്യോ Germany കാരൻ പോണ്ട..🤣😁🫣 #Instagram#Reel#Edit#Vibe#Funny#Malayalam#Trend#YT#Shorts",
     "channel": "Just_Saniyyeh",
-    "views": 15501,
+    "views": 15545,
     "id": "StEtmJFD-Hs",
     "short": false
    },
    {
     "title": "ജർമ്മനിയിൽ മലയാളി യുവാവിന് കുത്തേറ്റു! | 6 ദിവസം ബാങ്ക് ട്രാൻസ്ഫർ മുടങ്ങും | Digital Euro",
     "channel": "Pravasionline",
-    "views": 14116,
+    "views": 14606,
     "id": "TDVvNj8Ug2w",
     "short": true
    },
    {
     "title": "ജർമ്മനിയിൽ നല്ല മൊരിഞ്ഞ ദോശ | Authentic South Indian Food in Germany | Malayalam Vlog | Frankfurt",
     "channel": "European Sanchari",
-    "views": 9797,
+    "views": 11493,
     "id": "D34sFNhvLIU",
-    "short": true
-   },
-   {
-    "title": "മണിക്കൂറിൽ 55 യൂറോ വരെ അധിക വരുമാനം! ജർമ്മനിയിലെ 25 സൈഡ് ജോബുകൾ | Nebenjobs Germany",
-    "channel": "Pravasionline",
-    "views": 9609,
-    "id": "Vmy9i8zc_K0",
     "short": true
    },
    {
     "title": "ഇന്ത്യക്കാർ ജർമ്മനി വിട്ടുപോകുന്നുണ്ടോ? വ്യാജപ്രചാരണങ്ങളും യഥാർത്ഥ കണക്കുകളും! | Germany",
     "channel": "Pravasionline",
-    "views": 6728,
+    "views": 6737,
     "id": "mQkj5ywuShk",
     "short": true
    },
    {
     "title": "എങ്ങനെ Germany-ൽ free ആയിട്ട് പഠിക്കാം…#shorts  #rosammajose #dhanyavarma #nursing",
     "channel": "I AM with Dhanya Varma",
-    "views": 6278,
+    "views": 6330,
     "id": "wzS8bNIEMj4",
     "short": false
    },
    {
-    "title": "മലയാളികളുടെ പ്രതീക്ഷകൾ ജർമ്മനിയിൽ സഫലമാവുമോ? സത്യവും മിഥ്യയും! | Germany Today Special",
-    "channel": "Pravasionline",
-    "views": 6183,
-    "id": "UsFcT_0EtXc",
+    "title": "ഒരു german അപാരത🇩🇪🇩🇪 #germany #food #malayalam #minivlog #studentlife",
+    "channel": "TheCosyCollider",
+    "views": 6041,
+    "id": "iAieOa_0PZY",
     "short": true
+   },
+   {
+    "title": "My Room in Germany 🇩🇪 | Room Tour |Rent🤔😱 | Warme Miete vs Kalte Miete? MALAYALAM ",
+    "channel": "Shabna Sulthana",
+    "views": 5894,
+    "id": "nV6GfsMd8CM",
+    "short": true
+   },
+   {
+    "title": "ജർമ്മനിയിൽ ജോലി കിട്ടുമോ? 🇩🇪 | 2027-ൽ ഏറ്റവും കൂടുതൽ ജോലി സാധ്യതയുള്ള 7 മേഖലകൾ!",
+    "channel": "SafeHome Germany",
+    "views": 4346,
+    "id": "K946PI5NNx0",
+    "short": true
+   },
+   {
+    "title": "ഈ കാര്യത്തിൽ German ഭാഷ മലയാളം പോലെ തന്നെ! #shorts #dhanyavarma #rosysgermanschool #germanlanguage",
+    "channel": "I AM with Dhanya Varma",
+    "views": 3844,
+    "id": "bCeqbVtkmGk",
+    "short": false
    }
   ]
  }
