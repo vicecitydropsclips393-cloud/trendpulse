@@ -202,3 +202,4 @@
 [2026-12-14 09:50:28] [auto] made 20261214-094603 (32.0s): Germany vannu aadyam cheyyenda 3 karyangal! 🇩🇪 First Week Checklist #shorts
 [2026-12-14 09:50:29] comment added on auto-20261213-171610 (YwOtn1dcT1c)
 [2026-12-14 09:50:32] [auto] scheduled 20261214-094603 -> https://youtube.com/shorts/WThd4jerZJ8 public Mon 14 Dec 15:00 Berlin
+[2026-12-14 12:43:03] [auto] FAILED: AI script unusable (0 scenes)
