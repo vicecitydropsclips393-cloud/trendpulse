@@ -8021,6 +8021,12 @@
    "status": "failed",
    "made_at": 1797248399.248722,
    "error": "AI script unusable (0 scenes)"
+  },
+  {
+   "id": "20261214-153559",
+   "status": "failed",
+   "made_at": 1797258959.913753,
+   "error": "'topic'"
   }
  ],
  "analysis": {
