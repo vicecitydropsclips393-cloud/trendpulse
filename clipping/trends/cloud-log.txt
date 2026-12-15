@@ -1,9 +1,3 @@
-[2026-12-05 19:10:55] YouTube: https://youtube.com/shorts/rZtEo2mUGmM
-[2026-12-05 19:11:35] Instagram: https://www.instagram.com/reel/Dgk5HuPz40Y/
-[2026-12-05 19:13:16] TikTok: https://www.tiktok.com/@trendpulse3767/video/7715884439083011367
-[2026-12-05 19:13:16] POSTED 20261205-160826-rockstar-gta-6-bonus-union: https://youtube.com/shorts/rZtEo2mUGmM
-[2026-12-05 22:12:24] roblox trends: 30 items
-[2026-12-05 22:14:07] scan: 133 trend items -> 12 topics: The Geminid Meteor Shower and Sky Show Peaking in December; Fortnite Infinite Launches With Stormbreaker and Mid-Match Drops; Roblox Players Try to Drink the Entire Ocean in Absurd Viral Game; Barcelona Players Pack PlayStations for Downtime on European Trip; Gunner Stockton Steps Into the Spotlight as Georgia's Starting Quarterback; Overwatch Reveals Detective Hero Hudson in 'Shot in the Dark'
 [2026-12-05 22:15:56] fact-check removed: ['Skywatchers thought December brought only shooting stars (unsupported assumption)', "Astronomers realized a cosmic double feature was unfolding (astronomers' reactions not mentioned in sources)", "Claims that this is a 'rare double event' (rarity not mentioned in sources)"]
 [2026-12-05 22:17:11] made 20261205-221408-geminid-meteor-shower-december (24s): Geminid Meteor Shower Sky Show Is Hiding Something Wild
 [2026-12-05 22:17:17] YouTube: https://youtube.com/shorts/yhqeb8QyLyQ
@@ -298,3 +292,9 @@
 [2026-12-15 11:20:13] Instagram: https://www.instagram.com/reel/Dg9zGs2qpRV/
 [2026-12-15 11:21:24] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719473680262106407
 [2026-12-15 11:21:24] POSTED 20261214-200151-avengers-doomsday-doctor-doom: https://youtube.com/shorts/O07Ir2DnFqM
+[2026-12-15 13:59:57] comedy check removed 1 sentence(s): ['The sources do not state that the ads are unskippable, nor do they state ads launch before any experience (sources specify free-to-play experiences).']
+[2026-12-15 14:00:53] made 20261215-135552-roblox-rolls-out-preroll-video (15s): TrendPulse Mystery: Roblox Players Panic Over Unskippable Ads
+[2026-12-15 14:01:00] YouTube: https://youtube.com/shorts/_BqXh9NiU0Y
+[2026-12-15 14:01:41] Instagram: https://www.instagram.com/reel/Dg-Flx0hLwh/
+[2026-12-15 14:04:54] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719515866307497255
+[2026-12-15 14:04:54] POSTED 20261214-223107-lord-of-the-rings-hunt-for-gol: https://youtube.com/shorts/_BqXh9NiU0Y
