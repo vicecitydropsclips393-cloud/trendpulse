@@ -1,11 +1,3 @@
-[2026-12-06 16:13:52] 🧠 TrendPulse Daily self-tuning | youtube: avg 745.7 views (41 posts) | instagram: avg 136.7 views (38 posts) | tiktok: avg 74.5 views (39 posts) | Favour: science, Gaming, sports, internet culture · Avoid: - | No setting changes today.
-[2026-12-06 16:20:01] fact-check removed: ['The claim that Verstappen won specifically right at the checkered flag', 'The claim that there were details nobody noticed about the tense final laps of the race']
-[2026-12-06 16:21:04] made 20261206-161352-max-verstappen-abu-dhabi-win (22s): Max Verstappen Abu Dhabi Grand Prix Dramatic Victory
-[2026-12-06 16:21:09] YouTube: https://youtube.com/shorts/4-PxJ2aOynM
-[2026-12-06 16:21:50] Instagram: https://www.instagram.com/reel/DgnKe8ZAD5i/
-[2026-12-06 16:23:41] TikTok: https://www.tiktok.com/@trendpulse3767/video/7716211765859683617
-[2026-12-06 16:23:41] POSTED 20261206-131103-roblox-spongebob-defenders-lau: https://youtube.com/shorts/4-PxJ2aOynM
-[2026-12-06 19:14:14] roblox trends: 24 items
 [2026-12-06 19:16:18] scan: 131 trend items -> 12 topics: YouTube TV Increases Base Plan Price to $90 Per Month; Overwatch Reveals New Detective Damage Hero Hudson; Prime Video Unveils 'Vought Rising' Official Prequel Trailer; Fortnite Concludes Storyline With 'Out of Time' Live Event; Hyper-Realistic Shooter 'Bodycam' Launches Horrifying Zombie Mode; Indiana Football Gets No. 9 Playoff Seed to Face BYU as Cignetti Reacts
 [2026-12-06 22:20:57] comedy check removed 1 sentence(s): ['The source says creators scored nearly 500,000 views, not that half a million people watched.']
 [2026-12-06 22:21:54] made 20261206-221410-roblox-ragdoll-soccer-chaos (18s): Roblox Ragdoll Soccer Is Pure Chaos
@@ -298,3 +290,11 @@
 [2026-12-16 10:30:51] Instagram: https://www.instagram.com/reel/DhASQk8uFyz/
 [2026-12-16 10:32:22] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719832026030837025
 [2026-12-16 10:32:22] POSTED 20261215-223649-ai-scientists-call-out-altman-: https://youtube.com/shorts/mmDdXY-jnfs
+[2026-12-16 13:06:35] fact-check removed: ["The unverified claim that 'your childhood wardrobe skipped the real beginning'."]
+[2026-12-16 13:07:46] made 20261216-130432-greta-gerwig-narnia-magicians- (23s): TrendPulse Mystery: Greta Gerwig Narnia Prequel Twist
+[2026-12-16 13:07:50] 🧠 TrendPulse Daily self-tuning | youtube: avg 613.6 views (83 posts) | instagram: avg 114.8 views (80 posts) | tiktok: avg 62.7 views (81 posts) | Favour: science, sports, internet culture, movies & tv · Avoid: - | No setting changes today.
+[2026-12-16 13:08:30] growth review: youtube: 499 views/post (last week 524), followers 17 | instagram: 99 views/post (last week 97), followers 1 (+1 this week) | tiktok: 22 views/post (last week 86), followers 2 (+0 this week)
+[2026-12-16 13:08:32] YouTube: https://youtube.com/shorts/ikFzP95-D6E
+[2026-12-16 13:09:23] Instagram: https://www.instagram.com/reel/DhAkZ6NA-NX/
+[2026-12-16 13:10:24] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719872889503190305
+[2026-12-16 13:10:24] POSTED 20261216-102359-roblox-2026-replay-year-end-tr: https://youtube.com/shorts/ikFzP95-D6E
