@@ -1,8 +1,3 @@
-[2026-12-07 10:50:07] scan: 127 trend items -> 12 topics: Minecraft Player Pushes Beyond the Boundaries of the Nether; What Happens When a Player Gets Admin Powers in a Roblox Horror Game; The Mysterious Disappearance of Minecraft Player Kane204; Tyson Fury vs Anthony Joshua Mega-Fight in Cardiff; Three Clueless Rats Try to Sail a Boat in 'All Rats On Deck'; Playing as a Soft Squishy Stress Toy in Roblox
-[2026-12-07 10:53:08] fact-check removed: ['Claim that Wemmbu pushed beyond server rules into uncharted void space', "Claim that he broke or shattered Minecraft's final frontier"]
-[2026-12-07 10:54:13] made 20261207-105009-minecraft-exploring-beyond-net (19s): Minecraft Player Breaks Nether Boundary on Unstable SMP
-[2026-12-07 10:54:19] YouTube: https://youtube.com/shorts/lw0aQprFRKU
-[2026-12-07 10:55:30] Instagram: https://www.instagram.com/reel/DgpJ7u_B08i/
 [2026-12-07 10:56:31] TikTok: https://www.tiktok.com/@trendpulse3767/video/7716498664469859623
 [2026-12-07 10:56:31] POSTED 20261206-221410-roblox-ragdoll-soccer-chaos: https://youtube.com/shorts/lw0aQprFRKU
 [2026-12-07 13:30:57] fact-check removed: ["The claim that Kane204 'vanished forever' (sources only state he was never seen on that server again).", "The detail that Kane204 explicitly 'logged off' after typing the messages (not specified in sources)."]
@@ -298,3 +293,8 @@
 [2026-12-16 16:19:33] Instagram: https://www.instagram.com/reel/DhA6IZSh0kQ/
 [2026-12-16 16:20:45] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719921969830956321
 [2026-12-16 16:20:45] POSTED 20261216-130432-greta-gerwig-narnia-magicians-: https://youtube.com/shorts/Injh-NCMO1U
+[2026-12-16 18:58:47] made 20261216-185448-roblox-rivals-esports-nations- (24s): Roblox just entered global pro esports
+[2026-12-16 18:58:53] YouTube: https://youtube.com/shorts/T6Wz6Nq3YOc
+[2026-12-16 18:59:54] Instagram: https://www.instagram.com/reel/DhBMg0sPq9J/
+[2026-12-16 19:00:57] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719963245091507495
+[2026-12-16 19:00:57] POSTED 20261216-161305-dunkin-banana-milk-2027-menu: https://youtube.com/shorts/T6Wz6Nq3YOc
