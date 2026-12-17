@@ -1,9 +1,3 @@
-[2026-12-08 10:48:35] POSTED 20261207-222543-spider-man-beyond-the-spider-v: https://youtube.com/shorts/EowvS_JXslQ
-[2026-12-08 13:32:42] made 20261208-132822-league-of-legends-tft-coming-t (20s): Roblox is getting official League of Legends games soon
-[2026-12-08 13:32:47] YouTube: https://youtube.com/shorts/5Um7PkpN9bs
-[2026-12-08 13:33:48] Instagram: https://www.instagram.com/reel/DgsA2L1hz_8/
-[2026-12-08 13:35:09] TikTok: https://www.tiktok.com/@trendpulse3767/video/7716910623312874791
-[2026-12-08 13:35:09] POSTED 20261208-104156-flamefrags-minecraft-mafia-tom: https://youtube.com/shorts/5Um7PkpN9bs
 [2026-12-08 19:19:36] roblox trends: 25 items
 [2026-12-08 19:21:11] scan: 127 trend items -> 12 topics: Vevo Formally Announced It Is Shutting Down Operations; Magic: The Gathering Officially Teams Up With Star Wars; HBO Max Drops Final Trailer for Harry Potter Reboot Series; Roblox Releases AI Tool 'Build' to Instantly Generate Game Worlds; Markiplier Explores 'Playrooms' - The Backrooms in an Infinite Ball Pit; Netflix's New Pride and Prejudice Adaptation Features Controversial Ending Change
 [2026-12-08 19:27:52] fact-check removed: ['Claim that viewers grew up watching those exact music videos on their screen', 'Claim that major record labels are shifting away from the platform entirely', 'Claim that streaming changed everything']
@@ -298,3 +292,9 @@
 [2026-12-17 16:17:49] Instagram: https://www.instagram.com/reel/DhDeqnogcHz/
 [2026-12-17 16:18:50] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720292567467756833
 [2026-12-17 16:18:50] POSTED 20261217-125906-roblox-reality-mode-preview: https://youtube.com/shorts/yB7KMcqIFB0
+[2026-12-17 18:59:48] fact-check removed: ["Claim that 'Nobody was supposed to find this in GTA 6'", "Reference to 'Vice City' (not mentioned in sources)", "Claim that scrutinizing alleyways already 'revealed a different story' (sources state people are actively scrutinizing to see what is traversable)"]
+[2026-12-17 19:01:19] made 20261217-185715-gta-6-rooftops-alleys-investig (29s): Is GTA 6 hiding the truth about rooftops?
+[2026-12-17 19:01:25] YouTube: https://youtube.com/shorts/Ddb7q6_yeCk
+[2026-12-17 19:02:26] Instagram: https://www.instagram.com/reel/DhDxkLSpXEB/
+[2026-12-17 19:07:01] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720335834582650151
+[2026-12-17 19:07:01] POSTED 20261217-160833-polar-vortex-stratospheric-war: https://youtube.com/shorts/Ddb7q6_yeCk
