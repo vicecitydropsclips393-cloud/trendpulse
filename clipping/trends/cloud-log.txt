@@ -1,12 +1,3 @@
-[2026-12-07 22:31:01] TikTok: https://www.tiktok.com/@trendpulse3767/video/7716677636788899105
-[2026-12-07 22:31:01] POSTED 20261207-193413-roblox-dw-city-hero: https://youtube.com/shorts/scypveeiQ6s
-[2026-12-08 10:40:22] roblox trends: 25 items
-[2026-12-08 10:41:55] scan: 129 trend items -> 12 topics: Riot Games Releasing Official League of Legends Games on Roblox; FlameFrags Defends the Minecraft Mafia Tomb on Unstable SMP; Playrooms Horror Game Turns Backrooms into a Giant Ball Pit; Roblox Players Sacrificing Teammates to Monsters; Gamer Spends Nearly $1M for 0.1% Roblox Christmas Class; Critical Security Bug Found in TeamViewer Remote Software
-[2026-12-08 10:45:07] fact-check removed: ['Claim that exactly four million people watched (sources state over 3.95 million / nearly 4 million views)', "Unsubstantiated embellishments like 'impossible Minecraft raid', 'dangerous stand', 'at all costs', and 'absolute chaos'"]
-[2026-12-08 10:46:07] made 20261208-104156-flamefrags-minecraft-mafia-tom (19s): FlameFrags Minecraft Mafia Tomb Defense Explodes Online
-[2026-12-08 10:46:12] YouTube: https://youtube.com/shorts/EowvS_JXslQ
-[2026-12-08 10:47:03] Instagram: https://www.instagram.com/reel/DgrtwZpqEny/
-[2026-12-08 10:48:35] TikTok: https://www.tiktok.com/@trendpulse3767/video/7716867640605674785
 [2026-12-08 10:48:35] POSTED 20261207-222543-spider-man-beyond-the-spider-v: https://youtube.com/shorts/EowvS_JXslQ
 [2026-12-08 13:32:42] made 20261208-132822-league-of-legends-tft-coming-t (20s): Roblox is getting official League of Legends games soon
 [2026-12-08 13:32:47] YouTube: https://youtube.com/shorts/5Um7PkpN9bs
@@ -298,3 +289,12 @@
 [2026-12-17 13:04:27] Instagram: https://www.instagram.com/reel/DhDIphTlW4w/
 [2026-12-17 13:06:08] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720242809759894817
 [2026-12-17 13:06:08] POSTED 20261217-101500-chipotle-teflon-grill-backlash: https://youtube.com/shorts/xxSKx7dRnCA
+[2026-12-17 16:07:11] roblox trends: 28 items
+[2026-12-17 16:08:28] scan: 136 trend items -> 12 topics: Polar Vortex Disruption Signal Forecast for January 2027; Debunking Rockstar's GTA 6 Rooftop and Alley World Design; Behind the Scenes of the Troy Aikman and Joe Buck Drama; GothamChess Pushes Streamer Jynxzi Toward 1000 ELO; The Absurd Difficulty of the 'Clear the Snow' Shoveling Game; Rockstar Rolls Out Official 'Grand Theft Auto VI: The Album'
+[2026-12-17 16:08:31] 🧠 TrendPulse Daily self-tuning | youtube: avg 590.5 views (88 posts) | instagram: avg 113.7 views (85 posts) | tiktok: avg 59.0 views (86 posts) | Favour: science, sports, internet culture, movies & tv · Avoid: - | No setting changes today.
+[2026-12-17 16:14:12] fact-check removed: ['Nobody was supposed to find this in GTA', 'We document hidden internet rabbit holes every day']
+[2026-12-17 16:15:19] made 20261217-160833-polar-vortex-stratospheric-war (24s): GTA 6 Map Leak Hidden Polar Vortex #Shorts
+[2026-12-17 16:15:27] YouTube: https://youtube.com/shorts/yB7KMcqIFB0
+[2026-12-17 16:17:49] Instagram: https://www.instagram.com/reel/DhDeqnogcHz/
+[2026-12-17 16:18:50] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720292567467756833
+[2026-12-17 16:18:50] POSTED 20261217-125906-roblox-reality-mode-preview: https://youtube.com/shorts/yB7KMcqIFB0
