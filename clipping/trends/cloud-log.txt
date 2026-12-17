@@ -1,11 +1,3 @@
-[2026-12-08 19:19:36] roblox trends: 25 items
-[2026-12-08 19:21:11] scan: 127 trend items -> 12 topics: Vevo Formally Announced It Is Shutting Down Operations; Magic: The Gathering Officially Teams Up With Star Wars; HBO Max Drops Final Trailer for Harry Potter Reboot Series; Roblox Releases AI Tool 'Build' to Instantly Generate Game Worlds; Markiplier Explores 'Playrooms' - The Backrooms in an Infinite Ball Pit; Netflix's New Pride and Prejudice Adaptation Features Controversial Ending Change
-[2026-12-08 19:27:52] fact-check removed: ['Claim that viewers grew up watching those exact music videos on their screen', 'Claim that major record labels are shifting away from the platform entirely', 'Claim that streaming changed everything']
-[2026-12-08 19:29:14] made 20261208-192112-vevo-shutting-down-2027 (20s): Vevo Shutting Down: The End of an Era #Shorts
-[2026-12-08 19:29:19] YouTube: https://youtube.com/shorts/iQj0sFYg7g8
-[2026-12-08 19:30:51] Instagram: https://www.instagram.com/reel/Dgspsq7BPhf/
-[2026-12-08 19:32:03] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717002603258793249
-[2026-12-08 19:32:03] POSTED 20261208-132822-league-of-legends-tft-coming-t: https://youtube.com/shorts/iQj0sFYg7g8
 [2026-12-08 22:16:31] 🧠 TrendPulse Daily self-tuning | youtube: avg 710.4 views (52 posts) | instagram: avg 125.4 views (49 posts) | tiktok: avg 78.7 views (50 posts) | Favour: science, sports, internet culture · Avoid: money & business | No setting changes today.
 [2026-12-08 22:17:49] fact-check removed: ['Gamers thought this crossover was completely impossible', 'Yet for thirty years']
 [2026-12-08 22:19:17] made 20261208-221632-mtg-star-wars-crossover-announ (23s): Magic The Gathering Star Wars Crossover Is Officially Happening
@@ -298,3 +290,11 @@
 [2026-12-17 19:02:26] Instagram: https://www.instagram.com/reel/DhDxkLSpXEB/
 [2026-12-17 19:07:01] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720335834582650151
 [2026-12-17 19:07:01] POSTED 20261217-160833-polar-vortex-stratospheric-war: https://youtube.com/shorts/Ddb7q6_yeCk
+[2026-12-17 22:01:01] roblox trends: 26 items
+[2026-12-17 22:02:37] scan: 133 trend items -> 12 topics: 'Jumanji' Teams Up With Roblox 'Steal a Brainrot' Game Creator; Anthropic Releases AI-Generated Hypotheses to Help Solve Biology; Roblox Players Are Obsessed With Cleaning Virtual Dirty Pools; The Craze Over Roblox Christmas Brainrot Collectibles; Roblox Players Revisit Classic 'Road to Area 51' Survival Games; Mark Zuckerberg & Priscilla Chan Welcome Fourth Child Named Leo
+[2026-12-17 22:06:14] comedy check removed 1 sentence(s): ['The sources mention Sony Pictures setting up events across Fortnite and Roblox, but do not state that they spent millions on them.']
+[2026-12-17 22:07:18] made 20261217-220239-jumanji-fortnite-roblox-steal- (16s): Roblox players just broke Hollywood marketing
+[2026-12-17 22:07:25] YouTube: https://youtube.com/shorts/PWPxPL4cJ0c
+[2026-12-17 22:08:16] Instagram: https://www.instagram.com/reel/DhEG21JSLEK/
+[2026-12-17 22:09:17] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720382865258614049
+[2026-12-17 22:09:17] POSTED 20261217-185715-gta-6-rooftops-alleys-investig: https://youtube.com/shorts/PWPxPL4cJ0c
