@@ -1,10 +1,3 @@
-[2026-12-09 17:09:29] fact-check removed: ['Claim that 12 million people dialed the hotline (12.8 million views were on YouTube)', 'Claim that fans thought this was just another trailer', 'Claim that the hotline proves something huge is ending']
-[2026-12-09 17:10:53] made 20261209-170622-godzilla-x-kong-supernova-trai (25s): TrendPulse Mystery: Godzilla x Kong Supernova Trailer Hotline
-[2026-12-09 17:10:59] YouTube: https://youtube.com/shorts/ICTEgw9GCMo
-[2026-12-09 17:11:40] Instagram: https://www.instagram.com/reel/Dgu-lMtMjfm/
-[2026-12-09 17:12:41] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717337732300721441
-[2026-12-09 17:12:41] POSTED 20261209-135609-nasa-roman-telescope-first-ima: https://youtube.com/shorts/ICTEgw9GCMo
-[2026-12-09 20:03:47] made 20261209-200039-roblox-ai-build-tool-us-launch (20s): TrendPulse Mystery: Roblox AI Build Tool Changes Everything
 [2026-12-09 20:03:53] YouTube: https://youtube.com/shorts/jP2voI28hrU
 [2026-12-09 20:05:05] Instagram: https://www.instagram.com/reel/DgvSYQCyvEi/
 [2026-12-09 20:06:26] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717382477286886689
@@ -298,3 +291,10 @@
 [2026-12-18 16:17:42] Instagram: https://www.instagram.com/reel/DhGDiEXgx_I/
 [2026-12-18 16:18:54] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720663592361594145
 [2026-12-18 16:18:54] POSTED 20261218-130023-jumanji-open-world-final-film-: https://youtube.com/shorts/0YnCDPvn8DM
+[2026-12-18 19:03:18] made 20261218-185357-roblox-feed-a-black-hole (22s): Roblox players feed an entire server to a black hole
+[2026-12-18 19:09:14] fact-check removed: ['The real reason critics hid their Doomsday reviews', 'Major publications are in complete war over the movie', 'Two iconic critics, two opposite worlds', 'Massive search volume']
+[2026-12-18 19:09:57] made 20261218-190319-avengers-doomsday-reviews (15s): Why Critics Are Completely Split on Doomsday
+[2026-12-18 19:10:09] YouTube: https://youtube.com/shorts/gFqLfs-8uD4
+[2026-12-18 19:11:41] Instagram: https://www.instagram.com/reel/DhGXbLQIPwq/
+[2026-12-18 19:13:03] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720708461025070375
+[2026-12-18 19:13:03] POSTED 20261218-185357-roblox-feed-a-black-hole: https://youtube.com/shorts/gFqLfs-8uD4
