@@ -1,13 +1,3 @@
-[2026-12-09 11:26:58] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717248602111839521
-[2026-12-09 11:26:58] POSTED 20261208-221632-mtg-star-wars-crossover-announ: https://youtube.com/shorts/wiUo-sTLSlw
-[2026-12-09 13:59:06] fact-check removed: ['Zero astronomers expected this cosmic chaos', 'revealed thousands of stars crammed together like commuters on a subway', 'proves star birth is way more violent than imagined']
-[2026-12-09 14:00:14] made 20261209-135609-nasa-roman-telescope-first-ima (24s): TrendPulse Mystery: NASA Roman Telescope Stellar Melting Pot
-[2026-12-09 14:00:19] YouTube: https://youtube.com/shorts/2XQPtw3HB1k
-[2026-12-09 14:02:11] Instagram: https://www.instagram.com/reel/Dguo2qDBBSj/
-[2026-12-09 14:10:08] TikTok: https://www.tiktok.com/@trendpulse3767
-[2026-12-09 14:10:08] POSTED 20261209-111850-roblox-sam-raimi-99-nights-mov: https://youtube.com/shorts/2XQPtw3HB1k
-[2026-12-09 17:03:30] roblox trends: 29 items
-[2026-12-09 17:06:21] scan: 134 trend items -> 12 topics: Godzilla x Kong: Supernova Official Teaser Trailer Drops; HBO Max Releases Official Final Trailer for Harry Potter Reboot Series; Roblox Rolls Out AI Game-Creation Tool 'Build' in the US; Spaceballs 2: The New One Official Trailer Brings Back Dark Helmet; Tyson Fury and Anthony Joshua Face Off for All-British Heavyweight Clash; Fortnite Players Test New First-Person Gameplay Mode
 [2026-12-09 17:09:29] fact-check removed: ['Claim that 12 million people dialed the hotline (12.8 million views were on YouTube)', 'Claim that fans thought this was just another trailer', 'Claim that the hotline proves something huge is ending']
 [2026-12-09 17:10:53] made 20261209-170622-godzilla-x-kong-supernova-trai (25s): TrendPulse Mystery: Godzilla x Kong Supernova Trailer Hotline
 [2026-12-09 17:10:59] YouTube: https://youtube.com/shorts/ICTEgw9GCMo
@@ -298,3 +288,13 @@
 [2026-12-18 13:08:59] Instagram: https://www.instagram.com/reel/DhFt8i3hoPy/
 [2026-12-18 13:10:00] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720614978314620193
 [2026-12-18 13:10:00] POSTED 20261218-101342-guardians-star-lord-solo-pitch: https://youtube.com/shorts/_VTGxlGvmsU
+[2026-12-18 16:03:57] roblox source google news failed: not well-formed (invalid token): line 1, column 252
+[2026-12-18 16:03:57] roblox trends: 5 items
+[2026-12-18 16:09:01] scan: 111 trend items -> 12 topics: Avengers: Doomsday Sparks Divided Reviews from The New York Times and The New Yorker; iPhone Owners Have Until Monday to Claim Up to $95 in Apple Settlement; Pokémon TCG 30th Celebration Elite Trainer Box Hits Massive Discounts at Walmart; Alex Karp Defends Palantir’s Sovereign AI Amid Industry Tech Debates; Organizers Claim Getting Cher for Glastonbury is 'Better Than Elvis'; Xbox Offers Six Free Games Without Requiring Game Pass
+[2026-12-18 16:09:04] 🧠 TrendPulse Daily self-tuning | youtube: avg 569.6 views (93 posts) | instagram: avg 115.4 views (90 posts) | tiktok: avg 58.7 views (91 posts) | Favour: science, sports, gaming, cars · Avoid: - | Changed: posts/day 5 -> 4 (recent videos down; fewer, better posts)
+[2026-12-18 16:16:27] comedy check removed 3 sentence(s): ['Sentence 0 claims nobody was supposed to find this, which is not supported by the sources.', 'Sentence 1 mentions faking being sick to skip virtual school, which is not stated in the sources.', 'Sentence 2 describes specific exaggerated events like rogue clinic doctors and digital parents not found in the sources.']
+[2026-12-18 16:16:27] make FAILED for 'Gamers Find Out What Happens When You Fake Being Sick in Roblox': comedy script had too many unsupported facts
+[2026-12-18 16:16:31] YouTube: https://youtube.com/shorts/0YnCDPvn8DM
+[2026-12-18 16:17:42] Instagram: https://www.instagram.com/reel/DhGDiEXgx_I/
+[2026-12-18 16:18:54] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720663592361594145
+[2026-12-18 16:18:54] POSTED 20261218-130023-jumanji-open-world-final-film-: https://youtube.com/shorts/0YnCDPvn8DM

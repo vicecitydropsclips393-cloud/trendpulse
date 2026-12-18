@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "channel_name": "TrendPulse Daily",
-  "posts_per_day": 5,
+  "posts_per_day": 4,
   "post_hours": [
     9,
     23

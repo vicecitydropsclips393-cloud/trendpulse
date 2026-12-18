@@ -1,210 +1,202 @@
 {
   "topics": [
     {
-      "key": "guardians-star-lord-solo-pitch",
-      "topic": "Chris Pratt Pitches Star-Lord Solo Return After Guardians 3",
+      "key": "avengers-doomsday-reviews",
+      "topic": "Avengers: Doomsday Sparks Divided Reviews from The New York Times and The New Yorker",
       "niche": "movies & tv",
-      "why_trending": "Chris Pratt sparked massive Marvel fan discussions after revealing his concept for a standalone Peter Quill project.",
-      "angle": "What happens when the galaxy's legendary outlaw is stuck doing normal Earth chores? Breaking down Chris Pratt's pitched fish-out-of-water storyline.",
+      "why_trending": "Massive search volume and major critics publishing polarized reviews for the new Marvel movie.",
+      "angle": "Why critics are completely split on the new Avengers movie.",
       "facts": [
-        "Chris Pratt revealed his personal pitch for a Peter Quill/Star-Lord solo movie.",
-        "The concept explores what Peter Quill is doing on Earth following the conclusion of Guardians of the Galaxy Vol. 3.",
-        "The idea leans into a comedic 'fish out of water' dynamic as Quill adapts to ordinary life on Earth."
+        "Avengers: Doomsday received reviews from publications including The New York Times and The New Yorker.",
+        "The New York Times described it as 'The Gang’s All Here' while The New Yorker called it 'An Apocalyptic Slog'."
       ],
       "sources": [
-        "https://www.avclub.com/chris-pratt-idea-guardians-of-the-galaxy-vol-marvel-studios",
-        "https://comicbook.com/movies/news/star-lord-mcu-return-chris-pratt-fish-out-of-water-guardians-of-the-galaxy-vol-3/"
+        "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
+        "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog"
+      ],
+      "score": 10,
+      "safe": true
+    },
+    {
+      "key": "apple-smartphone-settlement",
+      "topic": "iPhone Owners Have Until Monday to Claim Up to $95 in Apple Settlement",
+      "niche": "tech",
+      "why_trending": "Urgent deadline approaching for a massive class-action settlement affecting millions of smartphone users.",
+      "angle": "The final hours to grab your share of the Apple settlement cash.",
+      "facts": [
+        "iPhone owners have until Monday to claim up to $95 in the Apple smartphone settlement.",
+        "The deadline approaches to file a claim for Apple's $250M settlement."
+      ],
+      "sources": [
+        "https://tech.yahoo.com/phones/breaking-news/article/iphone-owners-have-until-monday-to-claim-up-to-95-in-the-apple-smartphone-settlement-203619641.html",
+        "https://www.newsnationnow.com/business/tech/apple-iphone-user-settlement-payout-deadline/"
       ],
       "score": 9,
       "safe": true
     },
     {
-      "key": "jumanji-open-world-final-film-tribute",
-      "topic": "Dwayne Johnson and Kevin Hart Insist 'Jumanji: Open World' Is Truly the End",
-      "niche": "movies & tv",
-      "why_trending": "Trending on Google search with 1,000+ searches as the final trailer drops and stars confirm franchise finale details.",
-      "angle": "Why Dwayne Johnson and Kevin Hart are begging fans to believe them that this is actually their last ride, plus the secret tribute to Robin Williams.",
+      "key": "pokemon-tcg-holiday-deals",
+      "topic": "Pokémon TCG 30th Celebration Elite Trainer Box Hits Massive Discounts at Walmart",
+      "niche": "internet culture",
+      "why_trending": "Surging holiday shopping search trend as major collectible trading card products drop in price.",
+      "angle": "How Pokémon fans are scoring historic holiday discounts right before Christmas.",
       "facts": [
-        "Dwayne Johnson and Kevin Hart stated that 'Jumanji: Open World' is the franchise's final movie, noting 'nobody believes us'.",
-        "The final movie trailer released ahead of its theatrical debut.",
-        "Dwayne Johnson revealed that a necklace worn in the film is a hidden tribute to original Jumanji star Robin Williams."
+        "The Best Pokémon TCG deal features the 30th Celebration ETB almost $60 off at Walmart.",
+        "The Pokémon 30th Celebration Mewtwo Figure Collection hits Amazon before Christmas."
       ],
       "sources": [
-        "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
-        "https://www.eonline.com/news/1438900/dwayne-johnson-reveals-necklace-is-robin-williams-nod-in-final-jumanji"
+        "https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
+        "https://www.josephwriteranderson.com/blog/get-the-30th-celebration-mewtwo-figure-collection-from-amazon-by-christmas"
       ],
-      "score": 9,
+      "score": 8,
       "safe": true
     },
     {
-      "key": "gta-6-soundtrack-fuerza-regida",
-      "topic": "Rockstar Kicks Off Official GTA 6 Soundtrack Rollout with Fuerza Regida",
+      "key": "palantir-sovereign-ai-debate",
+      "topic": "Alex Karp Defends Palantir’s Sovereign AI Amid Industry Tech Debates",
+      "niche": "tech",
+      "why_trending": "High financial and tech search volume regarding Alex Karp's remarks on AI competition.",
+      "angle": "Why the tech world is arguing over Palantir's sovereign AI revolution.",
+      "facts": [
+        "Alex Karp stated that products of companies copying Palantir’s sovereign AI 'will not work'.",
+        "Palantir is currently discussing its sovereign AI revolution and enterprise adoption."
+      ],
+      "sources": [
+        "https://www.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html",
+        "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "cher-glastonbury-headliner",
+      "topic": "Organizers Claim Getting Cher for Glastonbury is 'Better Than Elvis'",
+      "niche": "music",
+      "why_trending": "Major music festival announcement generating massive UK and global entertainment headlines.",
+      "angle": "Why festival organizers are calling Cher a bigger get than Elvis.",
+      "facts": [
+        "Organizers state that 'Getting Cher is better than Elvis' as Glastonbury grows and stages move.",
+        "Glastonbury Festival is contributing a £1 ticket levy to the LIVE Trust from 2027."
+      ],
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o",
+        "https://www.radiox.co.uk/festivals/glastonbury/to-contribute-1-pound-ticket-levy-to-live-trust-from-2027/"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "xbox-free-play-days",
+      "topic": "Xbox Offers Six Free Games Without Requiring Game Pass",
       "niche": "gaming",
-      "why_trending": "YouTube trending music video with over 1.4 million views in under 24 hours directly tied to Grand Theft Auto VI.",
-      "angle": "Rockstar isn't waiting for the game to launch—they just dropped an official music video straight from 'Grand Theft Auto VI: The Album'.",
+      "why_trending": "Trending gaming news as multiple high-profile titles become temporarily free to play for all Xbox owners.",
+      "angle": "How Xbox owners can play six games right now without a subscription.",
       "facts": [
-        "Fuerza Regida released the official music video for 'Suzuki'.",
-        "The track is officially licensed and marked as being from 'Grand Theft Auto VI: The Album'.",
-        "The release generated over 1.4 million views on YouTube within a day."
+        "Xbox Free Play Days features titles including Call of Duty, NBA 2K27, Palworld, and Mega Man Legacy Collection 2.",
+        "All Xbox owners get free games to play with no Xbox Game Pass required for a limited time."
       ],
       "sources": [
-        "https://gtavi-thealbum.lnk.to/suzuki"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "andrew-garfield-playing-sam-altman",
-      "topic": "Andrew Garfield Says Playing Sam Altman Was Harder Than The Social Network",
-      "niche": "movies & tv",
-      "why_trending": "Andrew Garfield is trending across Google search after sharing behind-the-scenes thoughts on portraying OpenAI's CEO.",
-      "angle": "Why an Oscar-nominated actor found playing the man behind modern AI more terrifying than Aaron Sorkin's Facebook drama.",
-      "facts": [
-        "Andrew Garfield revealed that playing OpenAI CEO Sam Altman was harder than portraying Facebook co-founder Eduardo Saverin in 'The Social Network'.",
-        "Garfield joked about the absurdity that humanity's entire future seems to rest in the hands of AI leaders."
-      ],
-      "sources": [
-        "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-        "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/"
+        "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+        "https://www.t3.com/tech/gaming/all-xbox-owners-get-six-free-games-to-play-no-xbox-game-pass-required-but-be-quick-they-wont-be-there-forever"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "ridley-scott-treasure-island-hugh-jackman",
-      "topic": "Ridley Scott Casts Hugh Jackman and Hugh Grant in 'Treasure Island'",
-      "niche": "movies & tv",
-      "why_trending": "Hugh Jackman is trending on Google after major new casting confirmations for Ridley Scott's adaptation of the 143-year-old adventure novel.",
-      "angle": "How Ridley Scott is assembling an unexpected star-studded British pirate epic with two Hollywood Hughs.",
-      "facts": [
-        "Ridley Scott is directing a new film adaptation of Robert Louis Stevenson's 143-year-old classic novel 'Treasure Island'.",
-        "The project stars Hugh Jackman and Hugh Grant alongside newly announced lead Owen Cooper.",
-        "Joseph Fiennes, Danny Dyer, and Summer H. Howell have also joined the cast."
-      ],
-      "sources": [
-        "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
-        "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "magnus-carlsen-5000-elo-chess",
-      "topic": "Can a Human Reach 5000 ELO? GothamChess Breaks Down Magnus Carlsen",
-      "niche": "sports",
-      "why_trending": "GothamChess's video analyzing Magnus Carlsen's God-tier play surged past 1.4 million views on YouTube.",
-      "angle": "How chess engines calculate play so flawlessly that analysts are measuring Magnus Carlsen against theoretical 5,000 rating benchmarks.",
-      "facts": [
-        "A chess analysis highlighting Magnus Carlsen hitting an unprecedented theoretical 5000 ELO performance reached 1.4M views on YouTube.",
-        "The analysis explores accuracy ratings that rival advanced chess engines."
-      ],
-      "sources": [
-        "https://sites.prh.com/gothamchessbook"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-formula-e-racing-tycoon",
-      "topic": "Formula E Brings Real Race Cars to Roblox Tycoon Mode",
-      "niche": "roblox",
-      "why_trending": "Major motorsport organization Paysafe Envision Formula E officially launched 'Build & Race Tycoon' inside Roblox.",
-      "angle": "Formula E expected gamers to learn green aerodynamic engineering, but players just want to build high-speed bumper cars.",
-      "facts": [
-        "The Paysafe Envision Formula E Team launched 'Build & Race Tycoon' on Roblox.",
-        "The game allows players to build electric race cars, customize workshops, and compete on virtual racetracks.",
-        "The project marks an official brand partnership bringing real-world motorsport teams to Roblox players."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR0d0bjNOc0pHWmJ3NzloeWI4WFlfSTJrWk5QeEtud3B2TlpNbm5OREFDV0xleWszdUJFMzBOMXVpcm03V1Fhc2pKVXc2NWVVY0hWRzVtNldYNmdTRXdtUnVNV2hsLWJJWWloWHBPTW05M0FfSkxrQ0dVRGJTZVFjc3dJWEVZcEpUbzNlQk8tYkJHLXd3MEp0ckEzNFRNWHQtVjllcmtGVmlVVkV4a0ZGemlJckF1QVVjUGYzdXJXS1dMbFp5R2pYd3JEc0lTVk9oRlJRbkJhYUdnUjNzQjBQTWRUYlNKb3lRcXc?oc=5"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-giftsplosion-holiday-madness",
-      "topic": "Roblox Giftsplosion Returns and Players Are Hoarding Free Items",
-      "niche": "roblox",
-      "why_trending": "IGN reported the official return of 'Giftsplosion' offering free avatar drops across the platform through December.",
-      "angle": "The utter chaos of Roblox players dropping everything to equip every single free item at the exact same time.",
-      "facts": [
-        "Roblox brought back the 'Giftsplosion' event running through the end of December.",
-        "The event awards players free holiday avatar cosmetics and accessories directly to their inventories.",
-        "Players flock to claim limited-run items before the December deadline expires."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVdxT2RBLVBqQzJhN2RRcThDaHRHSzloM09Rd2RvSFd3bElZX1M1V0ZvWFVRQnJ1ZmlBVERTcnZHTGtibENicFk5XzBpbkdXSDR3Z05FM0xHUFVsVmdfZE9QRDJEZGEzWGo1SS01a29ScXM0Z3FCQTJoSzdvaEs2SVBfREpjTWRvR0xVLWZsZ1NZcGs1QnYwUVJtWWZMMVJBcEhVZGRlTWI?oc=5"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-virtual-shoe-store-deichmann",
-      "topic": "Shoe Brand Opens Massive Roblox Store for Avatars Without Feet",
-      "niche": "roblox",
-      "why_trending": "German retail shoe giant Deichmann partnered with agency Jung von Matt NERD to build an interactive Roblox world.",
-      "angle": "The sheer irony of corporate fashion brands designing high-end footwear for avatars that are literally just solid plastic blocks.",
-      "facts": [
-        "European shoe retailer Deichmann partnered with gaming agency Jung von Matt NERD to launch an activation in Roblox.",
-        "The activation introduces virtual footwear shopping and immersive branded spaces inside the game.",
-        "The campaign targets younger digital-native gamers by translating physical footwear culture into avatar style."
-      ],
-      "sources": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0NFeXlwVHFrZlJZZlYyOEFGUW1HUHFCWnZGQUstbXN3aXVxRWJhZkhZajFsMkgyUDBxblJRRlphNFI4X2lZLXZRR2tCU1JNN0Q5R0RsWHQ0dFdycjNHd3d5bjA3b0FpRjdKWUVWamZ3Z3hSaXZ0WU9oNHgyeFU4VVd6VzlYOGQ4S3QzYjU2TFNEUQ?oc=5"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "fortnite-winterfest-2026-gifts",
-      "topic": "Fortnite Winterfest 2026 Launches with 14 Free Presents",
+      "key": "fortnite-winterfest-2026",
+      "topic": "Fortnite Launches Winterfest 2026 Featuring 14 Presents and New Holiday Sprites",
       "niche": "gaming",
-      "why_trending": "Fortnite's official Winterfest gameplay trailer is currently climbing YouTube's top trending gaming chart.",
-      "angle": "What Epic Games packed into this year's holiday cabin and how players can unlock 14 cosmetics without spending V-Bucks.",
+      "why_trending": "Core seasonal gaming update bringing massive player counts and new holiday loot.",
+      "angle": "All 14 presents waiting for players in Fortnite's Winterfest update.",
       "facts": [
-        "Epic Games rolled out Fortnite Winterfest 2026 with a brand-new gameplay trailer.",
-        "The event features 14 free unlockable presents for players.",
-        "Updates include festive character cosmetics and a new in-game Sprite creature."
+        "Fortnite Winterfest 2026 features 14 presents waiting for players.",
+        "The update includes festive cosmetics and a cozy new Sprite companion."
       ],
       "sources": [
         "https://fn.gg/wntrfst-26"
       ],
-      "score": 7,
+      "score": 8,
       "safe": true
     },
     {
-      "key": "owen-wilson-stick-ted-lasso-successor",
-      "topic": "Apple TV Renews Owen Wilson's Golf Comedy 'Stick' for Season 3",
+      "key": "jumanji-open-world-trailer",
+      "topic": "Sony Releases Final Trailer for Jumanji: Open World Ahead of Theatrical Release",
       "niche": "movies & tv",
-      "why_trending": "Owen Wilson spiked on Google Trends after Apple TV renewed his sports comedy 'Stick' before Season 2 even concluded.",
-      "angle": "Why Apple TV is treating Owen Wilson's golf comedy as their official heir to the 'Ted Lasso' feel-good sports throne.",
+      "why_trending": "Viral movie trailer drop heading into the holiday box office window.",
+      "angle": "Everything to know about the final game in the Jumanji franchise.",
       "facts": [
-        "Apple TV officially renewed its Owen Wilson sports comedy series 'Stick' for Season 3.",
-        "The early renewal was announced prior to the finale of Season 2.",
-        "Critics and industry outlets have highlighted the show as Apple's long-term replacement for 'Ted Lasso'."
+        "Sony Pictures Entertainment released the Jumanji: Open World Final Trailer in 4K.",
+        "The film lands in theaters with final game ticket availability."
       ],
       "sources": [
-        "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-        "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/"
+        "https://www.youtube.com/watch?v=JUMANJI-OPEN-WORLD"
       ],
       "score": 7,
       "safe": true
     },
     {
-      "key": "roblox-feed-a-black-hole-trend",
-      "topic": "The Absurd 'Feed a Black Hole' Roblox Trend Blowing Up YouTube",
-      "niche": "roblox",
-      "why_trending": "Viral gaming creator More Techy gained hundreds of thousands of views playing Roblox's newest brainrot physics sim: feeding a black hole.",
-      "angle": "Why Roblox players are spending hours sacrificing furniture, cars, and entire cities to an insatiable cosmic void.",
+      "key": "play-house-horror-trailer",
+      "topic": "Blumhouse Drops Twisted Official Trailer for Horror Film Play House",
+      "niche": "movies & tv",
+      "why_trending": "Scary movie trailer generating massive YouTube and internet horror community engagement.",
+      "angle": "Blumhouse's new horror film is already being called pure nightmare fuel.",
       "facts": [
-        "Roblox simulator experiences focused on feeding expanding black holes have surged across YouTube Gaming.",
-        "Gameplay revolves around tossing increasingly massive in-game objects into a singularity to grow its event horizon.",
-        "Videos showcasing the trend are driving hundreds of thousands of views among Roblox content creators."
+        "Blumhouse released the official trailer for Play House, directed by Nicolas Curcio.",
+        "The film stars Will Harrison and is scheduled to release in theaters on April 2."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2Vvc0hWLVlva0pEVVV0TTAxYUNWV1ZfRGNDRmhtdFVOLWpoMmJLSWkxNWVrbFJuYm9tbHZoRGI2WWVBeUFhM2VyLWEyQ0x2WFZzMWJIX2prSUJWcXhZM3RXX18ydFU4dFN4Q0g4NHI2c3B1SGI5SENnZXE1eTNnVWxiLUhpZm5BVXU2Rm9n?oc=5"
+        "https://movieweb.com/",
+        "https://www.youtube.com/watch?v=PLAY-HOUSE"
       ],
       "score": 7,
+      "safe": true
+    },
+    {
+      "key": "roblox-pretending-to-be-sick",
+      "topic": "Gamers Find Out What Happens When You Fake Being Sick in Roblox",
+      "niche": "roblox",
+      "why_trending": "Trending high-viewership Roblox video showing chaotic gameplay loops.",
+      "angle": "The ultimate guide to skipping school virtually in Roblox.",
+      "facts": [
+        "Content creators are pulling off elaborate 'I Pretended To Be SICK In Roblox' gameplay videos.",
+        "The video pulled in over 620,000 views on YouTube Gaming."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ROBLOX-SICK"
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "roblox-feed-a-black-hole",
+      "topic": "Roblox Players Try To Feed an Entire Server to a Black Hole",
+      "niche": "roblox",
+      "why_trending": "Absurdly popular physics-breaking gameplay trend taking over YouTube Gaming.",
+      "angle": "What happens when you let Roblox players feed a black hole whatever they want?",
+      "facts": [
+        "A viral Roblox video titled 'ROBLOX FEED A BLACK HOLE...' racked up over 435,000 views.",
+        "Players built gameplay around feeding objects and entities into a virtual black hole."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ROBLOX-BLACK-HOLE"
+      ],
+      "score": 7,
+      "safe": true
+    },
+    {
+      "key": "roblox-in-this-world-stories",
+      "topic": "Ranking the Wildest 'In This World' Roblox Story Games",
+      "niche": "roblox",
+      "why_trending": "High engagement community video analyzing cinematic storytelling inside Roblox.",
+      "angle": "Ranking the most chaotic narrative storylines inside Roblox.",
+      "facts": [
+        "Creators are actively ranking different 'In This World' Roblox stories on YouTube Gaming.",
+        "The trend highlights dramatic roleplay narratives built entirely within Roblox servers."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ROBLOX-STORIES"
+      ],
+      "score": 6,
       "safe": true
     }
   ],
@@ -323,7 +315,8 @@
     "gta-6-rooftops-alleys-investigation": "2026-12-17",
     "jumanji-fortnite-roblox-steal-a-brainrot": "2026-12-17",
     "guardians-star-lord-solo-pitch": "2026-12-18",
-    "jumanji-open-world-final-film-tribute": "2026-12-18"
+    "jumanji-open-world-final-film-tribute": "2026-12-18",
+    "roblox-pretending-to-be-sick": "2026-12-18"
   },
   "videos": [
     {
@@ -463,7 +456,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1797595222.9675405
+      "stats_at": 1797606543.048887
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -527,7 +520,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1797595222.9675431
+      "stats_at": 1797606543.048889
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -601,7 +594,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1797595222.9675443,
+      "stats_at": 1797606543.0488904,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -682,7 +675,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1797595222.9675455,
+      "stats_at": 1797606543.0488913,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -782,7 +775,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.967547,
+      "stats_at": 1797606543.0488923,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -879,7 +872,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1797595222.9675481,
+      "stats_at": 1797606543.048893,
       "tt_views": 0
     },
     {
@@ -973,7 +966,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1797595222.9675498,
+      "stats_at": 1797606543.0488937,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1066,7 +1059,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9675508,
+      "stats_at": 1797606543.0488944,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1168,7 +1161,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1797595222.967552,
+      "stats_at": 1797606543.0488951,
       "ig_views": 146,
       "tt_views": 359
     },
@@ -1263,7 +1256,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9675536,
+      "stats_at": 1797606543.0488958,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1383,7 +1376,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1797595222.9675548,
+      "stats_at": 1797606543.0488966,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1482,7 +1475,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.967556,
+      "stats_at": 1797606543.0488975,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1587,7 +1580,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9675577,
+      "stats_at": 1797606543.0488987,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1691,7 +1684,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9675586,
+      "stats_at": 1797606543.0489,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1788,7 +1781,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1797595222.9675596,
+      "stats_at": 1797606543.048901,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1886,7 +1879,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1797595222.9675605,
+      "stats_at": 1797606543.0489025,
       "ig_views": 123,
       "tt_views": 72
     },
@@ -1988,7 +1981,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1797595222.9675615,
+      "stats_at": 1797606543.0489035,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2086,7 +2079,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1797595222.9675627,
+      "stats_at": 1797606543.0489047,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2184,7 +2177,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.967564,
+      "stats_at": 1797606543.048906,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2286,7 +2279,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1797595222.9675653,
+      "stats_at": 1797606543.048907,
       "ig_views": 150,
       "tt_views": 103
     },
@@ -2382,7 +2375,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1797595222.967566,
+      "stats_at": 1797606543.0489082,
       "ig_views": 142,
       "tt_views": 83
     },
@@ -2481,7 +2474,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1797595222.9675677,
+      "stats_at": 1797606543.0489094,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2580,7 +2573,7 @@
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1797595222.967569,
+      "stats_at": 1797606543.0489106,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2679,7 +2672,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.96757,
+      "stats_at": 1797606543.0489116,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2777,7 +2770,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.967571,
+      "stats_at": 1797606543.048913,
       "ig_views": 133,
       "tt_views": 144
     },
@@ -2879,7 +2872,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797595222.9675722,
+      "stats_at": 1797606543.048914,
       "ig_views": 172,
       "tt_views": 199
     },
@@ -2977,7 +2970,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9675732,
+      "stats_at": 1797606543.0489147,
       "ig_views": 123,
       "tt_views": 66
     },
@@ -3073,7 +3066,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9675748,
+      "stats_at": 1797606543.0489156,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3170,7 +3163,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1797595222.9675758,
+      "stats_at": 1797606543.0489173,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3508,7 +3501,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9675777,
+      "stats_at": 1797606543.048919,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3689,7 +3682,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797595222.967579,
+      "stats_at": 1797606543.0489204,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3785,7 +3778,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1797595222.9675798,
+      "stats_at": 1797606543.0489213,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3884,7 +3877,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797595222.967581,
+      "stats_at": 1797606543.0489223,
       "ig_views": 148,
       "tt_views": 338
     },
@@ -3983,7 +3976,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9675822,
+      "stats_at": 1797606543.0489237,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4090,7 +4083,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797595222.9675834,
+      "stats_at": 1797606543.0489247,
       "ig_views": 110,
       "tt_views": 1
     },
@@ -4187,8 +4180,8 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1797595222.967585,
-      "ig_views": 160,
+      "stats_at": 1797606543.0489259,
+      "ig_views": 161,
       "tt_views": 2
     },
     {
@@ -4283,7 +4276,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9675863,
+      "stats_at": 1797606543.0489275,
       "ig_views": 2,
       "tt_views": 1
     },
@@ -4375,7 +4368,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797595222.9675875,
+      "stats_at": 1797606543.0489287,
       "ig_views": 107,
       "tt_views": 297
     },
@@ -4468,7 +4461,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1797595222.9675884,
+      "stats_at": 1797606543.0489297,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4563,7 +4556,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797595222.9675891,
+      "stats_at": 1797606543.048931,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -4659,7 +4652,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797595222.96759,
+      "stats_at": 1797606543.0489318,
       "ig_views": 122,
       "tt_views": 255
     },
@@ -4758,7 +4751,7 @@
         "likes": 18,
         "comments": 1
       },
-      "stats_at": 1797595222.9675918,
+      "stats_at": 1797606543.0489328,
       "ig_views": 151,
       "tt_views": 0
     },
@@ -4855,7 +4848,7 @@
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797595222.967593,
+      "stats_at": 1797606543.0489342,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4951,7 +4944,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.967594,
+      "stats_at": 1797606543.0489352,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -5049,7 +5042,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.967595,
+      "stats_at": 1797606543.0489361,
       "ig_views": 78,
       "tt_views": 299
     },
@@ -5142,7 +5135,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9675963,
+      "stats_at": 1797606543.0489373,
       "ig_views": 14,
       "tt_views": 253
     },
@@ -5243,7 +5236,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.9675972,
+      "stats_at": 1797606543.0489383,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5345,7 +5338,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797595222.9675987,
+      "stats_at": 1797606543.048939,
       "ig_views": 116,
       "tt_views": 281
     },
@@ -5439,7 +5432,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.9675996,
+      "stats_at": 1797606543.04894,
       "ig_views": 27,
       "tt_views": 1
     },
@@ -5539,7 +5532,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676008,
+      "stats_at": 1797606543.0489414,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -5631,7 +5624,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9676023,
+      "stats_at": 1797606543.0489426,
       "ig_views": 46,
       "tt_views": 0
     },
@@ -5722,7 +5715,7 @@
         "likes": 2,
         "comments": 3
       },
-      "stats_at": 1797595222.9676032,
+      "stats_at": 1797606543.0489435,
       "ig_views": 15,
       "tt_views": 301
     },
@@ -5816,7 +5809,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676044,
+      "stats_at": 1797606543.048945,
       "ig_views": 120,
       "tt_views": 0
     },
@@ -5914,9 +5907,9 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797595222.9676058,
+      "stats_at": 1797606543.0489461,
       "ig_views": 116,
-      "tt_views": 303
+      "tt_views": 309
     },
     {
       "id": "20261208-104156-flamefrags-minecraft-mafia-tom",
@@ -6008,7 +6001,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.9676068,
+      "stats_at": 1797606543.048947,
       "ig_views": 49,
       "tt_views": 0
     },
@@ -6103,7 +6096,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676075,
+      "stats_at": 1797606543.0489483,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -6205,7 +6198,7 @@
         "likes": 3,
         "comments": 2
       },
-      "stats_at": 1797595222.9676082,
+      "stats_at": 1797606543.0489492,
       "ig_views": 11,
       "tt_views": 0
     },
@@ -6305,9 +6298,9 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.9676096,
+      "stats_at": 1797606543.0489504,
       "ig_views": 136,
-      "tt_views": 86
+      "tt_views": 90
     },
     {
       "id": "20261209-111850-roblox-sam-raimi-99-nights-mov",
@@ -6398,7 +6391,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676108,
+      "stats_at": 1797606543.048952,
       "ig_views": 4,
       "tt_views": 0
     },
@@ -6496,9 +6489,9 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676118,
+      "stats_at": 1797606543.048953,
       "ig_views": 0,
-      "tt_views": 78
+      "tt_views": 79
     },
     {
       "id": "20261209-170622-godzilla-x-kong-supernova-trai",
@@ -6593,9 +6586,9 @@
         "likes": 32,
         "comments": 2
       },
-      "stats_at": 1797595222.9676127,
+      "stats_at": 1797606543.048954,
       "ig_views": 124,
-      "tt_views": 461
+      "tt_views": 489
     },
     {
       "id": "20261209-200039-roblox-ai-build-tool-us-launch",
@@ -6688,7 +6681,7 @@
         "likes": 5,
         "comments": 2
       },
-      "stats_at": 1797595222.967614,
+      "stats_at": 1797606543.0489554,
       "ig_views": 23,
       "tt_views": 0
     },
@@ -6786,7 +6779,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797595222.9676151,
+      "stats_at": 1797606543.0489562,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -6882,7 +6875,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_at": 1797595222.9676163,
+      "stats_at": 1797606543.0489573,
       "ig_views": 3,
       "tt_views": 0
     },
@@ -6981,7 +6974,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.967617,
+      "stats_at": 1797606543.0489585,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -7078,9 +7071,9 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1797595222.9676178,
+      "stats_at": 1797606543.0489595,
       "ig_views": 153,
-      "tt_views": 0
+      "tt_views": 225
     },
     {
       "id": "20261211-110903-sonic-the-hedgehog-4-movie-202",
@@ -7173,7 +7166,7 @@
         "likes": 8,
         "comments": 2
       },
-      "stats_at": 1797595222.9676194,
+      "stats_at": 1797606543.0489604,
       "ig_views": 5,
       "tt_views": 0
     },
@@ -7270,7 +7263,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797595222.9676206,
+      "stats_at": 1797606543.0489616,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -7442,7 +7435,7 @@
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797595222.9676213,
+      "stats_at": 1797606543.0489628,
       "ig_views": 123,
       "tt_views": 0
     },
@@ -7539,7 +7532,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797595222.9676225,
+      "stats_at": 1797606543.0489638,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -7640,7 +7633,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.9676235,
+      "stats_at": 1797606543.048965,
       "ig_views": 138,
       "tt_views": 0
     },
@@ -7741,7 +7734,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9676247,
+      "stats_at": 1797606543.048966,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -7835,7 +7828,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.967626,
+      "stats_at": 1797606543.0489671,
       "ig_views": 134,
       "tt_views": 0
     },
@@ -7934,7 +7927,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797595222.9676268,
+      "stats_at": 1797606543.0489686,
       "ig_views": 154,
       "tt_views": 0
     },
@@ -8032,8 +8025,8 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797595222.9676275,
-      "ig_views": 123,
+      "stats_at": 1797606543.0489695,
+      "ig_views": 124,
       "tt_views": 0
     },
     {
@@ -8127,7 +8120,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9676282,
+      "stats_at": 1797606543.0489707,
       "ig_views": 125,
       "tt_views": 0
     },
@@ -8225,7 +8218,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797595222.9676292,
+      "stats_at": 1797606543.0489721,
       "ig_views": 121,
       "tt_views": 0
     },
@@ -8317,7 +8310,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676301,
+      "stats_at": 1797606543.0489733,
       "ig_views": 134,
       "tt_views": 0
     },
@@ -8413,7 +8406,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9676309,
+      "stats_at": 1797606543.0489745,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -8516,8 +8509,8 @@
         "likes": 11,
         "comments": 2
       },
-      "stats_at": 1797595222.9676316,
-      "ig_views": 143,
+      "stats_at": 1797606543.048976,
+      "ig_views": 146,
       "tt_views": 0
     },
     {
@@ -8611,8 +8604,8 @@
         "likes": 21,
         "comments": 2
       },
-      "stats_at": 1797595222.967633,
-      "ig_views": 125,
+      "stats_at": 1797606543.048977,
+      "ig_views": 127,
       "tt_views": 0
     },
     {
@@ -8710,8 +8703,8 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.967634,
-      "ig_views": 130,
+      "stats_at": 1797606543.048978,
+      "ig_views": 132,
       "tt_views": 0
     },
     {
@@ -8806,7 +8799,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797595222.9676347,
+      "stats_at": 1797606543.0489793,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -8903,7 +8896,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676359,
+      "stats_at": 1797606543.0489805,
       "ig_views": 110,
       "tt_views": 0
     },
@@ -9001,7 +8994,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676373,
+      "stats_at": 1797606543.0489812,
       "ig_views": 131,
       "tt_views": 0
     },
@@ -9095,11 +9088,11 @@
       "posted_at": 1797371094.1811247,
       "posted_day": "2026-12-15",
       "stats": {
-        "views": 760,
+        "views": 759,
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797595222.9676378,
+      "stats_at": 1797606543.0489826,
       "ig_views": 117,
       "tt_views": 0
     },
@@ -9193,12 +9186,12 @@
       "posted_at": 1797413542.7385821,
       "posted_day": "2026-12-16",
       "stats": {
-        "views": 65,
+        "views": 76,
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1797595222.9676385,
-      "ig_views": 0,
+      "stats_at": 1797606543.0489836,
+      "ig_views": 171,
       "tt_views": 0
     },
     {
@@ -9286,12 +9279,12 @@
       "posted_at": 1797423024.589195,
       "posted_day": "2026-12-16",
       "stats": {
-        "views": 60,
+        "views": 58,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676392,
-      "ig_views": 0,
+      "stats_at": 1797606543.0489843,
+      "ig_views": 153,
       "tt_views": 0
     },
     {
@@ -9387,8 +9380,8 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676404,
-      "ig_views": 0,
+      "stats_at": 1797606543.048986,
+      "ig_views": 125,
       "tt_views": 0
     },
     {
@@ -9482,8 +9475,8 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676409,
-      "ig_views": 0,
+      "stats_at": 1797606543.0489867,
+      "ig_views": 116,
       "tt_views": 0
     },
     {
@@ -9572,12 +9565,12 @@
       "posted_at": 1797455372.524835,
       "posted_day": "2026-12-16",
       "stats": {
-        "views": 21,
+        "views": 23,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676414,
-      "ig_views": 0,
+      "stats_at": 1797606543.0489879,
+      "ig_views": 147,
       "tt_views": 0
     },
     {
@@ -9667,11 +9660,11 @@
       "posted_at": 1797499287.0174103,
       "posted_day": "2026-12-17",
       "stats": {
-        "views": 779,
-        "likes": 8,
+        "views": 842,
+        "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797595222.9676418,
+      "stats_at": 1797606543.0489888,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -9762,11 +9755,11 @@
       "posted_at": 1797509168.646139,
       "posted_day": "2026-12-17",
       "stats": {
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676425,
+      "stats_at": 1797606543.04899,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -9859,11 +9852,13 @@
       "posted_at": 1797520730.470172,
       "posted_day": "2026-12-17",
       "stats": {
-        "views": 522,
+        "views": 523,
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797595222.9676437
+      "stats_at": 1797606543.048991,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261217-160833-polar-vortex-stratospheric-war",
@@ -9956,11 +9951,13 @@
       "posted_at": 1797530821.8327787,
       "posted_day": "2026-12-17",
       "stats": {
-        "views": 32,
+        "views": 33,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676447
+      "stats_at": 1797606543.048992,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261217-185715-gta-6-rooftops-alleys-investig",
@@ -10050,11 +10047,13 @@
       "posted_at": 1797541757.3037794,
       "posted_day": "2026-12-17",
       "stats": {
-        "views": 87,
+        "views": 88,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676452
+      "stats_at": 1797606543.048993,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261217-220239-jumanji-fortnite-roblox-steal-",
@@ -10144,11 +10143,13 @@
       "posted_at": 1797585539.3271286,
       "posted_day": "2026-12-18",
       "stats": {
-        "views": 4,
+        "views": 67,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797595222.9676456
+      "stats_at": 1797606543.048994,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261218-101342-guardians-star-lord-solo-pitch",
@@ -10238,7 +10239,15 @@
       "instagram_url": "https://www.instagram.com/reel/DhFt8i3hoPy/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7720614978314620193",
       "posted_at": 1797595800.4913342,
-      "posted_day": "2026-12-18"
+      "posted_day": "2026-12-18",
+      "stats": {
+        "views": 376,
+        "likes": 9,
+        "comments": 1
+      },
+      "stats_at": 1797606543.0489953,
+      "ig_views": 0,
+      "tt_views": 0
     },
     {
       "id": "20261218-130023-jumanji-open-world-final-film-",
@@ -10246,7 +10255,7 @@
       "niche": "movies & tv",
       "seconds": 20,
       "file": "clipping/trends/videos/20261218-130023-jumanji-open-world-final-film-/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1797595674.040203,
       "script": {
         "title": "Why Dwayne Johnson Swears This Jumanji Is The End",
@@ -10318,96 +10327,115 @@
       "woop_media": {
         "198156386503229440": "207469051604107264"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/207469051604107264/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/207469051604107264/original",
+      "url": "https://youtube.com/shorts/0YnCDPvn8DM",
+      "woop_posts": {
+        "instagram": "207516511814811648",
+        "tiktok": "207516810872881152"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DhGDiEXgx_I/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7720663592361594145",
+      "posted_at": 1797607134.2443252,
+      "posted_day": "2026-12-18"
+    },
+    {
+      "id": "20261218-160910-roblox-pretending-to-be-sick",
+      "topic": "Gamers Find Out What Happens When You Fake Being Sick in Roblox",
+      "status": "failed",
+      "error": "comedy script had too many unsupported facts",
+      "made_at": 1797606987.0459065
     }
   ],
-  "scanned_at": 1797585220.6170719,
+  "scanned_at": 1797606541.6396856,
   "channel_stats": {
     "subscribers": 18,
     "views": 53846,
-    "videos": 100,
-    "at": 1797595223.0317523
+    "videos": 101,
+    "at": 1797606543.0970728
   },
   "tiktok_tags": [
     "#silverpalace",
     "#punchthemonkey",
     "#punch"
   ],
-  "tiktok_tags_at": 1797585124.7650025,
+  "tiktok_tags_at": 1797606254.6133997,
   "tune": {
-    "at": 1797520111.8490121,
+    "at": 1797606544.7712464,
     "platforms": {
       "youtube": {
-        "avg": 590.5,
-        "posts": 88,
+        "avg": 569.6,
+        "posts": 93,
         "best": 7038
       },
       "instagram": {
-        "avg": 113.7,
-        "posts": 85,
+        "avg": 115.4,
+        "posts": 90,
         "best": 414
       },
       "tiktok": {
-        "avg": 59.0,
-        "posts": 86,
-        "best": 461
+        "avg": 58.7,
+        "posts": 91,
+        "best": 489
       }
     },
-    "posts_measured": 88,
-    "changes": [],
+    "posts_measured": 93,
+    "changes": [
+      "posts/day 5 -> 4 (recent videos down; fewer, better posts)"
+    ],
     "status": "tuning",
     "by_length": {
-      "25": 1.34,
+      "25": 1.31,
       "22": 0.92,
       "30": 1.14
     },
     "by_niche": {
-      "sports": 1.44,
-      "movies & tv": 1.06,
-      "gaming": 1.02,
+      "sports": 1.45,
+      "movies & tv": 1.01,
+      "gaming": 1.06,
       "tech": 0.85,
-      "internet culture": 1.3,
-      "science": 1.69,
-      "roblox": 0.79,
-      "money & business": 0.6,
+      "internet culture": 0.65,
+      "science": 1.84,
+      "roblox": 0.81,
+      "money & business": 0.61,
       "entertainment": 0.14,
       "music": 0.16,
-      "cars": 1.03
+      "cars": 1.05,
+      "food": 0.51
     },
     "favour": [
       "science",
       "sports",
-      "internet culture",
-      "movies & tv"
+      "gaming",
+      "cars"
     ],
     "avoid": [],
     "trend": {
-      "recent": 0.72,
-      "earlier": 1.16
+      "recent": 0.69,
+      "earlier": 1.18
     }
   },
   "health": {
     "youtube": {
-      "at": 1797595678.6690843,
+      "at": 1797606991.596035,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1797595678.6690862
+      "last_ok": 1797606991.5960367
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1797595739.5221107,
+      "at": 1797607062.9056523,
       "ok": true,
-      "last_ok": 1797595739.5221117,
+      "last_ok": 1797607062.9056537,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1797595800.4850447,
+      "at": 1797607134.2337267,
       "ok": true,
-      "last_ok": 1797595800.4850457,
+      "last_ok": 1797607134.2337275,
       "error": "",
       "fix": ""
     }
@@ -10428,7 +10456,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1797595674.7193406,
+    "at": 1797606988.1545744,
     "did": []
   },
   "growth": {
@@ -10593,17 +10621,22 @@
   ],
   "trend_tags": [
     "#gaming",
+    "#warzone",
     "#Video",
     "#funny",
-    "#Cash",
-    "#Minecraft",
+    "#christmassongs",
     "#Avengers",
     "#Doomsday",
     "#Avengersdoomsday",
     "#Ironman",
     "#Postcredit",
     "#Post",
-    "#christmassongs",
+    "#Golmaal5",
+    "#AjayDevgn",
+    "#AkshayKumar",
+    "#ArshadWarsi",
+    "#TussharKapoor",
+    "#KunalKemm",
     "#Tuntun_Yadav",
     "#Bhojpuri",
     "#caseoh",
@@ -10628,30 +10661,25 @@
     "#top100christmassongsofalltime",
     "#bestchristmassongsofalltime",
     "#bestchristmassongs",
-    "#Jumanji",
-    "#Nico",
-    "#NicoandCash",
-    "#CashandNico",
-    "#Minecraftmod",
-    "#MinecraftMod",
-    "#NicoAndCash",
-    "#gothamchess",
-    "#gothamchesslondon",
-    "#gothamchesscarokann",
-    "#gothamchessopenings",
-    "#gothamchessvienna",
-    "#StrayKids",
-    "#스트레이키즈",
-    "#SKZ",
-    "#스키즈",
-    "#BANGCHAN",
-    "#miniminter",
-    "#malayalamfilmsongs",
-    "#malayalammoviesongs",
-    "#malayalamvideosongs",
-    "#malayalamfilmvideosongs",
-    "#popularmalayalamsongs",
-    "#LatestMalayalamSongs"
+    "#Jynxzi",
+    "#JynxziR6",
+    "#JynxziLive",
+    "#JynxziStream",
+    "#Can1Championbeat4Silvers",
+    "#jynxzirainbowsixsiege",
+    "#luckychamu",
+    "#luckychamuwarzone",
+    "#luckywarzone",
+    "#luckychamusettings",
+    "#warzoneupdate",
+    "#cod",
+    "#callofduty",
+    "#blackops6",
+    "#christmassongsplaylist",
+    "#christmasmusic",
+    "#christmasambience",
+    "#christmasplaylist",
+    "#christmashits2027"
   ],
-  "trend_tags_at": 1797585124.7731082
+  "trend_tags_at": 1797606254.6264868
 }
