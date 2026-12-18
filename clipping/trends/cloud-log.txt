@@ -1,9 +1,3 @@
-[2026-12-09 11:18:49] scan: 134 trend items -> 12 topics: Sam Raimi Producing Live-Action Movie of Roblox Game '99 Nights in the Forest'; NASA's Roman Space Telescope Releases Stunning First Images; Godzilla x Kong: Supernova Teaser Trailer Drops; HBO Max Debuts Final Trailer for Harry Potter Series; Roblox Launches 'Build' AI Game Generator on iPhone; Roblox Creators Break the Game With Billions of Bouncy Balls
-[2026-12-09 11:23:25] made 20261209-111850-roblox-sam-raimi-99-nights-mov (14s): Roblox Horror Game Is Becoming a Real Movie
-[2026-12-09 11:23:29] 🧠 TrendPulse Daily self-tuning | youtube: avg 696.0 views (54 posts) | instagram: avg 123.9 views (51 posts) | tiktok: avg 84.0 views (52 posts) | Favour: science, sports, internet culture, movies & tv · Avoid: money & business | No setting changes today.
-[2026-12-09 11:24:42] growth review: youtube: 577 views/post (last week 756), followers 11 | instagram: 97 views/post (last week 147), followers 0 (+0 this week) | tiktok: 94 views/post (last week 67), followers 1 (+0 this week)
-[2026-12-09 11:24:45] YouTube: https://youtube.com/shorts/wiUo-sTLSlw
-[2026-12-09 11:25:36] Instagram: https://www.instagram.com/reel/DguW91SsEK1/
 [2026-12-09 11:26:58] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717248602111839521
 [2026-12-09 11:26:58] POSTED 20261208-221632-mtg-star-wars-crossover-announ: https://youtube.com/shorts/wiUo-sTLSlw
 [2026-12-09 13:59:06] fact-check removed: ['Zero astronomers expected this cosmic chaos', 'revealed thousands of stars crammed together like commuters on a subway', 'proves star birth is way more violent than imagined']
@@ -298,3 +292,9 @@
 [2026-12-18 10:17:38] Instagram: https://www.instagram.com/reel/DhFaWFbtE3F/
 [2026-12-18 10:18:59] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720570742185790759
 [2026-12-18 10:18:59] POSTED 20261217-220239-jumanji-fortnite-roblox-steal-: https://youtube.com/shorts/_3p7csLP1b8
+[2026-12-18 13:07:03] fact-check removed: ['keep swearing this movie is their absolute last ride together', 'what nobody noticed in the final trailer', 'We document hidden movie secrets every day (modified to match source tone)']
+[2026-12-18 13:07:54] made 20261218-130023-jumanji-open-world-final-film- (20s): Why Dwayne Johnson Swears This Jumanji Is The End
+[2026-12-18 13:07:58] YouTube: https://youtube.com/shorts/_VTGxlGvmsU
+[2026-12-18 13:08:59] Instagram: https://www.instagram.com/reel/DhFt8i3hoPy/
+[2026-12-18 13:10:00] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720614978314620193
+[2026-12-18 13:10:00] POSTED 20261218-101342-guardians-star-lord-solo-pitch: https://youtube.com/shorts/_VTGxlGvmsU
