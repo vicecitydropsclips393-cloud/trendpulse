@@ -1,9 +1,3 @@
-[2026-12-09 22:31:02] roblox trends: 27 items
-[2026-12-09 22:33:51] scan: 132 trend items -> 12 topics: Sonic the Hedgehog 4 Official Movie Trailer Drops for March 2027 Release; Spaceballs 2: The New One Teaser Trailer Released by Amazon MGM Studios; Marvel Sets December Theatrical Launch for Avengers: Doomsday; First Trailer for Spider-Man: Beyond the Spider-Verse Sparks Massive Online Breakdown; Roblox Rolls Out AI Game-Creation 'Build' Tool to U.S. Players on iPhone; Markiplier Dives Into 'Playrooms' — The Backrooms But It's a Giant Ball Pit
-[2026-12-09 22:35:20] fact-check removed: ['Sonic thought life in Green Hills was normal', 'And it gets stranger because this is officially his biggest adventure yet']
-[2026-12-09 22:36:24] made 20261209-223353-sonic-the-hedgehog-4-trailer-2 (18s): TrendPulse Mystery: Sonic the Hedgehog 4 Trailer Secret #Shorts
-[2026-12-09 22:36:29] YouTube: https://youtube.com/shorts/YLgJgoz6I4w
-[2026-12-09 22:37:20] Instagram: https://www.instagram.com/reel/Dgvj09yh1zF/
 [2026-12-09 22:38:42] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717421670503288103
 [2026-12-09 22:38:42] POSTED 20261209-200039-roblox-ai-build-tool-us-launch: https://youtube.com/shorts/YLgJgoz6I4w
 [2026-12-10 11:23:21] roblox trends: 24 items
@@ -298,3 +292,9 @@
 [2026-12-18 22:09:48] scan: 131 trend items -> 12 topics: Epic Games Removes Palworld From Store and Cancels Fortnite Crossover Just Days After Launch; Indie Developer Dani Secretly Releases Viral Game 'Megabonk'; Spaceballs 2: The New One Official Teaser Trailer Drops for 2027; College Football Playoff First-Round Brackets and Predictions Dominate Sports News; Blumhouse Releases Twisted Horror Movie Trailer for 'Play House'; Golmaal 5 Official Trailer Breaks Records Ahead of January 2027 Release
 [2026-12-18 22:15:28] fact-check removed: ["Claim that 'Nobody was supposed to find this in Palworld' (sources do not mention players finding anything hidden in the game)", "Claim attributing the issue to a 'simple listing error' (sources do not specify that a listing error caused the removal)"]
 [2026-12-18 22:16:13] made 20261218-220949-palworld-epic-removal (16s): Nobody was supposed to find this in Palworld #Shorts
+[2026-12-19 09:59:09] roblox trends: 28 items
+[2026-12-19 10:01:10] scan: 136 trend items -> 12 topics: SpaceX Attempts First-Ever Starship Double Rocket Catch; 100,000 Minecraft Players Wage Massive Dimension War; Indie Developer Dani Secretly Released a Viral Hit Game; Rohit Sharma Chases 400 ODI Sixes Milestone in Series Decider; Kagurabachi Anime Officially Confirmed for April 2027; Pedro Pascal Teases Reed Richards vs Doctor Doom Dynamic in Avengers: Doomsday
+[2026-12-19 10:01:14] YouTube: https://youtube.com/shorts/_BLCnGzIX5k
+[2026-12-19 10:02:15] Instagram: https://www.instagram.com/reel/DhH9VsapyJ2/
+[2026-12-19 10:03:26] TikTok: https://www.tiktok.com/@trendpulse3767/video/7720937901428575521
+[2026-12-19 10:03:26] POSTED 20261218-190319-avengers-doomsday-reviews: https://youtube.com/shorts/_BLCnGzIX5k
