@@ -1,191 +1,165 @@
 {
   "topics": [
     {
-      "key": "spacex-starship-double-catch",
-      "topic": "SpaceX Attempts First-Ever Starship Double Rocket Catch",
-      "niche": "science",
-      "why_trending": "SpaceX is trending on Google Trends with upcoming plans for Starship Flight 16's double landing test.",
-      "angle": "Explaining the engineering feat behind catching both the Super Heavy booster and Starship upper stage simultaneously.",
-      "facts": [
-        "SpaceX is preparing for Starship Flight 16 scheduled for a double landing test on December 20.",
-        "The mission aims to achieve the first-ever Starship double rocket catch.",
-        "SpaceX is also laying out roadmaps for Starship's inaugural flight from Florida's Space Coast."
-      ],
-      "sources": [
-        "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-        "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html"
-      ],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "minecraft-100k-player-war",
-      "topic": "100,000 Minecraft Players Wage Massive Dimension War",
-      "niche": "gaming",
-      "why_trending": "Parrot's video '100,000 Player Minecraft War: Nether VS Overworld' surged to over 3 million views on YouTube.",
-      "angle": "How an SMP server managed to coordinate 100,000 players battling across dimensions in an all-out Nether vs Overworld war.",
-      "facts": [
-        "Creator Parrot hosted an event simulating a conflict between 100,000 players on the Unstable SMP.",
-        "The server divided participants into dimensions: Overworld, Nether, and End.",
-        "The video gained over 3 million views shortly after release."
-      ],
-      "sources": [],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "dani-secret-megabonk-game",
-      "topic": "Indie Developer Dani Secretly Released a Viral Hit Game",
-      "niche": "gaming",
-      "why_trending": "Dani's comeback devlog reached over 5.4 million views on YouTube within hours.",
-      "angle": "How beloved indie developer Dani covertly built and launched the game Megabonk without telling anyone it was him.",
-      "facts": [
-        "Game developer Dani published a video titled 'I Secretly Made a Viral Game'.",
-        "The project revealed he secretly created and launched the viral indie game titled Megabonk.",
-        "The video racked up over 5.48 million views."
-      ],
-      "sources": [],
-      "score": 9,
-      "safe": true
-    },
-    {
-      "key": "rohit-sharma-odi-sixes-record",
-      "topic": "Rohit Sharma Chases 400 ODI Sixes Milestone in Series Decider",
-      "niche": "sports",
-      "why_trending": "'ind vs sl' has over 5,000+ searches on Google Trends as India and Sri Lanka clash in the 3rd ODI.",
-      "angle": "How Rohit Sharma is on the verge of becoming the first Indian cricketer to hit 400 ODI career sixes at Narendra Modi Stadium.",
-      "facts": [
-        "India and Sri Lanka are facing off in the 3rd ODI series decider at Narendra Modi Stadium in Ahmedabad.",
-        "Rohit Sharma is eyeing a record milestone of 400 ODI sixes, an achievement no Indian batter has reached before.",
-        "Sri Lanka is pushing for a historic series victory against India."
-      ],
-      "sources": [
-        "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
-        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview"
-      ],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "kagurabachi-anime-premiere-date",
-      "topic": "Kagurabachi Anime Officially Confirmed for April 2027",
-      "niche": "entertainment",
-      "why_trending": "Trailers released by CyberAgent ANIME Global and Crunchyroll are trending rapidly on YouTube.",
-      "angle": "Why the manga community went wild after the official animated trailer confirmed the adaptation of Chihiro's revenge saga.",
-      "facts": [
-        "The official first trailer for Kagurabachi was released by CyberAgent ANIME Global and Crunchyroll.",
-        "The anime is officially scheduled to premiere on April 3, 2027.",
-        "The story follows Chihiro Rokuhira, an aspiring swordsmith seeking revenge driven by hatred."
-      ],
-      "sources": [],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "pedro-pascal-reed-richards-doom-dynamic",
-      "topic": "Pedro Pascal Teases Reed Richards vs Doctor Doom Dynamic in Avengers: Doomsday",
+      "key": "kagurabachi-anime-crunchyroll",
+      "topic": "Kagurabachi Official Anime Trailer Drops Ahead of 2027 Premiere",
       "niche": "movies & tv",
-      "why_trending": "Pedro Pascal is trending on Google Trends after sharing details on joining Marvel's Avengers: Doomsday family.",
-      "angle": "What Pedro Pascal revealed about bringing the legendary Fantastic Four and Doctor Doom rivalry to life alongside Robert Downey Jr.",
+      "why_trending": "The official trailer for the heavily anticipated Kagurabachi anime adaptation has dropped, drawing massive view counts and excitement on YouTube ahead of its Crunchyroll release on April 3, 2027.",
+      "angle": "Explain how the internet's favorite meme manga is officially becoming an anime and when fans can finally stream it.",
       "facts": [
-        "Pedro Pascal portrays Reed Richards (Mister Fantastic) in Marvel's upcoming projects.",
-        "Pascal stated that Marvel would be 'crazy' not to play off the Mister Fantastic and Doctor Doom comic dynamic in Avengers: Doomsday.",
-        "He joked that he has officially made it to Marvel's 'adults' table'."
+        "Kagurabachi is coming to Crunchyroll on April 3, 2027.",
+        "The story follows Chihiro Rokuhira, a boy who aspires to become a swordsmith and trains under his father.",
+        "Official trailers were released by Crunchyroll and CyberAgent ANIME Global."
       ],
       "sources": [
-        "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/",
-        "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table"
+        "https://www.youtube.com/watch?v=Kagurabachi",
+        "https://www.youtube.com/watch?v=Kagurabachi2"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "minecraft-nether-vs-overworld-war",
+      "topic": "100,000 Player Minecraft Server Splits Into a Massive Nether vs Overworld War",
+      "niche": "gaming",
+      "why_trending": "Massive multiplayer Minecraft servers are pulling millions of views as community conflicts and dimension-wide wars erupt across platforms.",
+      "angle": "Break down the chaos of a massive server split where players in different dimensions went to war.",
+      "facts": [
+        "The Unstable SMP world was split into three different dimensions: the Overworld, the Nether, and the End.",
+        "For years the dimensions lived in peace until conflict broke out, leading to massive player involvement."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Parrot"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "roblox-build-ai-tool-2027",
+      "topic": "Roblox Announces Global AI Game Creation Tool 'Build' for 2027",
+      "niche": "roblox",
+      "why_trending": "Tech and gaming news circles are buzzing over Roblox's newly announced plans to roll out global AI game creation tools, sparking massive debate over the future of game engines.",
+      "angle": "Explain how Roblox is letting anyone build games instantly with artificial intelligence starting in 2027.",
+      "facts": [
+        "Roblox plans a global launch of its AI game creation tool named 'Build' in 2027.",
+        "The platform also announced plans for ad tests alongside the tool rollout."
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2FybXhDNER3ZGRvbG1ZTE9oYXV4VjcyWUFINVpuMndYZWlKaDJDR1NJcnZ2ZEExV25odk5kYTgtdEt3aEhheTU2WHI0OTdjSFBIRkhZaDlVYVE5UWJ3bl9DcE9VcldqRnAzdU9CTzVMUk9STDYyN0xGMDh2SzNnbFg2WXg"
+      ],
+      "score": 9,
+      "safe": true
+    },
+    {
+      "key": "spaceballs-2-teaser-trailer",
+      "topic": "Spaceballs 2: The New One Teaser Trailer Surprises Sci-Fi Fans",
+      "niche": "movies & tv",
+      "why_trending": "A teaser trailer for Spaceballs 2: The New One has captured hundreds of thousands of views, sparking massive nostalgia and curiosity online.",
+      "angle": "Explore the sudden return of a legendary sci-fi parody franchise decades after the original.",
+      "facts": [
+        "Spaceballs 2: The New One released an official teaser trailer targeting a cinema release date.",
+        "The project involves classic comedy elements tied to Mel Brooks' original universe."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Spaceballs2"
       ],
       "score": 8,
       "safe": true
     },
     {
       "key": "gothamchess-first-chess-update",
-      "topic": "GothamChess Breaks Down the First Major Chess Update in 2,000 Years",
-      "niche": "internet culture",
-      "why_trending": "GothamChess's video 'FIRST CHESS UPDATE IN 2000 YEARS' garnered over 2 million views on YouTube.",
-      "angle": "The comedic and analytical breakdown of community rule tweaks and variant updates shaking up the centuries-old board game.",
+      "topic": "GothamChess Reacts to the First Major Chess Update in 2000 Years",
+      "niche": "gaming",
+      "why_trending": "Gaming creator GothamChess pulled in millions of views with a viral video covering a shocking fictional 'patch note' style update to chess.",
+      "angle": "Look at how the chess community reacted to a hilarious hypothetical patch update for a 2,000-year-old board game.",
       "facts": [
-        "Creator Levy Rozman (GothamChess) posted a video analyzing new variant rules branded as the first chess update in two millennia.",
-        "The video pulled in over 2.09 million views on YouTube within a short window."
+        "GothamChess published a viral video titled 'FIRST CHESS UPDATE IN 2000 YEARS'.",
+        "The video gained millions of views on YouTube within days of release."
       ],
-      "sources": [],
+      "sources": [
+        "https://www.youtube.com/watch?v=GothamChess"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "raft-the-deep-expansion",
+      "topic": "Raft Unveils Deep Sea Expansion Trailer Filled With Sunken Ruins",
+      "niche": "gaming",
+      "why_trending": "Survival game fans are flooding to the brand-new expansion reveal trailer for Raft, eager to explore underwater depths and puzzles.",
+      "angle": "Showcase how the survival hit Raft is taking players deep underwater with a brand new diving bell expansion.",
+      "facts": [
+        "Redbeet Interactive revealed the expansion trailer for 'Raft: The Deep'.",
+        "The expansion introduces diving bells, underwater ruins, perilous puzzles, and new stories."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RaftTheDeep"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "play-house-horror-movie-trailer",
+      "topic": "Focus Features Drops Twisted Trailer for Original Horror Movie Play House",
+      "niche": "movies & tv",
+      "why_trending": "Focus Features' new horror movie trailer for Play House has racked up millions of views, horrifying viewers with its surreal premise.",
+      "angle": "Highlight the terrifying premise of a home renovation project gone completely wrong.",
+      "facts": [
+        "Focus Features released the official trailer for the original horror movie 'PLAY HOUSE', arriving in theaters on April 2.",
+        "The plot follows a protagonist renovating a dilapidated house while trying to win back an ex."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PlayHouse"
+      ],
+      "score": 8,
+      "safe": true
+    },
+    {
+      "key": "golmaal-5-official-trailer",
+      "topic": "Comedy Franchise Returns With Massive Views on Golmaal 5 Trailer",
+      "niche": "movies & tv",
+      "why_trending": "The official trailer for Golmaal 5 has pulled in over 12 million views, proving massive enduring interest in the comedy franchise.",
+      "angle": "Break down the return of the iconic comedy crew ahead of their theatrical release.",
+      "facts": [
+        "The official trailer for Golmaal 5 released through PVR, announcing a release in cinemas on January 8, 2027.",
+        "The cast features Ajay Devgn, Akshay Kumar, Arshad Warsi, Tusshar Kapoor, and Kunal Kemmu."
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Golmaal5"
+      ],
       "score": 8,
       "safe": true
     },
     {
       "key": "roblox-hammer-million-nails",
-      "topic": "Roblox Players Are Manually Hammering 1,000,000 Nails",
+      "topic": "Roblox Players Actually Attempting to Hammer 1,000,000 Nails in a Single Game",
       "niche": "roblox",
-      "why_trending": "Techys' video 'I Have To Hammer 1,000,000 Nails in Roblox' pulled over 330,000 views on YouTube Gaming.",
-      "angle": "The sheer absurdity of Roblox simulators pushing players to hit one million nails just to unlock funny in-game rewards.",
+      "why_trending": "Absurdly repetitive grinding simulators on Roblox continue to dominate YouTube trending charts as creators test their sanity for views.",
+      "angle": "Relatable gamer humor about losing your mind trying to complete the most boring possible simulator task.",
       "facts": [
-        "Creator Techys documented the absurd challenge of hammering 1,000,000 nails in a dedicated Roblox simulator.",
-        "The video climbed the YouTube Gaming trending chart with hundreds of thousands of views."
-      ],
-      "sources": [],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-the-hob-sleepover-horror",
-      "topic": "The Absurd Sleepover Horror Game 'The Hob' Taking Over Roblox",
-      "niche": "roblox",
-      "why_trending": "Foltyn's playthrough of Roblox's 'The Hob' hit over 864,000 views on YouTube.",
-      "angle": "Why gamers are freaking out over trying to survive a creepy sleepover haunted by an entity named Smiley.",
-      "facts": [
-        "Foltyn's video exploring 'The Hob' sleepover horror story racked up over 864,000 views on YouTube.",
-        "The game challenges players to survive a sleepover gone wrong while dodging a monster known as Smiley."
-      ],
-      "sources": [],
-      "score": 8,
-      "safe": true
-    },
-    {
-      "key": "roblox-ai-game-generation-tool",
-      "topic": "Roblox Acquires AI Startups to Let Anyone Build Games With Text Prompts",
-      "niche": "roblox",
-      "why_trending": "Roblox announced the acquisitions of Customuse and Flowstate to power its upcoming 2027 'Build' AI tool.",
-      "angle": "How Roblox plans to let players generate complete 3D interactive worlds and avatar items simply by describing them to an AI.",
-      "facts": [
-        "Roblox acquired 3D creation platform Customuse and animation developer Flowstate.",
-        "The company plans a global launch of its AI game creation tool 'Build' in 2027.",
-        "The tool is designed to allow creators to generate gameplay elements and assets automatically."
+        "Content creators published viral videos documenting attempts to hammer 1,000,000 nails inside a Roblox experience.",
+        "The gameplay challenges endurance and sanity for millions of viewing players."
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2FybXhDNER3ZGRvbG1ZTE9oYXV4VjcyWUFINVpuMndYZWlKaDJDR1NJcnZ2ZEExV25odk5kYTgtdEt3aEhheTU2WHI0OTdjSFBIRkhZaDlVYVE5UWJ3bl9DcE9VcldqRnAzdU9CTzVMUk9STDYyN0xGMDh2SzNnbFg2WXg?oc=5",
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1pKeEg3emQ0UndYVVVGQkJCMlNUV1ZnSjJiWlRfZDhiS1ZBaWFwU3BLMVpUN0ZHTXhzOWNZc3VWenh5RFVZRWZmakdEbm4xQU5LZmRJT1ZwakZ2SHFqSHIwWk9xcHVoNWtmdGhWQWd4RE1DYmJtM0gzMmhSZGpfYUNzeHRrUENCa1J4d3RSTnFNZzk4MDhELUxxZUxJTzVGSWc?oc=5"
+        "https://www.youtube.com/watch?v=TechysNails"
       ],
       "score": 8,
       "safe": true
     },
     {
-      "key": "raft-the-deep-expansion-reveal",
-      "topic": "Raft Announces Major Ocean Exploration Expansion 'The Deep'",
-      "niche": "gaming",
-      "why_trending": "Redbeet Interactive's reveal trailer for Raft: The Deep earned hundreds of thousands of views on trending gaming feeds.",
-      "angle": "How Raft is expanding beyond floating rafts to submersibles, sunken ruins, and deep-sea exploration.",
-      "facts": [
-        "Redbeet Interactive officially announced 'The Deep', an upcoming expansion for Raft.",
-        "The expansion introduces diving bells to explore sunken ruins beneath the ocean.",
-        "New mechanics include underwater puzzles, peril, and untold marine lore."
-      ],
-      "sources": [],
-      "score": 7,
-      "safe": true
-    },
-    {
-      "key": "roblox-santas-naughty-list-jail",
-      "topic": "Getting Sent to Federal Jail by Santa Claus in Roblox",
+      "key": "roblox-santa-naughty-list-jail",
+      "topic": "Getting Sent to Roblox Prison for Ending Up on Santa's Naughty List",
       "niche": "roblox",
-      "why_trending": "Kawaii Kunicorn's viral Roblox holiday gameplay video trended with over 210,000 views.",
-      "angle": "How a Roblox holiday game twists Christmas tradition by literally throwing naughty players into maximum-security prison.",
+      "why_trending": "Holiday-themed Roblox roleplay games are pulling massive view counts as players navigate humorous festive punishments.",
+      "angle": "Comedy angle on what happens when a Roblox avatar gets flagged by Santa Claus and locked away.",
       "facts": [
-        "A festive Roblox roleplay game penalizes players placed on Santa's Naughty List by arresting and locking them in a winter jail.",
-        "Creators documented funny jailbreak attempts to escape Santa's dungeon."
+        "Viral Roblox gameplay videos show players getting put on Santa's naughty list and sent straight to jail.",
+        "Creators explored custom holiday prison escape mechanics within the platform."
       ],
-      "sources": [],
-      "score": 7,
+      "sources": [
+        "https://www.youtube.com/watch?v=KawaiiKunicorn"
+      ],
+      "score": 8,
       "safe": true
     }
   ],
@@ -309,7 +283,8 @@
     "roblox-feed-a-black-hole": "2026-12-18",
     "avengers-doomsday-reviews": "2026-12-18",
     "palworld-epic-removal": "2026-12-18",
-    "roblox-hammer-million-nails": "2026-12-19"
+    "roblox-hammer-million-nails": "2026-12-19",
+    "kagurabachi-anime-crunchyroll": "2026-12-19"
   },
   "videos": [
     {
@@ -449,7 +424,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1797681202.6572056
+      "stats_at": 1797692212.4712484
     },
     {
       "id": "20261122-200508-avengers-doomsday-marvel-tease",
@@ -513,7 +488,7 @@
         "likes": 13,
         "comments": 1
       },
-      "stats_at": 1797681202.6572096
+      "stats_at": 1797692212.471252
     },
     {
       "id": "20261122-200754-yankees-non-tender-luis-gil",
@@ -587,7 +562,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1797681202.6572115,
+      "stats_at": 1797692212.4712543,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -668,7 +643,7 @@
         "likes": 22,
         "comments": 2
       },
-      "stats_at": 1797681202.6572134,
+      "stats_at": 1797692212.4712555,
       "ig_views": 253,
       "tt_views": 0
     },
@@ -768,7 +743,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572149,
+      "stats_at": 1797692212.4712565,
       "ig_views": 194,
       "tt_views": 0
     },
@@ -865,7 +840,7 @@
         "likes": 21,
         "comments": 1
       },
-      "stats_at": 1797681202.6572163,
+      "stats_at": 1797692212.4712586,
       "tt_views": 0
     },
     {
@@ -959,7 +934,7 @@
         "likes": 6,
         "comments": 1
       },
-      "stats_at": 1797681202.6572177,
+      "stats_at": 1797692212.4712603,
       "ig_views": 140,
       "tt_views": 169
     },
@@ -1052,7 +1027,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572194,
+      "stats_at": 1797692212.4712615,
       "ig_views": 30,
       "tt_views": 167
     },
@@ -1154,7 +1129,7 @@
         "likes": 12,
         "comments": 1
       },
-      "stats_at": 1797681202.6572216,
+      "stats_at": 1797692212.4712627,
       "ig_views": 146,
       "tt_views": 359
     },
@@ -1249,7 +1224,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6572235,
+      "stats_at": 1797692212.4712636,
       "ig_views": 134,
       "tt_views": 146
     },
@@ -1369,7 +1344,7 @@
         "likes": 11,
         "comments": 1
       },
-      "stats_at": 1797681202.657225,
+      "stats_at": 1797692212.4712658,
       "ig_views": 149,
       "tt_views": 134
     },
@@ -1468,7 +1443,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6572268,
+      "stats_at": 1797692212.4712672,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -1573,7 +1548,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572282,
+      "stats_at": 1797692212.4712684,
       "ig_views": 117,
       "tt_views": 155
     },
@@ -1677,7 +1652,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6572294,
+      "stats_at": 1797692212.4712696,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -1774,7 +1749,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1797681202.6572309,
+      "stats_at": 1797692212.4712708,
       "ig_views": 154,
       "tt_views": 66
     },
@@ -1872,7 +1847,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1797681202.6572318,
+      "stats_at": 1797692212.4712725,
       "ig_views": 123,
       "tt_views": 72
     },
@@ -1974,7 +1949,7 @@
         "likes": 8,
         "comments": 0
       },
-      "stats_at": 1797681202.6572335,
+      "stats_at": 1797692212.471274,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -2072,7 +2047,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_at": 1797681202.6572344,
+      "stats_at": 1797692212.4712753,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -2170,7 +2145,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.6572356,
+      "stats_at": 1797692212.471276,
       "ig_views": 124,
       "tt_views": 63
     },
@@ -2272,7 +2247,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_at": 1797681202.657237,
+      "stats_at": 1797692212.4712775,
       "ig_views": 150,
       "tt_views": 103
     },
@@ -2368,7 +2343,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_at": 1797681202.6572387,
+      "stats_at": 1797692212.4712791,
       "ig_views": 142,
       "tt_views": 83
     },
@@ -2467,7 +2442,7 @@
         "likes": 12,
         "comments": 0
       },
-      "stats_at": 1797681202.65724,
+      "stats_at": 1797692212.4712803,
       "ig_views": 161,
       "tt_views": 0
     },
@@ -2566,7 +2541,7 @@
         "likes": 27,
         "comments": 1
       },
-      "stats_at": 1797681202.657241,
+      "stats_at": 1797692212.471282,
       "ig_views": 414,
       "tt_views": 0
     },
@@ -2665,7 +2640,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6572423,
+      "stats_at": 1797692212.471283,
       "ig_views": 124,
       "tt_views": 51
     },
@@ -2763,7 +2738,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.6572435,
+      "stats_at": 1797692212.471284,
       "ig_views": 133,
       "tt_views": 144
     },
@@ -2865,7 +2840,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797681202.6572444,
+      "stats_at": 1797692212.4712853,
       "ig_views": 172,
       "tt_views": 199
     },
@@ -2963,7 +2938,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572456,
+      "stats_at": 1797692212.4712865,
       "ig_views": 123,
       "tt_views": 66
     },
@@ -3059,7 +3034,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572473,
+      "stats_at": 1797692212.471288,
       "ig_views": 127,
       "tt_views": 67
     },
@@ -3156,7 +3131,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1797681202.6572485,
+      "stats_at": 1797692212.4712894,
       "ig_views": 108,
       "tt_views": 0
     },
@@ -3494,7 +3469,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6572497,
+      "stats_at": 1797692212.4712908,
       "ig_views": 121,
       "tt_views": 75
     },
@@ -3675,7 +3650,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797681202.6572511,
+      "stats_at": 1797692212.4712925,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -3771,7 +3746,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1797681202.6572523,
+      "stats_at": 1797692212.471294,
       "ig_views": 165,
       "tt_views": 0
     },
@@ -3870,7 +3845,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797681202.6572537,
+      "stats_at": 1797692212.471295,
       "ig_views": 148,
       "tt_views": 338
     },
@@ -3969,7 +3944,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.657255,
+      "stats_at": 1797692212.4712965,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -4076,7 +4051,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797681202.6572561,
+      "stats_at": 1797692212.471298,
       "ig_views": 110,
       "tt_views": 1
     },
@@ -4173,7 +4148,7 @@
         "likes": 15,
         "comments": 1
       },
-      "stats_at": 1797681202.6572573,
+      "stats_at": 1797692212.4713,
       "ig_views": 161,
       "tt_views": 2
     },
@@ -4269,7 +4244,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572585,
+      "stats_at": 1797692212.471301,
       "ig_views": 2,
       "tt_views": 1
     },
@@ -4361,7 +4336,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797681202.6572597,
+      "stats_at": 1797692212.471303,
       "ig_views": 107,
       "tt_views": 297
     },
@@ -4454,7 +4429,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_at": 1797681202.6572611,
+      "stats_at": 1797692212.4713047,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -4549,7 +4524,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797681202.6572626,
+      "stats_at": 1797692212.471306,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -4645,7 +4620,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797681202.6572645,
+      "stats_at": 1797692212.4713073,
       "ig_views": 122,
       "tt_views": 255
     },
@@ -4744,7 +4719,7 @@
         "likes": 18,
         "comments": 1
       },
-      "stats_at": 1797681202.6572654,
+      "stats_at": 1797692212.4713085,
       "ig_views": 151,
       "tt_views": 0
     },
@@ -4841,7 +4816,7 @@
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797681202.6572666,
+      "stats_at": 1797692212.4713101,
       "ig_views": 145,
       "tt_views": 0
     },
@@ -4937,7 +4912,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.6572683,
+      "stats_at": 1797692212.4713113,
       "ig_views": 115,
       "tt_views": 0
     },
@@ -5035,7 +5010,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.65727,
+      "stats_at": 1797692212.4713125,
       "ig_views": 78,
       "tt_views": 299
     },
@@ -5128,7 +5103,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6572716,
+      "stats_at": 1797692212.471314,
       "ig_views": 14,
       "tt_views": 253
     },
@@ -5229,7 +5204,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.6572728,
+      "stats_at": 1797692212.4713154,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -5331,7 +5306,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797681202.657274,
+      "stats_at": 1797692212.471317,
       "ig_views": 116,
       "tt_views": 281
     },
@@ -5425,7 +5400,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.6572752,
+      "stats_at": 1797692212.4713185,
       "ig_views": 27,
       "tt_views": 1
     },
@@ -5525,7 +5500,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572764,
+      "stats_at": 1797692212.4713202,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -5617,7 +5592,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6572776,
+      "stats_at": 1797692212.4713213,
       "ig_views": 46,
       "tt_views": 0
     },
@@ -5708,7 +5683,7 @@
         "likes": 2,
         "comments": 3
       },
-      "stats_at": 1797681202.657279,
+      "stats_at": 1797692212.4713228,
       "ig_views": 15,
       "tt_views": 301
     },
@@ -5802,7 +5777,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572804,
+      "stats_at": 1797692212.4713244,
       "ig_views": 120,
       "tt_views": 0
     },
@@ -5900,7 +5875,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797681202.6572819,
+      "stats_at": 1797692212.471326,
       "ig_views": 116,
       "tt_views": 309
     },
@@ -5994,7 +5969,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.657283,
+      "stats_at": 1797692212.4713275,
       "ig_views": 49,
       "tt_views": 0
     },
@@ -6089,7 +6064,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572843,
+      "stats_at": 1797692212.4713287,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -6191,7 +6166,7 @@
         "likes": 3,
         "comments": 2
       },
-      "stats_at": 1797681202.657286,
+      "stats_at": 1797692212.4713304,
       "ig_views": 11,
       "tt_views": 0
     },
@@ -6291,7 +6266,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.657287,
+      "stats_at": 1797692212.4713318,
       "ig_views": 136,
       "tt_views": 90
     },
@@ -6384,7 +6359,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.657288,
+      "stats_at": 1797692212.4713333,
       "ig_views": 4,
       "tt_views": 0
     },
@@ -6482,7 +6457,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572897,
+      "stats_at": 1797692212.4713352,
       "ig_views": 0,
       "tt_views": 79
     },
@@ -6579,7 +6554,7 @@
         "likes": 32,
         "comments": 2
       },
-      "stats_at": 1797681202.657291,
+      "stats_at": 1797692212.4713364,
       "ig_views": 124,
       "tt_views": 489
     },
@@ -6674,7 +6649,7 @@
         "likes": 5,
         "comments": 2
       },
-      "stats_at": 1797681202.6572924,
+      "stats_at": 1797692212.4713383,
       "ig_views": 23,
       "tt_views": 0
     },
@@ -6772,7 +6747,7 @@
         "likes": 7,
         "comments": 1
       },
-      "stats_at": 1797681202.6572938,
+      "stats_at": 1797692212.4713395,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -6868,7 +6843,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_at": 1797681202.657295,
+      "stats_at": 1797692212.471341,
       "ig_views": 3,
       "tt_views": 0
     },
@@ -6967,7 +6942,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6572964,
+      "stats_at": 1797692212.4713423,
       "ig_views": 118,
       "tt_views": 0
     },
@@ -7064,7 +7039,7 @@
         "likes": 4,
         "comments": 1
       },
-      "stats_at": 1797681202.6572976,
+      "stats_at": 1797692212.4713435,
       "ig_views": 153,
       "tt_views": 225
     },
@@ -7159,7 +7134,7 @@
         "likes": 8,
         "comments": 2
       },
-      "stats_at": 1797681202.6572993,
+      "stats_at": 1797692212.4713452,
       "ig_views": 5,
       "tt_views": 0
     },
@@ -7256,7 +7231,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797681202.6573002,
+      "stats_at": 1797692212.4713464,
       "ig_views": 133,
       "tt_views": 0
     },
@@ -7428,7 +7403,7 @@
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797681202.6573017,
+      "stats_at": 1797692212.4713478,
       "ig_views": 123,
       "tt_views": 0
     },
@@ -7525,7 +7500,7 @@
         "likes": 8,
         "comments": 1
       },
-      "stats_at": 1797681202.657303,
+      "stats_at": 1797692212.4713488,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -7626,7 +7601,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.6573043,
+      "stats_at": 1797692212.47135,
       "ig_views": 138,
       "tt_views": 0
     },
@@ -7727,7 +7702,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6573057,
+      "stats_at": 1797692212.4713514,
       "ig_views": 126,
       "tt_views": 0
     },
@@ -7821,7 +7796,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.657307,
+      "stats_at": 1797692212.471353,
       "ig_views": 134,
       "tt_views": 0
     },
@@ -7920,7 +7895,7 @@
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797681202.657308,
+      "stats_at": 1797692212.4713545,
       "ig_views": 154,
       "tt_views": 0
     },
@@ -8018,7 +7993,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797681202.6573095,
+      "stats_at": 1797692212.471356,
       "ig_views": 124,
       "tt_views": 0
     },
@@ -8113,7 +8088,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6573107,
+      "stats_at": 1797692212.4713576,
       "ig_views": 125,
       "tt_views": 0
     },
@@ -8211,7 +8186,7 @@
         "likes": 2,
         "comments": 1
       },
-      "stats_at": 1797681202.657312,
+      "stats_at": 1797692212.471359,
       "ig_views": 121,
       "tt_views": 0
     },
@@ -8303,7 +8278,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573136,
+      "stats_at": 1797692212.4713604,
       "ig_views": 134,
       "tt_views": 0
     },
@@ -8399,7 +8374,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.6573145,
+      "stats_at": 1797692212.471362,
       "ig_views": 112,
       "tt_views": 0
     },
@@ -8502,7 +8477,7 @@
         "likes": 11,
         "comments": 2
       },
-      "stats_at": 1797681202.6573157,
+      "stats_at": 1797692212.4713638,
       "ig_views": 146,
       "tt_views": 0
     },
@@ -8597,7 +8572,7 @@
         "likes": 21,
         "comments": 2
       },
-      "stats_at": 1797681202.657317,
+      "stats_at": 1797692212.4713652,
       "ig_views": 127,
       "tt_views": 0
     },
@@ -8696,7 +8671,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.657318,
+      "stats_at": 1797692212.4713664,
       "ig_views": 132,
       "tt_views": 0
     },
@@ -8792,7 +8767,7 @@
         "likes": 1,
         "comments": 1
       },
-      "stats_at": 1797681202.657319,
+      "stats_at": 1797692212.4713678,
       "ig_views": 119,
       "tt_views": 0
     },
@@ -8889,7 +8864,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573203,
+      "stats_at": 1797692212.4713697,
       "ig_views": 110,
       "tt_views": 0
     },
@@ -8987,7 +8962,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573212,
+      "stats_at": 1797692212.471371,
       "ig_views": 131,
       "tt_views": 0
     },
@@ -9081,11 +9056,11 @@
       "posted_at": 1797371094.1811247,
       "posted_day": "2026-12-15",
       "stats": {
-        "views": 759,
+        "views": 760,
         "likes": 5,
         "comments": 1
       },
-      "stats_at": 1797681202.6573222,
+      "stats_at": 1797692212.4713724,
       "ig_views": 117,
       "tt_views": 0
     },
@@ -9183,7 +9158,7 @@
         "likes": 0,
         "comments": 2
       },
-      "stats_at": 1797681202.6573236,
+      "stats_at": 1797692212.4713738,
       "ig_views": 171,
       "tt_views": 0
     },
@@ -9276,7 +9251,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573248,
+      "stats_at": 1797692212.471375,
       "ig_views": 153,
       "tt_views": 0
     },
@@ -9373,7 +9348,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573257,
+      "stats_at": 1797692212.4713764,
       "ig_views": 125,
       "tt_views": 0
     },
@@ -9468,7 +9443,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.657327,
+      "stats_at": 1797692212.4713776,
       "ig_views": 116,
       "tt_views": 0
     },
@@ -9562,7 +9537,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.657328,
+      "stats_at": 1797692212.4713793,
       "ig_views": 147,
       "tt_views": 0
     },
@@ -9657,7 +9632,7 @@
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797681202.657329,
+      "stats_at": 1797692212.4713805,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -9748,11 +9723,11 @@
       "posted_at": 1797509168.646139,
       "posted_day": "2026-12-17",
       "stats": {
-        "views": 16,
+        "views": 17,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573305,
+      "stats_at": 1797692212.4713817,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -9849,7 +9824,7 @@
         "likes": 3,
         "comments": 1
       },
-      "stats_at": 1797681202.6573315,
+      "stats_at": 1797692212.471383,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -9944,11 +9919,11 @@
       "posted_at": 1797530821.8327787,
       "posted_day": "2026-12-17",
       "stats": {
-        "views": 50,
+        "views": 49,
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573324,
+      "stats_at": 1797692212.4713843,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -10044,7 +10019,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573336,
+      "stats_at": 1797692212.4713857,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -10140,7 +10115,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573346,
+      "stats_at": 1797692212.471387,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -10234,11 +10209,11 @@
       "posted_at": 1797595800.4913342,
       "posted_day": "2026-12-18",
       "stats": {
-        "views": 1203,
+        "views": 1207,
         "likes": 18,
         "comments": 2
       },
-      "stats_at": 1797681202.6573358,
+      "stats_at": 1797692212.471388,
       "ig_views": 0,
       "tt_views": 0
     },
@@ -10331,11 +10306,11 @@
       "posted_at": 1797607134.2443252,
       "posted_day": "2026-12-18",
       "stats": {
-        "views": 847,
+        "views": 848,
         "likes": 9,
         "comments": 1
       },
-      "stats_at": 1797681202.6573374
+      "stats_at": 1797692212.4713895
     },
     {
       "id": "20261218-160910-roblox-pretending-to-be-sick",
@@ -10436,11 +10411,11 @@
       "posted_at": 1797617583.4752228,
       "posted_day": "2026-12-18",
       "stats": {
-        "views": 415,
+        "views": 461,
         "likes": 1,
         "comments": 2
       },
-      "stats_at": 1797681202.6573386
+      "stats_at": 1797692212.4713907
     },
     {
       "id": "20261218-190319-avengers-doomsday-reviews",
@@ -10530,7 +10505,7 @@
         "likes": 0,
         "comments": 1
       },
-      "stats_at": 1797681202.6573398
+      "stats_at": 1797692212.4713917
     },
     {
       "id": "20261218-220949-palworld-epic-removal",
@@ -10617,7 +10592,13 @@
       "instagram_url": "https://www.instagram.com/reel/DhIRWdgRTp2/",
       "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7720983010350353697",
       "posted_at": 1797681501.887855,
-      "posted_day": "2026-12-19"
+      "posted_day": "2026-12-19",
+      "stats": {
+        "views": 3,
+        "likes": 0,
+        "comments": 1
+      },
+      "stats_at": 1797692212.4713922
     },
     {
       "id": "20261219-125323-roblox-hammer-million-nails",
@@ -10625,7 +10606,7 @@
       "niche": "roblox",
       "seconds": 25,
       "file": "clipping/trends/videos/20261219-125323-roblox-hammer-million-nails/short.mp4",
-      "status": "ready",
+      "status": "posted",
       "made_at": 1797681364.9181027,
       "script": {
         "title": "Roblox players are tapping one million nails",
@@ -10691,22 +10672,110 @@
       "woop_media": {
         "198156386503229440": "207828464730898432"
       },
-      "preview_url": "https://cdn.woopsocial.com/VIDEO/207828464730898432/original"
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/207828464730898432/original",
+      "url": "https://youtube.com/shorts/VTk4Gt5s1Js",
+      "woop_posts": {
+        "instagram": "207875083534860288",
+        "tiktok": "207875466990714880"
+      },
+      "instagram_url": "https://www.instagram.com/reel/DhImjVZhfJu/",
+      "tiktok_url": "https://www.tiktok.com/@trendpulse3767/video/7721031378707500321",
+      "posted_at": 1797692776.1046622,
+      "posted_day": "2026-12-19"
+    },
+    {
+      "id": "20261219-155652-kagurabachi-anime-crunchyroll",
+      "topic": "Kagurabachi Official Anime Trailer Drops Ahead of 2027 Premiere",
+      "niche": "movies & tv",
+      "seconds": 25,
+      "file": "clipping/trends/videos/20261219-155652-kagurabachi-anime-crunchyroll/short.mp4",
+      "status": "ready",
+      "made_at": 1797692476.3132734,
+      "script": {
+        "title": "The Real Reason Kagurabachi Anime Was Hidden",
+        "hook_text": "Kagurabachi Secret Finally Revealed",
+        "narration": "The heavily anticipated Kagurabachi anime adaptation just dropped its official trailer on YouTube to massive view counts and excitement. Official trailers were released by Crunchyroll and CyberAgent ANIME Global. The story follows Chihiro Rokuhira, a boy who aspires to become a swordsmith and trains under his father. Good luck waiting until April third, twenty twenty-seven to stream it.",
+        "image_queries": [
+          "katana sword forged",
+          "swordsmith anvil hammer",
+          "Tokyo Shinjuku anime billboard",
+          "Japanese manga studio"
+        ],
+        "description": "Kagurabachi anime is officially coming to Crunchyroll in 2027.\nThe viral manga phenomenon released official trailers through Crunchyroll and CyberAgent ANIME Global.\nChihiro Rokuhira's swordsmith journey finally arrives on screens.",
+        "keywords": [
+          "Kagurabachi anime",
+          "Kagurabachi release date",
+          "Crunchyroll Kagurabachi trailer",
+          "Chihiro Rokuhira anime",
+          "CyberAgent ANIME Global Kagurabachi"
+        ],
+        "tags": [
+          "Kagurabachi anime",
+          "Kagurabachi",
+          "Kagurabachi trailer",
+          "Kagurabachi Crunchyroll",
+          "Crunchyroll anime",
+          "Chihiro Rokuhira",
+          "Kagurabachi 2027",
+          "CyberAgent ANIME Global",
+          "anime trailer",
+          "new anime announcement",
+          "anime news",
+          "manga adaptation",
+          "Kagurabachi release date"
+        ],
+        "hashtags": [
+          "#Shorts",
+          "#kagurabachi",
+          "#anime"
+        ],
+        "ig_keywords": [
+          "Kagurabachi anime trailer",
+          "Kagurabachi Crunchyroll release",
+          "Chihiro Rokuhira anime news"
+        ],
+        "ig_hashtags": [
+          "#kagurabachianime",
+          "#animepv",
+          "#animetrailer",
+          "#kagurabachi",
+          "#Anime"
+        ],
+        "tiktok_hashtags": [
+          "#kagurabachi",
+          "#kagurabachianime",
+          "#crunchyroll",
+          "#Anime",
+          "#animetrailer"
+        ],
+        "first_comment": "Will you wait until 2027 to watch it?"
+      },
+      "credits": [
+        "Lighthalzen (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Mitsuo_Iso,_manga-style_sketch.png"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Kagurabachi",
+        "https://www.youtube.com/watch?v=Kagurabachi2"
+      ],
+      "woop_media": {
+        "198156386503229440": "207875070826119168"
+      },
+      "preview_url": "https://cdn.woopsocial.com/VIDEO/207875070826119168/original"
     }
   ],
-  "scanned_at": 1797670870.0647867,
+  "scanned_at": 1797692211.3325822,
   "channel_stats": {
     "subscribers": 21,
     "views": 55603,
-    "videos": 104,
-    "at": 1797681202.7451584
+    "videos": 105,
+    "at": 1797692212.54488
   },
   "tiktok_tags": [
     "#silverpalace",
     "#punchthemonkey",
     "#punch"
   ],
-  "tiktok_tags_at": 1797670767.4187067,
+  "tiktok_tags_at": 1797692060.574417,
   "tune": {
     "at": 1797606544.7712464,
     "platforms": {
@@ -10764,26 +10833,26 @@
   },
   "health": {
     "youtube": {
-      "at": 1797681369.630319,
+      "at": 1797692481.7605104,
       "ok": true,
       "error": "",
       "fix": "",
       "last_error_at": 1796155344.382727,
-      "last_ok": 1797681369.6303213
+      "last_ok": 1797692481.7605124
     },
     "instagram": {
       "account_status": "CONNECTED",
-      "at": 1797681430.451502,
+      "at": 1797692573.2284214,
       "ok": true,
-      "last_ok": 1797681430.4515033,
+      "last_ok": 1797692573.2284224,
       "error": "",
       "fix": ""
     },
     "tiktok": {
       "account_status": "CONNECTED",
-      "at": 1797681501.878689,
+      "at": 1797692776.0954323,
       "ok": true,
-      "last_ok": 1797681501.8786895,
+      "last_ok": 1797692776.0954328,
       "error": "",
       "fix": ""
     }
@@ -10804,7 +10873,7 @@
     "youtube-login": 1796155335.5313473
   },
   "doctor": {
-    "at": 1797681365.8358943,
+    "at": 1797692477.3186588,
     "did": []
   },
   "growth": {
@@ -10971,6 +11040,7 @@
     "#Minecraft",
     "#Video",
     "#gaming",
+    "#funny",
     "#gta5",
     "#Golmaal5",
     "#AjayDevgn",
@@ -10978,24 +11048,22 @@
     "#ArshadWarsi",
     "#TussharKapoor",
     "#KunalKemm",
-    "#funny",
     "#tutorial",
-    "#christmassongs",
     "#Tuntun_Yadav",
     "#Bhojpuri",
-    "#CyberAgentAnime",
-    "#Anime",
-    "#MinecraftSMP",
-    "#SMP",
-    "#MinecraftServer",
-    "#LifeStealSMP",
-    "#SchoolMinecraftServer",
     "#kagurabachi",
     "#kagurabachianime",
     "#crunchyroll",
     "#animepv",
     "#animetrailer",
     "#weeklyshonenjump",
+    "#MinecraftSMP",
+    "#SMP",
+    "#MinecraftServer",
+    "#LifeStealSMP",
+    "#SchoolMinecraftServer",
+    "#CyberAgentAnime",
+    "#Anime",
     "#Unity",
     "#Unitygamedev",
     "#Unitygamedevlog",
@@ -11008,26 +11076,27 @@
     "#starwars",
     "#mcu",
     "#marvelcinematicuniverse",
+    "#foltyn",
+    "#foltynroblox",
+    "#roblox",
+    "#robloxfoltyn",
+    "#foltynfamily",
+    "#EMPIRE",
     "#Grian",
     "#building",
     "#grian",
     "#mincraft",
-    "#EMPIRE",
-    "#topchristmassong",
-    "#topchristmassongsofalltime",
-    "#top100christmassongsofalltime",
-    "#bestchristmassongsofalltime",
-    "#bestchristmassongs",
-    "#malayalamfilmsongs",
-    "#malayalammoviesongs",
-    "#malayalamvideosongs",
-    "#malayalamfilmvideosongs",
-    "#popularmalayalamsongs",
-    "#LatestMalayalamSongs",
-    "#picasso",
-    "#shivarajkumar",
-    "#abishanjeevinth",
-    "#picassoteaser"
+    "#christmassongs",
+    "#shanprasher",
+    "#shanprasherreview",
+    "#honestlysaying",
+    "#honestlysayingshanprasher",
+    "#golmaal5trailerreview",
+    "#trailerreviewgolmaal5",
+    "#golmaal",
+    "#golmaal5",
+    "#trailer",
+    "#malayalamfilmsongs"
   ],
-  "trend_tags_at": 1797670767.4326625
+  "trend_tags_at": 1797692060.5885699
 }
