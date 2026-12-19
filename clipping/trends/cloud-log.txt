@@ -1,10 +1,3 @@
-[2026-12-10 17:07:26] roblox trends: 23 items
-[2026-12-10 19:52:57] roblox trends: 24 items
-[2026-12-10 19:55:14] scan: 127 trend items -> 12 topics: What Laws Actually Trigger the Cops in GTA 6?; HBO Max Unveils Final Trailer for New Harry Potter Series; The Absurd Rise of Roblox's Peppa Pig Anomaly Horror; Sci-Fi Classic 'Neuromancer' Gets Its First Teaser on Apple TV; Marvel Unleashes Official Avengers: Doomsday Theatrical Trailer; Gamers Are Watching The Game Awards Inside Roblox
-[2026-12-10 19:55:19] YouTube: https://youtube.com/shorts/HWo1IWbnBNM
-[2026-12-10 19:56:31] Instagram: https://www.instagram.com/reel/Dgx2OfbPSKQ/
-[2026-12-10 19:57:42] TikTok: https://www.tiktok.com/@trendpulse3767/video/7717751310019202337
-[2026-12-10 19:57:42] POSTED 20261210-112555-spaceballs-the-new-one-trailer: https://youtube.com/shorts/HWo1IWbnBNM
 [2026-12-10 22:44:50] fact-check removed: ['Claim that the creator thought cops chased everything', 'Claim that traffic laws are totally ignored', 'Claim that specific NPC reactions trigger instant wanted stars']
 [2026-12-10 22:46:11] made 20261210-224405-gta-6-what-is-actually-illegal (27s): TrendPulse Mystery: GTA 6 Cops Triggered
 [2026-12-10 22:46:17] YouTube: https://youtube.com/shorts/PVErb74l-kU
@@ -298,3 +291,10 @@
 [2026-12-19 16:02:53] Instagram: https://www.instagram.com/reel/DhImjVZhfJu/
 [2026-12-19 16:06:16] TikTok: https://www.tiktok.com/@trendpulse3767/video/7721031378707500321
 [2026-12-19 16:06:16] POSTED 20261219-125323-roblox-hammer-million-nails: https://youtube.com/shorts/VTk4Gt5s1Js
+[2026-12-19 18:49:57] 🧠 TrendPulse Daily self-tuning | youtube: avg 564.8 views (99 posts) | instagram: avg 121.5 views (96 posts) | tiktok: avg 70.4 views (97 posts) | Favour: science, sports, gaming, movies & tv · Avoid: - | No setting changes today.
+[2026-12-19 18:50:42] fact-check removed: ['Nobody was supposed to find this in Minecraft.', 'Claims that players were locked across isolated dimensions.', 'Claims that borders collapsed.', "We document hidden internet rabbit holes every day. Follow for tomorrow's case."]
+[2026-12-19 18:51:49] made 20261219-184958-minecraft-nether-vs-overworld- (21s): The secret Minecraft war nobody saw coming
+[2026-12-19 18:51:53] YouTube: https://youtube.com/shorts/iHOn867-1Kc
+[2026-12-19 18:53:24] Instagram: https://www.instagram.com/reel/DhI6JIvyT3i/
+[2026-12-19 18:54:35] TikTok: https://www.tiktok.com/@trendpulse3767/video/7721074797421071649
+[2026-12-19 18:54:35] POSTED 20261219-155652-kagurabachi-anime-crunchyroll: https://youtube.com/shorts/iHOn867-1Kc
