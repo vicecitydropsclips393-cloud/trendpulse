@@ -1,9 +1,3 @@
-[2026-12-12 16:32:33] 🧠 TrendPulse Daily self-tuning | youtube: avg 639.8 views (67 posts) | instagram: avg 113.2 views (64 posts) | tiktok: avg 77.2 views (65 posts) | Favour: science, sports, internet culture, movies & tv · Avoid: money & business | No setting changes today.
-[2026-12-12 16:34:43] fact-check removed: ['That gamers thought GTA 6 had already won', "The unverified claim that 'nobody noticed' Zelda surviving untouched"]
-[2026-12-12 16:35:46] made 20261212-163234-gta-6-metacritic-record-loss (19s): TrendPulse Mystery: GTA 6 Review Cost It The Record
-[2026-12-12 16:35:52] YouTube: https://youtube.com/shorts/ApehWcOGtAY
-[2026-12-12 16:36:33] Instagram: https://www.instagram.com/reel/Dg2o7iUhBbV/
-[2026-12-12 16:37:44] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718441932048911655
 [2026-12-12 16:37:44] POSTED 20261212-132752-roblox-dandys-world-christmas-: https://youtube.com/shorts/ApehWcOGtAY
 [2026-12-12 19:21:37] fact-check removed: ['Fans thought Westeros was quiet (unsupported)', 'teaser dropped out of nowhere (unsupported)', 'references to Westeros (Westeros is not mentioned in the sources)', "Follow TrendPulse for tomorrow's mystery (replaced with looping line)"]
 [2026-12-12 19:23:01] made 20261212-191955-knight-of-the-seven-kingdoms-s (21s): TrendPulse Mystery: Knight of the Seven Kingdoms Season 2 Revealed
@@ -298,3 +292,9 @@
 [2026-12-23 23:04:50] scan: 134 trend items -> 11 topics: The Legend of Zelda Movie Official Trailer Released by Nintendo; Netflix Releases Official Trailer for 3 Body Problem Season 2; The Legend of Vox Machina Sets Release Date for Fifth and Final Season; Hollow Knight: Silksong Steelslayer Expansion Teaser Released; Leaks Reveal iPhone Duo 2 Camera Plateau Redesign; Blox Fruits Drops Venom Rework Trailer and Showcase
 [2026-12-23 23:07:04] comedy check removed 1 sentence(s): ['The sources state the video received 6 million views, not that 6 million players rushed to watch it instantly.']
 [2026-12-23 23:08:04] made 20261223-230452-blox-fruits-venom-rework (17s): Why everyone is lying about Blox Fruits #Shorts
+[2026-12-24 16:48:25] roblox trends: 25 items
+[2026-12-24 16:49:32] scan: 130 trend items -> 12 topics: The Legend of Zelda Live-Action Movie Official Trailer Drops for 2027 Release; Hollow Knight: Silksong Announces Steelslayer Expansion for 2027; Netflix Drops Official Trailer for 3 Body Problem Season 2; Turkey Begins Ditching Russian S-400 Defenses to Rejoin American F-35 Program; Roblox Players Testing 'Realistic Ragdoll' Physics Like Absolute Stuntmen; Curry Barker's New Horror-Comedy 'Anything But Ghosts' Releases Official Trailer
+[2026-12-24 16:49:37] YouTube: https://youtube.com/shorts/8r_xWm3LfmE
+[2026-12-24 16:50:38] Instagram: https://www.instagram.com/reel/DhVkD1guD60/
+[2026-12-24 16:51:29] TikTok: https://www.tiktok.com/@trendpulse3767/video/7722898611515804967
+[2026-12-24 16:51:29] POSTED 20261222-231636-zelda-live-action-movie-traile: https://youtube.com/shorts/8r_xWm3LfmE
