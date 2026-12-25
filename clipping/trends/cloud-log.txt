@@ -1,7 +1,3 @@
-[2026-12-12 22:37:37] Instagram: https://www.instagram.com/reel/Dg3SPr8pBQ7/
-[2026-12-12 22:38:38] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718534974550363431
-[2026-12-12 22:38:38] POSTED 20261212-191955-knight-of-the-seven-kingdoms-s: https://youtube.com/shorts/r8u2TYG3JOk
-[2026-12-13 10:59:01] roblox trends: 27 items
 [2026-12-13 11:00:00] scan: 131 trend items -> 12 topics: Brawl Stars 8th Brawliversary Animation Breaks the Internet; Star Wars: Knights of the Old Republic Remake Officially Resurfaces; Live Nation Launches Music Festival Tycoon in Roblox; Roblox Is Actively Trying to Recruit Grown Adults; Dwayne Johnson Honors Robin Williams Ahead of Final Jumanji Movie; Magic Johnson Named 2027 Met Gala Co-Chair Under 'Simply Extraordinary' Theme
 [2026-12-13 11:01:08] fact-check removed: ['that nobody noticed', 'that Brawl Stars hid an unbelievable reward inside the animation', 'that millions flooded YouTube specifically for free brawlers']
 [2026-12-13 11:02:18] made 20261213-110002-brawl-stars-ruby-and-rey-brawl (22s): TrendPulse Mystery: Brawl Stars 8th Brawliversary Secret Reward
@@ -298,3 +294,7 @@
 [2026-12-25 16:57:32] Instagram: https://www.instagram.com/reel/DhYJpUVTzMC/
 [2026-12-25 16:58:33] TikTok: https://www.tiktok.com/@trendpulse3767/video/7723271474101882151
 [2026-12-25 16:58:33] POSTED 20261223-230452-blox-fruits-venom-rework: https://youtube.com/shorts/wEjh4Z491To
+[2026-12-25 23:00:36] roblox trends: 29 items
+[2026-12-25 23:01:42] scan: 133 trend items -> 12 topics: Saber CEO reveals the Star Wars KOTOR Remake took 5 years to resurface because it was 'too big' for original devs; Over 55,000 pounds of Home Run Inn frozen pizzas recalled due to plastic pieces found inside; Team Cherry drops Hollow Knight: Silksong Steelslayer teaser for 2027 release; HBO drops official Weeks Ahead trailer for the brand new Harry Potter series coming in January; Streamer CaseOh dives headfirst into one of the most terrifying horror games on Roblox; Kyle Chandler revives iconic Friday Night Lights quote for a new Christmas-themed promo
+[2026-12-25 23:02:57] fact-check removed: ["Claim that 'everyone is lying' about the KOTOR remake", "Claim that the game vanished 'without explanation'", "Claim that Saber 'rescued' the project"]
+[2026-12-25 23:04:00] made 20261225-230143-kotor-remake-5-years (16s): Why KOTOR Remake Vanished For 5 Years
