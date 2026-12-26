@@ -1,10 +1,3 @@
-[2026-12-13 11:00:00] scan: 131 trend items -> 12 topics: Brawl Stars 8th Brawliversary Animation Breaks the Internet; Star Wars: Knights of the Old Republic Remake Officially Resurfaces; Live Nation Launches Music Festival Tycoon in Roblox; Roblox Is Actively Trying to Recruit Grown Adults; Dwayne Johnson Honors Robin Williams Ahead of Final Jumanji Movie; Magic Johnson Named 2027 Met Gala Co-Chair Under 'Simply Extraordinary' Theme
-[2026-12-13 11:01:08] fact-check removed: ['that nobody noticed', 'that Brawl Stars hid an unbelievable reward inside the animation', 'that millions flooded YouTube specifically for free brawlers']
-[2026-12-13 11:02:18] made 20261213-110002-brawl-stars-ruby-and-rey-brawl (22s): TrendPulse Mystery: Brawl Stars 8th Brawliversary Secret Reward
-[2026-12-13 11:02:23] YouTube: https://youtube.com/shorts/SkaKjiG7M7A
-[2026-12-13 11:03:04] Instagram: https://www.instagram.com/reel/Dg4njymO82S/
-[2026-12-13 11:04:14] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718727064286694695
-[2026-12-13 11:04:14] POSTED 20261212-223434-roblox-flooding-house-trend: https://youtube.com/shorts/SkaKjiG7M7A
 [2026-12-13 13:26:54] fact-check removed: ['Gamers thought this legendary RPG vanished forever', 'an internet mystery just solved itself', 'After years of silence']
 [2026-12-13 13:27:26] made 20261213-132616-kotor-remake-announcement-trai (13s): TrendPulse Mystery: Star Wars KOTOR Remake Resurfaces
 [2026-12-13 16:35:36] roblox trends: 26 items
@@ -298,3 +291,10 @@
 [2026-12-25 23:01:42] scan: 133 trend items -> 12 topics: Saber CEO reveals the Star Wars KOTOR Remake took 5 years to resurface because it was 'too big' for original devs; Over 55,000 pounds of Home Run Inn frozen pizzas recalled due to plastic pieces found inside; Team Cherry drops Hollow Knight: Silksong Steelslayer teaser for 2027 release; HBO drops official Weeks Ahead trailer for the brand new Harry Potter series coming in January; Streamer CaseOh dives headfirst into one of the most terrifying horror games on Roblox; Kyle Chandler revives iconic Friday Night Lights quote for a new Christmas-themed promo
 [2026-12-25 23:02:57] fact-check removed: ["Claim that 'everyone is lying' about the KOTOR remake", "Claim that the game vanished 'without explanation'", "Claim that Saber 'rescued' the project"]
 [2026-12-25 23:04:00] made 20261225-230143-kotor-remake-5-years (16s): Why KOTOR Remake Vanished For 5 Years
+[2026-12-26 16:04:23] roblox trends: 31 items
+[2026-12-26 16:07:12] scan: 137 trend items -> 12 topics: Anthropic Replaces CoreWeave in the Nasdaq-100 After Record-Breaking Surge; Lionsgate Used AI Dubbing to Fix the Third Act of the Blockbuster Biopic 'Michael'; Nintendo Drops Official Trailer for The Legend of Zelda Live-Action Movie; Disney Unveils Trailer for Upcoming 3-Episode Special 'Oswald'; Escape from Tarkov Launches Season 2 With 'UNTAR Control' Update; Brawl Stars Community Unlocks Massive Free Brawl Pass Plus Rewards
+[2026-12-26 16:07:16] 🧠 TrendPulse Daily self-tuning | youtube: avg 512.3 views (111 posts) | instagram: avg 123.8 views (108 posts) | tiktok: avg 134.0 views (109 posts) | Favour: cars, science, food, sports · Avoid: money & business | No setting changes today.
+[2026-12-26 16:07:20] YouTube: https://youtube.com/shorts/wZLxdBH6j_4
+[2026-12-26 16:08:32] Instagram: https://www.instagram.com/reel/Dhao2Z7qvUs/
+[2026-12-26 16:09:23] TikTok: https://www.tiktok.com/@trendpulse3767/video/7723629901420580129
+[2026-12-26 16:09:23] POSTED 20261224-230801-benihana-express-no-show: https://youtube.com/shorts/wZLxdBH6j_4
