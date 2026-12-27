@@ -1,12 +1,3 @@
-[2026-12-13 16:40:39] POSTED 20261213-110002-brawl-stars-ruby-and-rey-brawl: https://youtube.com/shorts/OTR4VoDTesg
-[2026-12-13 19:21:27] comedy check removed 1 sentence(s): ['The sources do not state that the creator attempted basic renovation or bought paint and furniture.']
-[2026-12-13 19:22:11] made 20261213-191941-roblox-flooded-house-comedy (15s): TrendPulse Mystery: Roblox House Flooded Completely
-[2026-12-13 19:22:17] YouTube: https://youtube.com/shorts/Qz8QTuccLVA
-[2026-12-13 19:22:58] Instagram: https://www.instagram.com/reel/Dg5gxggoAVm/
-[2026-12-13 19:24:09] TikTok: https://www.tiktok.com/@trendpulse3767/video/7718855907559427361
-[2026-12-13 19:24:09] POSTED 20261213-132616-kotor-remake-announcement-trai: https://youtube.com/shorts/Qz8QTuccLVA
-[2026-12-13 22:26:26] roblox trends: 32 items
-[2026-12-13 22:27:35] scan: 135 trend items -> 12 topics: Manchester United Suffers 15-Game Defensive Collapse in 56-Year Historic Low; Joe Burrow's Rain Fumble Triggers Tom Brady Analysis; Fortnite Teaming Up with Sony Pictures Animation for Winterfest 2026; GTA 6 Album Pulls Off Unlikely Justice, SZA, and Tame Impala Super-Track; Buccaneers Players Get Paranoid Over Viral Social Media Question; Gamers Analyze GTA 6's Airport to Test Its Real-World Accuracy
 [2026-12-13 22:28:31] fact-check removed: ["Mention of the specific year 1968 (sources state '56 years', not '1968')", "Characterization of United as a 'giant' (not stated in sources)"]
 [2026-12-13 22:29:48] made 20261213-222737-man-united-historic-clean-shee (23s): TrendPulse Mystery: Manchester United Clean Sheet Drought Hits Low
 [2026-12-13 22:29:55] YouTube: https://youtube.com/shorts/PbRyHKsoBm4
@@ -298,3 +289,12 @@
 [2026-12-26 22:07:40] Instagram: https://www.instagram.com/reel/DhbR4KrJ0jT/
 [2026-12-26 22:08:41] TikTok: https://www.tiktok.com/@trendpulse3767/video/7723722468355050785
 [2026-12-26 22:08:41] POSTED 20261225-230143-kotor-remake-5-years: https://youtube.com/shorts/Pxb7EZS5zvw
+[2026-12-27 16:29:51] roblox trends: 30 items
+[2026-12-27 16:33:06] scan: 137 trend items -> 12 topics: Australian Man Keeps Heavy Rock For Years Thinking It's Gold — It's a 4.6-Billion-Year-Old Meteorite; Red Dead Redemption 2 Gets an Unofficial GTA 6 Style Immersive Banking Framework Mod; Maldives Reassures International Tourists Following Viral Christmas Circular Confusion; Avengers: Secret Wars Teaser Drops Massive Character Confirmations Including Tobey Maguire and Andrew Garfield; Roblox Players Obsessed With Bizarrely Named Viral Horror Game 'He Ate Them'; Princess Charlotte Wore a Historic 97-Year-Old Brooch on Her Christmas Walkabout
+[2026-12-27 16:33:09] 🧠 TrendPulse Daily self-tuning | youtube: avg 508.5 views (113 posts) | instagram: avg 122.6 views (110 posts) | tiktok: avg 138.2 views (111 posts) | Favour: cars, science, sports, movies & tv · Avoid: money & business | No setting changes today.
+[2026-12-27 16:36:44] fact-check removed: ['Why everyone is lying about this Australian rock (unsupported claim that people are lying)', 'He could not even cut it open (unsupported details about cutting the rock)', "Scientists tested it (softened to match source phrasing: 'identified as')", "I decode hidden media anomalies daily / Follow for tomorrow's case (unsupported self-referential claim)"]
+[2026-12-27 16:38:01] made 20261227-163310-meteorite-rock-gold (23s): Australian Meteorite Discovery #Shorts
+[2026-12-27 16:38:07] YouTube: https://youtube.com/shorts/146nWClaCdk
+[2026-12-27 16:40:08] Instagram: https://www.instagram.com/reel/DhdRNu0H6oJ/
+[2026-12-27 16:41:09] TikTok: https://www.tiktok.com/@trendpulse3767/video/7724009184148081959
+[2026-12-27 16:41:09] POSTED 20261226-220312-roblox-realistic-ragdoll-myths: https://youtube.com/shorts/146nWClaCdk
