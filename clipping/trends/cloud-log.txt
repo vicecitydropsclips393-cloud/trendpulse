@@ -1,12 +1,3 @@
-[2026-12-14 11:45:13] fact-check removed: ['Claim that drivers thought manual Skylines died', 'Claim that people were told stick-shift sports saloons were completely extinct', 'Claim that Nissan shocked everyone']
-[2026-12-14 11:46:39] made 20261214-114337-new-nissan-skyline-manual-v6 (25s): TrendPulse Mystery: Nissan Skyline Manual Returns
-[2026-12-14 11:46:43] YouTube: https://youtube.com/shorts/7zDLEOEWLVw
-[2026-12-14 11:47:24] Instagram: https://www.instagram.com/reel/Dg7RbuETbJ_/
-[2026-12-14 11:48:35] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719109587340643623
-[2026-12-14 11:48:35] POSTED 20261213-222737-man-united-historic-clean-shee: https://youtube.com/shorts/7zDLEOEWLVw
-[2026-12-14 14:09:42] comedy check removed 1 sentence(s): ['The sources do not mention anything about what people did or did not notice regarding the digital swarm.']
-[2026-12-14 14:10:31] made 20261214-140741-xqc-roblox-ai-agent-game (10s): TrendPulse Mystery: xQc Built A Roblox Game With AI?
-[2026-12-14 17:09:44] roblox trends: 27 items
 [2026-12-14 17:12:29] scan: 133 trend items -> 12 topics: Doctor Doom Destroys The Marvel Universe in Avengers Doomsday Teasers; Netflix Lands Massive FIFA World Cup Broadcast Rights for 2030 and 2034; Ipswich Town and Ed Sheeran Team Up to Build a 6,000-Seat Indoor Arena; Fortnite Winterfest 2026 Crossover with Sony Pictures Animation; Fuerza Regida Features on Grand Theft Auto VI Official Soundtrack Album; PlayStation 5 Pro Sells Out Fast During Final Christmas Restocks
 [2026-12-14 17:12:32] 🧠 TrendPulse Daily self-tuning | youtube: avg 629.9 views (77 posts) | instagram: avg 115.4 views (74 posts) | tiktok: avg 66.9 views (75 posts) | Favour: science, sports, internet culture, movies & tv · Avoid: - | No setting changes today.
 [2026-12-14 17:12:37] YouTube: https://youtube.com/shorts/Ngp26urqz9U
@@ -298,3 +289,12 @@
 [2026-12-27 22:37:43] Instagram: https://www.instagram.com/reel/Dhd6JSwvdWs/
 [2026-12-27 22:38:54] TikTok: https://www.tiktok.com/@trendpulse3767/video/7724101316770876705
 [2026-12-27 22:38:54] POSTED 20261227-163310-meteorite-rock-gold: https://youtube.com/shorts/iYcj--Usj9U
+[2026-12-28 20:17:02] roblox trends: 28 items
+[2026-12-28 20:18:24] scan: 130 trend items -> 12 topics: Trying to Commute Using GTA 6's In-Game Bus System; Players Try to Nuke the Strawberry Elephant in Roblox; The Strange Way Bonkos Ragdolls Act When You Leave a Roblox Game; Every New Confirmed Character Appearing in Avengers: Secret Wars; HBO Officially Sets the Release Schedule for the New Harry Potter Series; Salman Khan Revealed in Fiercest Avatar Yet for Upcoming Film 'Monster'
+[2026-12-28 20:18:29] 🧠 TrendPulse Daily self-tuning | youtube: avg 505.4 views (115 posts) | instagram: avg 120.4 views (112 posts) | tiktok: avg 138.3 views (113 posts) | Favour: cars, science, sports, movies & tv · Avoid: money & business | No setting changes today.
+[2026-12-28 20:23:29] comedy check removed 1 sentence(s): ['The sources only state players discussed using a nuke, not that an atomic blast was actually used and failed.']
+[2026-12-28 20:24:28] made 20261228-201830-roblox-strawberry-elephant (19s): Roblox Strawberry Elephant Nuke Mystery
+[2026-12-28 20:24:36] YouTube: https://youtube.com/shorts/S2krDYKRk84
+[2026-12-28 20:25:37] Instagram: https://www.instagram.com/reel/DhgP21_MEU6/
+[2026-12-28 20:26:48] TikTok: https://www.tiktok.com/@trendpulse3767/video/7724438387758763303
+[2026-12-28 20:26:48] POSTED 20261227-223310-beau-greaves-darts-history: https://youtube.com/shorts/S2krDYKRk84
