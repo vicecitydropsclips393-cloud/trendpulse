@@ -1,0 +1,95 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000}svg{display:block}
+text{font-family:'Noto Sans Malayalam','Nirmala UI','Noto Sans','Segoe UI',sans-serif}</style>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+let D=null;
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)), ease=x=>{x=cl(x);return x*x*(3-2*x)};
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const cx=document.createElement('canvas').getContext('2d');
+function wrap(s,font){cx.font=font+" 'Noto Sans Malayalam','Nirmala UI','Noto Sans','Segoe UI',sans-serif";const o=[''];for(const w of s.split(' ')){if(cx.measureText((o.at(-1)+' '+w).trim()).width>860&&o.at(-1))o.push(w);else o[o.length-1]=(o.at(-1)+' '+w).trim()}return o}
+function arm(sx,sy,hx,hy,bend,col='#2f5d46'){const mx=(sx+hx)/2+bend,my=(sy+hy)/2+Math.abs(bend)*.55;
+ return `<path d="M${sx} ${sy}Q${mx} ${my} ${hx} ${hy}" fill="none" stroke="#1f4031" stroke-width="78" stroke-linecap="round"/><path d="M${sx} ${sy}Q${mx} ${my} ${hx} ${hy}" fill="none" stroke="${col}" stroke-width="66" stroke-linecap="round"/><circle cx="${hx}" cy="${hy}" r="37" fill="#b87b50" stroke="#8c5834" stroke-width="5"/>`}
+function glass(x,y,full){return `<g transform="translate(${x} ${y})"><path d="M-33-62L33-62L25 42Q0 50-25 42Z" fill="#eaf6fb" fill-opacity=".72" stroke="#7fa3b1" stroke-width="5"/>${full?'<path d="M-29-36L29-36L23 38Q0 45-23 38Z" fill="#c98a4b"/><ellipse cy="-36" rx="29" ry="7" fill="#e7bd86"/>':''}</g>`}
+function prop(k,x,y){const w=(q)=>`<g transform="translate(${x} ${y})">${q}</g>`;
+ if(k=='glass'||k=='empty')return glass(x,y,k=='glass');
+ if(k=='bread')return w('<path d="M-92 18Q-104-58-30-66Q40-74 88-52Q112-20 90 26Q0 48-92 18Z" fill="#8a5526" stroke="#5f3816" stroke-width="6"/><path d="M-52-44l22 34M-8-54l22 38M38-54l20 34" stroke="#e3bd84" stroke-width="10" stroke-linecap="round"/>');
+ if(k=='bottle')return w('<path d="M-13-150h26v34q24 16 24 46v92q0 14-14 14h-46q-14 0-14-14v-92q0-30 24-46Z" fill="#a9dbea" fill-opacity=".85" stroke="#4d8ca3" stroke-width="5"/><rect x="-17" y="-168" width="34" height="22" rx="5" fill="#2b78c4"/><rect x="-37" y="-62" width="74" height="46" fill="#2b78c4"/><text y="-28" font-size="27" font-weight="800" fill="#fff" text-anchor="middle">0,25€</text>');
+ if(k=='paper')return w('<path d="M-62-165h124v170l-20-12-21 12-21-12-21 12-21-12-20 12Z" fill="#fff" stroke="#888" stroke-width="4"/><text y="-122" font-size="26" font-weight="700" fill="#333" text-anchor="middle">PFAND</text><path d="M-42-100H42M-42-82H20" stroke="#aaa" stroke-width="6"/><text y="-36" font-size="36" font-weight="800" fill="#1f6b4a" text-anchor="middle">0,75 €</text>');
+ if(k=='phone')return w('<rect x="-48" y="-150" width="96" height="172" rx="14" fill="#1b1b1f"/><rect x="-39" y="-136" width="78" height="136" rx="4" fill="#0f2a22"/><path d="M-32-112l16 24 14-12 16 42 24 32" fill="none" stroke="#ff5a5a" stroke-width="7"/>');
+ if(k=='teabag')return w('<path d="M0-6V-74" stroke="#eee" stroke-width="4"/><rect x="-17" y="-108" width="34" height="34" fill="#d8433a"/><path d="M-32 18L-24-18Q0-30 24-18L32 18V62H-32Z" fill="#c9a679" stroke="#8c6a4b" stroke-width="5"/>');
+ return ''}
+function uncle(t,o){ // feet at 0,0
+ const br=Math.sin(t*2.4)*4, blink=(t%3.3)<.12?.08:1, m=o.mouth||0, mood=o.mood;
+ const sit=o.sit?1:0, lift=sit?205:0;
+ let g='';
+ // legs, socks and sandals, mundu
+ g+=`<g>`+[-62,62].map((x,i)=>{const s=o.run?Math.sin(t*19+i*Math.PI)*42:0;return `<g transform="translate(${x*(sit?1.35:1)+s} ${o.run?-Math.max(0,s)*.7:0})"><rect x="-25" y="-92" width="50" height="72" fill="#f2f2ee"/><path d="M-39-26Q0-44 43-26L50 0H-41Z" fill="#6b4024"/><path d="M-20-30L25-6M25-31L-17-6" stroke="#3d2413" stroke-width="10"/></g>`}).join('')+`</g>`;
+ const top=-430+lift;
+ g+=sit?`<path d="M-125 ${top}Q-185 ${top+120}-170-72Q0-42 170-72Q185 ${top+120} 125 ${top}Z" fill="#fbf8ee" stroke="#cfc7b0" stroke-width="6"/><path d="M-170-92Q0-62 170-92L170-72Q0-42-170-72Z" fill="#d6a53a"/>`
+ :`<path d="M-122 ${top}L-140-66Q0-40 140-66L122 ${top}Z" fill="#fbf8ee" stroke="#cfc7b0" stroke-width="6"/><path d="M-139-90Q0-64 139-90L140-66Q0-40-140-66Z" fill="#d6a53a"/><path d="M22 ${top}Q50-250 30-62" fill="none" stroke="#d6a53a" stroke-width="13"/>`;
+ g+=`<g transform="translate(0 ${lift+br})">`;
+ // jacket, shirt, scarf
+ g+=`<path d="M-150-700Q-172-540-150-395Q0-360 150-395Q172-540 150-700Q80-752 0-752Q-80-752-150-700Z" fill="#2f5d46" stroke="#1f4031" stroke-width="7"/><path d="M-52-735L-38-380Q0-372 38-380L52-735Z" fill="#a9d3ee"/><path d="M0-700V-380" stroke="#7eb0d1" stroke-width="5"/><path d="M-52-735L-38-380M52-735L38-380" stroke="#1f4031" stroke-width="7"/>`+[-590,-520,-450].map(y=>`<circle cy="${y}" r="7" fill="#fff"/>`).join('');
+ g+=arm(-140,-662,o.lh[0],o.lh[1]-lift,-55)+(o.front?'':arm(140,-662,o.rh[0],o.rh[1]-lift,58));
+ g+=`<path d="M-108-742Q0-660 108-742L102-690Q0-612-102-690Z" fill="#c8402f"/><path d="M38-676L84-694L104-545L62-536Z" fill="#b23526"/><path d="M62-536l4 24M78-539l4 24M94-543l4 24" stroke="#c8402f" stroke-width="7"/>`;
+ const held=()=>o.prop?(o.prop=='teabag'?'':'')+prop(o.prop,o.rh[0],o.rh[1]-lift-38)+[0,1,2].map(i=>`<rect x="${o.rh[0]-34}" y="${o.rh[1]-lift-32+i*21}" width="50" height="19" rx="9" fill="#b87b50" stroke="#8c5834" stroke-width="4"/>`).join(''):'';
+ const R=arm(140,-662,o.rh[0],o.rh[1]-lift,58);if(!o.front)g+=held();
+ // head
+ g+=`<g transform="translate(0 -862) rotate(${(o.tilt||0)+Math.sin(t*1.7)*1.4})">`;
+ g+=`<ellipse cx="-133" cy="12" rx="27" ry="37" fill="#a86c43"/><ellipse cx="133" cy="12" rx="27" ry="37" fill="#a86c43"/><path d="M-132-30Q-138-152 0-156Q138-152 132-30Q136 92 72 138Q0 172-72 138Q-136 92-132-30Z" fill="#bd8054" stroke="#8c5834" stroke-width="6"/>`;
+ g+=`<path d="M-140-16Q-160-168-20-186Q138-196 142-14Q126-52 116-88Q30-92-62-122Q-92-86-120-74Q-130-46-140-16Z" fill="#8d9094"/><path d="M-62-122Q-20-172 60-170M-40-118Q20-140 92-120" stroke="#b7babd" stroke-width="7" fill="none"/>`;
+ g+=`<path d="M-62-64Q0-76 62-64M-48-84Q0-94 48-84" stroke="#9c653d" stroke-width="5" fill="none" opacity=".7"/>`;
+ const wide=mood=='shock'?1.3:1, by=mood=='shock'?-74:mood=='angry'?-38:-50, tl=mood=='angry'?17:mood=='sad'?-17:0;
+ for(const s of[-1,1]){g+=`<ellipse cx="${s*54}" cy="-8" rx="${33*wide}" ry="${27*wide*blink}" fill="#fff" stroke="#6f4327" stroke-width="5"/>`+(blink>.5?`<circle cx="${s*54+(o.look||0)*13}" cy="${-6+(mood=='sad'?8:0)}" r="13" fill="#2a1a10"/><circle cx="${s*54+(o.look||0)*13+4}" cy="-11" r="4" fill="#fff"/>`:'')
+  +`<path d="M${s*88} ${by-(-tl)*-.6}Q${s*54} ${by-19} ${s*20} ${by+tl}" stroke="#76797d" stroke-width="18" stroke-linecap="round" fill="none"/>`}
+ g+=`<path d="M-7-2Q-32 45-24 52Q0 68 24 52Q32 45 9-2" fill="#aa7046" stroke="#8c5834" stroke-width="4"/>`;
+ g+=`<ellipse cy="${102+m*9}" rx="${32+m*10}" ry="${5+m*27}" fill="#5a1f1b"/>`+(m>.35?`<ellipse cy="${111+m*18}" rx="21" ry="${m*9}" fill="#d9716a"/>`:'');
+ g+=`<path d="M0 66Q-28 50-64 70Q-94 88-106 74Q-100 112-58 108Q-22 105 0 88Q22 105 58 108Q100 112 106 74Q94 88 64 70Q28 50 0 66Z" fill="#83868a" stroke="#66696d" stroke-width="4"/>`;
+ if(mood=='happy')g+=`<ellipse cx="-84" cy="52" rx="21" ry="13" fill="#e08a6a" opacity=".55"/><ellipse cx="84" cy="52" rx="21" ry="13" fill="#e08a6a" opacity=".55"/>`;
+ if(mood=='sad')g+=`<path d="M-66 ${26+(t*50)%50}q-10 18 0 24q10-6 0-24" fill="#8fd3f5"/>`;
+ g+=`</g>`;if(o.front)g+=R+held();return g+`</g>`}
+const FLOOR=(c,e)=>`<rect y="1530" width="1080" height="500" fill="${c}"/><rect y="1530" width="1080" height="22" fill="${e}"/>`;
+const IN=(c)=>`<rect y="-300" width="1080" height="1900" fill="${c}"/>`;
+const WIN=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#a8d2ea" stroke="#fff" stroke-width="18"/><path d="M${x+w/2} ${y}v${h}M${x} ${y+h/2}h${w}" stroke="#fff" stroke-width="11"/><path d="M${x+20} ${y+h-10}q50-60 100 0q40-40 ${w-140} 0" fill="#7fae82"/>`;
+const PLACES={
+ kitchen:()=>IN('#f4e3c1')+Array.from({length:7},(_,i)=>`<path d="M0 ${1010+i*62}H1080" stroke="#e4cfa4" stroke-width="5"/>`).join('')+WIN(70,680,330,300)+`<rect x="700" y="640" width="400" height="190" fill="#7fa88b" stroke="#5a7f66" stroke-width="8"/><path d="M900 640V830" stroke="#5a7f66" stroke-width="8"/><circle cx="880" cy="740" r="9" fill="#fff"/><circle cx="920" cy="740" r="9" fill="#fff"/><rect x="-20" y="1180" width="450" height="350" fill="#7fa88b" stroke="#5a7f66" stroke-width="8"/><rect x="-20" y="1150" width="470" height="40" fill="#6b4a31"/><path d="M130 1150q-10-120 70-120h20q80 0 70 120Z" fill="#c9ced1" stroke="#8f979b" stroke-width="6"/><path d="M210 1030v-26M290 1080q46-6 44 34" stroke="#8f979b" stroke-width="12" fill="none"/>`+FLOOR('#c79c6d','#8c6a4b'),
+ home:()=>IN('#dfe7ea')+WIN(70,690,300,330)+`<rect x="780" y="680" width="230" height="170" fill="#fff" stroke="#6b4530" stroke-width="14"/><path d="M790 838l60-90 44 56 34-40 72 74Z" fill="#4f9a63"/><circle cx="960" cy="722" r="17" fill="#ffd23f"/><path d="M-30 1530V1210q0-46 46-46h330q46 0 46 46V1530Z" fill="#b5533c" stroke="#8a3c2a" stroke-width="8"/><rect x="-30" y="1330" width="450" height="200" rx="26" fill="#c9654d" stroke="#8a3c2a" stroke-width="8"/><path d="M980 1530v-150M980 1390q-80-40-70-130q70 20 70 110q0-110 76-140q14 100-76 160" fill="#4f9a63" stroke="#3a7549" stroke-width="7"/><path d="M930 1440h100l-14 90h-72Z" fill="#d98c4a"/>`+FLOOR('#b98d62','#8c6a4b'),
+ station:(t,l)=>IN('#9fc4dc')+`<path d="M-20 660H1100V600H-20Z" fill="#5a6a75"/><path d="M80 660V1530M1010 660V1530" stroke="#4a5862" stroke-width="30"/><path d="M0 1250Q260 1150 560 1225T1080 1190V1440H0Z" fill="#86b37c"/><rect y="1430" width="1080" height="100" fill="#59636a"/><path d="M0 1455H1080M0 1500H1080" stroke="#c3ccd1" stroke-width="10"/><path d="M150 660V712M430 660V712" stroke="#333" stroke-width="12"/><rect x="40" y="712" width="500" height="240" rx="10" fill="#12306b"/><text x="70" y="786" font-size="52" font-weight="800" fill="#fff">ICE Frankfurt</text><text x="70" y="852" font-size="46" fill="#fff">14:05</text>`+(l.board?`<rect x="60" y="872" width="460" height="62" fill="#fff"/><text x="290" y="919" font-size="44" font-weight="800" fill="#d8433a" text-anchor="middle" opacity="${Math.sin(t*7)>-.6?1:.25}">+40 Minuten</text>`:`<text x="70" y="916" font-size="42" fill="#bcd0ff">pünktlich</text>`)+FLOOR('#aab2b5','#fff'),
+ bins:()=>IN('#a5d0ea')+`<rect x="-10" y="700" width="1100" height="830" fill="#ead9bb"/><path d="M-10 700L540 520L1090 700Z" fill="#a4452f"/>`+WIN(90,790,190,210)+WIN(800,790,190,210)+[['#7a4a2a','BIO'],['#2f6fc1','PAPIER'],['#f0c419','GELB'],['#33383c','REST']].map(([c,n],i)=>`<g transform="translate(${8+i*112} 0)"><path d="M0 1240h104l-9 290h-86Z" fill="${c}" stroke="#222" stroke-width="5"/><rect x="-5" y="1212" width="114" height="34" rx="8" fill="${c}" stroke="#222" stroke-width="5"/><text x="52" y="1350" font-size="26" font-weight="800" fill="${i==2?'#222':'#fff'}" text-anchor="middle">${n}</text></g>`).join('')+FLOOR('#aab2b5','#d6dcde'),
+ road:()=>IN('#9fd0ee')+`<path d="M0 1250Q300 1090 560 1210T1080 1150V1540H0Z" fill="#7fb573"/><path d="M0 1530L0 1420H1080V1530Z" fill="#5f8f56"/><path d="M130 900V1530M430 900V1530" stroke="#8f979b" stroke-width="20"/><rect x="20" y="690" width="520" height="240" rx="16" fill="#f7d23a" stroke="#222" stroke-width="8"/><text x="280" y="775" font-size="40" font-weight="800" fill="#111" text-anchor="middle">Geschwindigkeits-</text><text x="280" y="828" font-size="40" font-weight="800" fill="#111" text-anchor="middle">begrenzung</text><text x="280" y="890" font-size="32" fill="#333" text-anchor="middle">(1 word!)</text><circle cx="280" cy="1060" r="94" fill="#fff" stroke="#d8433a" stroke-width="24"/><text x="280" y="1094" font-size="94" font-weight="800" fill="#111" text-anchor="middle">30</text>`+FLOOR('#6d7478','#e8ecee'),
+ doctor:()=>IN('#e3f0ee')+`<rect x="40" y="670" width="420" height="120" rx="14" fill="#1f7a72"/><text x="250" y="750" font-size="58" font-weight="800" fill="#fff" text-anchor="middle">ARZTPRAXIS</text><rect x="110" y="840" width="280" height="250" fill="#fff" stroke="#9db6b2" stroke-width="8"/><rect x="110" y="840" width="280" height="64" fill="#d8433a"/><text x="250" y="888" font-size="44" font-weight="800" fill="#fff" text-anchor="middle">MÄRZ</text><text x="250" y="1040" font-size="118" font-weight="800" fill="#333" text-anchor="middle">14</text><path d="M850 690h60v60h60v60h-60v60h-60v-60h-60v-60h60Z" fill="#d8433a"/><rect x="-20" y="1210" width="440" height="320" fill="#f8fbfb" stroke="#9db6b2" stroke-width="8"/><rect x="-20" y="1180" width="462" height="40" fill="#1f7a72"/><rect x="80" y="1070" width="150" height="104" rx="8" fill="#33383c"/><path d="M155 1174v10" stroke="#33383c" stroke-width="30"/>`+FLOOR('#c4d3d0','#9db6b2')};
+function bg(t,open,l){if(D.place!='shop')return PLACES[D.place](t,l);let g=`<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8fc4e8"/><stop offset="1" stop-color="#e9f3f8"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#sky)"/>`;
+ // half-timbered house right
+ g+=`<path d="M560 700L835 470L1110 700Z" fill="#a4452f"/><rect x="590" y="700" width="520" height="830" fill="#f6ecd6"/><g stroke="#6b4530" stroke-width="20" fill="none"><path d="M590 700H1110M590 960H1110M590 700V1530M770 700V960M945 700V960M590 960L770 700M945 960L1110 700M590 1230H1110"/></g>`;
+ for(const[x,y]of[[815,745],[640,1010],[900,1010]])g+=`<rect x="${x}" y="${y}" width="96" height="140" fill="#7ea9bf" stroke="#6b4530" stroke-width="12"/><path d="M${x+48} ${y}v140M${x} ${y+68}h96" stroke="#f6ecd6" stroke-width="7"/><rect x="${x-8}" y="${y+138}" width="112" height="26" fill="#7a3b26"/><path d="M${x} ${y+136}q12-26 24 0q12-26 24 0q12-26 24 0q12-26 24 0" fill="#d9485a"/>`;
+ // shop left
+ g+=`<rect x="-10" y="610" width="600" height="920" fill="#d9e3dc"/><rect x="-10" y="600" width="600" height="112" fill="#1f6b4a"/><text x="290" y="678" font-size="62" font-weight="800" fill="#fff" text-anchor="middle">SUPERMARKT</text>`;
+ for(let i=0;i<8;i++)g+=`<path d="M${i*75-10} 712h75v52q-37 34-75 0Z" fill="${i%2?'#fff':'#d8433a'}"/>`;
+ const sh=open*Math.sin(t*46)*7;
+ g+=`<g transform="translate(${sh} 0)"><rect x="70" y="830" width="350" height="700" fill="#5b6a73" stroke="#38444b" stroke-width="14"/><rect x="104" y="864" width="282" height="560" fill="#33424b"/><path d="M104 1160L386 900M104 1300L386 1040" stroke="#4d606b" stroke-width="26"/><rect x="386" y="1120" width="22" height="130" rx="10" fill="#e4e7e8"/><g transform="rotate(${-3+sh*.6} 245 950)"><rect x="118" y="945" width="254" height="150" rx="12" fill="#fff" stroke="#d8433a" stroke-width="10"/><text x="245" y="1008" font-size="44" font-weight="800" fill="#d8433a" text-anchor="middle">SONNTAG</text><text x="245" y="1064" font-size="37" font-weight="700" fill="#333" text-anchor="middle">geschlossen</text></g></g>`;
+ g+=`<rect y="1530" width="1080" height="390" fill="#aab2b5"/><rect y="1530" width="1080" height="26" fill="#d6dcde"/><path d="M0 1690H1080M150 1556L60 1920M420 1556L380 1920M690 1556L720 1920M950 1556L1040 1920" stroke="#939c9f" stroke-width="6"/>`;
+ return g}
+function snow(t){let g='';for(let i=0;i<46;i++){const x=(i*197+Math.sin(t+i)*30)%1080,y=(i*331+t*(80+i%5*22))%1920;g+=`<circle cx="${x}" cy="${y}" r="${3+i%4}" fill="#fff" opacity=".75"/>`}return g}
+function draw(t){const L=D.lines;let k=L.findIndex(l=>t<l.end);if(k<0)k=L.length-1;const l=L[k],u=t-l.start,on=t>=l.start&&t<l.end;
+ const m=l.who=='uncle'&&on?cl(D.env[Math.floor(t*D.fps)]||0):0;
+ let o={mouth:m,mood:l.mood,lh:[-215,-430],rh:[205,-470],prop:l.prop||D.prop,look:l.look||0,tilt:l.tilt||0},x=665,shake=0;const p1=ease(u/.3);
+ if(l.pose=='pull'){const p=Math.sin(t*15)*16;o.lh=[-258+p,-405];o.tilt=-5+p*.2;shake=1}
+ if(l.pose=='shock'){o.lh=[-215-45*p1,-430-300*p1];o.rh=[205+45*p1,-470-190*p1]}
+ if(l.pose=='hold')o.rh=[205,-470-85*p1];
+ if(l.pose=='knock'){o.rh=[215,-520-Math.max(0,Math.sin(t*14))*46];o.lh=[60,-520]}
+ if(l.pose=='count'){o.lh=[-225,-610-Math.abs(Math.sin(t*4.5))*70];o.rh=[205,-520];o.look=-.8}
+ if(l.pose=='lean'){o.tilt=9;o.rh=[205,-540];o.lh=[-90,-560];x+=30*p1}
+ if(l.pose=='back'){o.lh=[-175,-420];o.tilt=8+Math.sin(t*6)*2;o.rh=[205,-520]}
+ if(l.pose=='sip'||l.pose=='sitsip'){const q=ease((u-.1)/.4)*(m>.12?.55:1);o.rh=[205-135*q,-470-265*q];o.front=q>.3;o.tilt=-4*q}
+ if(l.pose=='sit'||l.pose=='sitsip'){o.sit=true;o.lh=[-125,-300];if(l.pose=='sit')o.rh=[172,-330];else{const q=ease((u-.1)/.4)*(m>.12?.55:1);o.rh=[172-100*q,-330-205*q]}}
+ if(l.pose=='run'){o.lh=[-215,-520+Math.sin(t*19)*70];o.rh=[215,-560-Math.sin(t*19)*70];const r=cl(u-D.runAt,0,9);if(r>0){x+=r*r*900+r*260;o.run=true}else{o.lh=[-235,-760]}}
+ const cam=1+.045*ease(u/Math.max(.8,l.end-l.start))*(l.zoom||1);
+ let g=`<rect width="1080" height="1920" fill="#8fc4e8"/><g transform="translate(0 185)"><g transform="translate(600 1100) scale(${cam}) translate(-600 -1100)">`+bg(t,shake,l);
+ if(o.sit)g+=`<rect x="${x-215}" y="1378" width="430" height="152" rx="10" fill="#8c6a4b" stroke="#5e432c" stroke-width="8"/>`;
+ g+=`<ellipse cx="${x}" cy="1546" rx="190" ry="24" fill="#000" opacity=".2"/><g transform="translate(${x} 1548) scale(.93)">${uncle(t,o)}</g>`+`</g></g>`+(['shop','bins','road','station'].includes(D.place)?snow(t):'');
+ g+=`<rect x="70" y="150" width="940" height="116" rx="26" fill="#ffd23f"/><text x="540" y="230" font-size="${D.hookSize||58}" font-weight="800" fill="#1b1b1b" text-anchor="middle">${esc(D.hook)}</text>`;
+ if(on&&!(D.card&&t>D.card)){const a=wrap(l.ml,'700 54px'),b=wrap(l.en,'400 42px'),h=a.length*70+b.length*52+54,s=.9+.1*ease(u/.15);
+  g+=`<g transform="translate(540 ${290+h/2}) scale(${s}) translate(-540 ${-(290+h/2)})"><rect x="70" y="290" width="940" height="${h}" rx="26" fill="${l.who=='uncle'?'#10231b':'#4a1f47'}" fill-opacity=".9"/>`+a.map((q,i)=>`<text x="540" y="${362+i*70}" font-size="54" font-weight="700" fill="#fff" text-anchor="middle">${esc(q)}</text>`).join('')+b.map((q,i)=>`<text x="540" y="${354+a.length*70+i*52}" font-size="42" fill="#ffe08a" text-anchor="middle">${esc(q)}</text>`).join('')+`</g>`}
+ if(D.card&&t>D.card){const p=ease((t-D.card)/.3);g+=`<g transform="translate(540 850) scale(${p})"><rect x="-440" y="-270" width="880" height="560" rx="44" fill="#10231b" stroke="#ffd23f" stroke-width="12"/><text y="-160" font-size="56" font-weight="700" fill="#fff" text-anchor="middle">അങ്കിളിന്റെ മാർക്ക്</text><text y="20" font-size="150" font-weight="800" fill="#ffd23f" text-anchor="middle">${esc(D.score)}</text><text y="100" font-size="46" fill="#fff" text-anchor="middle">${esc(D.scoreNote)}</text><text y="215" font-size="${D.cta.length>29?38:44}" font-weight="700" fill="#ffe08a" text-anchor="middle">${esc(D.cta)}</text></g>`}
+ document.getElementById('s').innerHTML=g}
+</script>

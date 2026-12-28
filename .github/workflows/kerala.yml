@@ -3,12 +3,7 @@
 name: Kerala to Germany
 
 on:
-  schedule:   # each run schedules the next free slot (~1.5 h ahead); UTC = Berlin - 1 h in winter
-    - cron: "15 4 * * *"    # 05:15 Berlin -> 06:30 slot
-    - cron: "15 6 * * *"    # 07:15 Berlin -> 08:30 slot
-    - cron: "45 9 * * *"    # 10:45 Berlin -> 12:00 slot
-    - cron: "45 12 * * *"   # 13:45 Berlin -> 15:00 slot
-    - cron: "15 15 * * *"   # 16:15 Berlin -> 17:30 slot
+  # PAUSED 2026-12-28 (user's choice): only Chai Uncle posts now (chai.yml). Old times, UTC: 04:15 06:15 09:45 12:45 15:15
   workflow_dispatch:
     inputs:
       op:

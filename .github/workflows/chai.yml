@@ -1,0 +1,82 @@
+# Chai Uncle: one cartoon Short a day on Kerala to Germany, public 17:30 Berlin. Laptop not needed.
+# Only scripts with "approved": true in tools/kerala/chai_episodes.json are posted. A push that changes the files only makes a test video.
+name: Chai Uncle
+
+on:
+  schedule:
+    - cron: "20 11 * * *"   # 12:20 Berlin in winter, hours before 17:30 because GitHub can start late
+  push:
+    branches: [main]
+    paths: ["tools/kerala/chai_*", ".github/workflows/chai.yml"]
+  workflow_dispatch:
+    inputs:
+      op:
+        description: "run | test | status"
+        default: "test"
+        required: false
+
+concurrency:   # shared with kerala.yml: both use the channel's state file
+  group: kerala
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Berlin
+      PYTHONIOENCODING: utf-8
+      OP: ${{ github.event_name == 'schedule' && 'run' || github.event.inputs.op || 'test' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ffmpeg, Malayalam font, browser
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          fc-list | grep -i 'NotoSansMalayalam' | head -2
+          pip install -q numpy edge-tts playwright google-api-python-client google-auth google-auth-oauthlib
+          playwright install --with-deps chromium
+
+      - name: Channel login (run only, never committed)
+        if: env.OP == 'run'
+        env:
+          KERALA_TOKEN: ${{ secrets.KERALA_YT_TOKEN }}
+        run: |
+          mkdir -p clipping/.tokens
+          printf '%s' "$KERALA_TOKEN" > clipping/.tokens/youtube_kerala.json
+
+      - name: Chai Uncle
+        run: |
+          mkdir -p clipping/logs
+          python tools/kerala/chai_uncle.py "$OP"
+
+      - name: Keep the test video
+        if: env.OP == 'test'
+        uses: actions/upload-artifact@v4
+        with:
+          name: chai-uncle-test
+          path: clipping/kerala/chai-uncle/*.mp4
+          retention-days: 3
+
+      - name: Save state + log
+        if: always()
+        run: |
+          rm -f clipping/.tokens/youtube_kerala.json
+          touch clipping/kerala/cloud-log.txt
+          cat clipping/logs/kerala.log >> clipping/kerala/cloud-log.txt 2>/dev/null || true
+          tail -n 300 clipping/kerala/cloud-log.txt > /tmp/l && mv /tmp/l clipping/kerala/cloud-log.txt
+          git config user.name "kerala-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add clipping/kerala_state.json clipping/kerala/cloud-log.txt
+          if [ -f clipping/kerala/chai-uncle/test.webp ]; then git add -f clipping/kerala/chai-uncle/test.webp; fi
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Chai Uncle state $(date '+%F %H:%M')"
+            for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+          fi

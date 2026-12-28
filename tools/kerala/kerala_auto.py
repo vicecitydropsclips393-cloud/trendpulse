@@ -133,7 +133,7 @@ def analyse(s: dict) -> list[dict]:
 
 
 def write(s: dict) -> dict:
-    done = [v["topic"] for v in s["videos"]] + [x["title"] for x in kp.SHORTS]
+    done = [v["topic"] for v in s["videos"] if v.get("topic")] + [x["title"] for x in kp.SHORTS]
     sc = ai_json(SYSTEM, f"""Pick ONE topic for today's Short and write it.
 Topics already done (do NOT repeat): {json.dumps(done[-60:], ensure_ascii=False)}
 Evergreen ideas: {json.dumps(EVERGREEN)}
