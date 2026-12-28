@@ -10,7 +10,7 @@
  {"who":"girl","pose":"sit","mood":"shock","look":0.9,"ml":"അങ്കിൾ, പെട്രോൾ പമ്പിൽ പാല് കിട്ടും.","en":"Uncle, petrol stations sell milk."},
  {"who":"uncle","pose":"run","mood":"angry","look":0.9,"ml":"അത് നേരത്തെ പറയണ്ടേ!","en":"You should have said that earlier!"}]},
 
-{"id":"bread","approved":false,"theme":"German food","place":"kitchen","prop":"bread","hook":"Uncle vs German bread","score":"6 / 10","scoreNote":"Strong bread. Strong house.","cta":"Puttu or German bread? Comment!",
+{"id":"bread","approved":true,"theme":"German food","place":"kitchen","prop":"bread","hook":"Uncle vs German bread","score":"6 / 10","scoreNote":"Strong bread. Strong house.","cta":"Puttu or German bread? Comment!",
  "title":"German Bread Kandu Uncle Njetti 😂 Bread aano Brick aano? | Chai Uncle #shorts","desc":"Uncle tries German bread for the first time.\nPuttu or German bread? Comment cheyyu 👇","tags":["german bread malayalam","german food malayalam"],
  "lines":[
  {"who":"uncle","pose":"knock","mood":"angry","look":0.6,"ml":"ഇത് ബ്രെഡ് ആണോ, ഇഷ്ടിക ആണോ?","en":"Is this bread or a brick?"},
@@ -19,7 +19,7 @@
  {"who":"uncle","pose":"sip","prop":"glass","mood":"calm","ml":"ചായ കുടിച്ചിട്ട് പറയാം.","en":"Let me drink my chai, then I'll tell you."},
  {"who":"uncle","pose":"hold","mood":"happy","ml":"കൊള്ളാം. പക്ഷേ വീട് പണിയാനും പറ്റും.","en":"Not bad. But you could also build a house with it."}]},
 
-{"id":"pfand","approved":false,"theme":"Money","place":"home","prop":"bottle","hook":"Never throw a bottle near Uncle","score":"10 / 10","scoreNote":"Uncle is now a rich man.","cta":"Bottle kalayalle! SHARE CHEYYU",
+{"id":"pfand","approved":true,"theme":"Money","place":"home","prop":"bottle","hook":"Never throw a bottle near Uncle","score":"10 / 10","scoreNote":"Uncle is now a rich man.","cta":"Bottle kalayalle! SHARE CHEYYU",
  "title":"Bottle Kalayalle! Uncle-nte Pfand Business 😂 Germany Money | Chai Uncle #shorts","desc":"In Germany most single-use plastic bottles and cans carry a 25 cent deposit (Pfand). Return them at the supermarket machine.","tags":["pfand malayalam","germany money malayalam"],
  "lines":[
  {"who":"uncle","pose":"shock","mood":"angry","zoom":2,"ml":"നിർത്ത്! അത് കുപ്പിയല്ല, കാശാ!","en":"Stop! That's not a bottle, it's money!"},
@@ -28,7 +28,7 @@
  {"who":"uncle","pose":"hold","prop":"paper","mood":"happy","ml":"ഇതാണ് എന്റെ ശമ്പളം.","en":"This is my salary."},
  {"who":"uncle","pose":"lean","prop":"bottle","mood":"calm","look":0.9,"ml":"മോളേ, അടുത്ത പാർട്ടി എപ്പോഴാ?","en":"So, when is the next party?"}]},
 
-{"id":"train","approved":false,"theme":"Kerala vs Germany","place":"station","prop":"glass","hook":"\"Germans are always on time\"","score":"8 / 10","scoreNote":"Late train. Hot chai.","cta":"Your longest DB delay? Comment!",
+{"id":"train","approved":true,"theme":"Kerala vs Germany","place":"station","prop":"glass","hook":"\"Germans are always on time\"","score":"8 / 10","scoreNote":"Late train. Hot chai.","cta":"Your longest DB delay? Comment!",
  "title":"Germany-yil Train Late Aavillennu Paranja Uncle 😂 Deutsche Bahn | Chai Uncle #shorts","desc":"Uncle believes everything in Germany is on time. Then he meets the train.\nYour longest delay? Comment cheyyu 👇","tags":["deutsche bahn malayalam","germany train malayalam"],
  "lines":[
  {"who":"uncle","pose":"hold","mood":"happy","ml":"ജർമ്മനിയിൽ എല്ലാം കൃത്യസമയത്താ!","en":"In Germany, everything is on time!"},
@@ -37,7 +37,7 @@
  {"who":"uncle","pose":"sit","mood":"happy","board":true,"ml":"ആഹാ! ഇപ്പോൾ നാട്ടിലെത്തിയ പോലെ.","en":"Ah! Now it feels like home."},
  {"who":"uncle","pose":"sitsip","mood":"happy","board":true,"ml":"ഇരിക്ക് മോളേ. ചായ കുടിക്കാം.","en":"Sit down. Let's have chai."}]},
 
-{"id":"bins","approved":false,"theme":"German rules","place":"bins","prop":"teabag","hook":"1 tea bag. 4 bins.","score":"4 / 10","scoreNote":"Harder than an exam.","cta":"Which bin? Comment!",
+{"id":"bins","approved":true,"theme":"German rules","place":"bins","prop":"teabag","hook":"1 tea bag. 4 bins.","score":"4 / 10","scoreNote":"Harder than an exam.","cta":"Which bin? Comment!",
  "title":"Oru Tea Bag, Naalu Waste Bin?! 😂 Germany Recycling Rules | Chai Uncle #shorts","desc":"German waste sorting: usually brown = food waste, blue = paper, yellow = packaging, black = the rest. Colours can differ by city, so check your local rules.","tags":["germany recycling malayalam","mülltrennung"],
  "lines":[
  {"who":"uncle","pose":"shock","mood":"shock","look":-0.7,"ml":"ഒരു ടീ ബാഗ് കളയാൻ നാല് വേസ്റ്റ് ബിന്നോ?!","en":"Four bins to throw away one tea bag?!"},
@@ -46,7 +46,7 @@
  {"who":"girl","pose":"hold","mood":"sad","look":0.9,"ml":"തെറ്റിയാൽ അയൽക്കാർ വഴക്ക് പറയും അങ്കിൾ!","en":"Get it wrong and the neighbours will scold you!"},
  {"who":"uncle","pose":"lean","mood":"calm","look":0.9,"ml":"എന്നാൽ ഇത് ഞാൻ നാട്ടിൽ കൊണ്ടുപോയി കളയാം.","en":"Then I'll take it to Kerala and throw it away there."}]},
 
-{"id":"longword","approved":false,"theme":"German word","place":"road","prop":"glass","hook":"Uncle reads one German word","score":"2 / 10","scoreNote":"The word won.","cta":"Can you say it? Comment!",
+{"id":"longword","approved":true,"theme":"German word","place":"road","prop":"glass","hook":"Uncle reads one German word","score":"2 / 10","scoreNote":"The word won.","cta":"Can you say it? Comment!",
  "title":"Ee German Vaakku Vaayikkaamo? 😂 Longest Word Challenge | Chai Uncle #shorts","desc":"Geschwindigkeitsbegrenzung = speed limit.\nCan you say it in one breath? Comment cheyyu 👇","tags":["german words malayalam","learn german malayalam"],
  "lines":[
  {"who":"girl","pose":"hold","mood":"calm","look":-0.9,"ml":"അങ്കിൾ, ആ ബോർഡ് ഒന്ന് വായിക്കാമോ?","en":"Uncle, can you read that sign?"},
@@ -55,7 +55,7 @@
  {"who":"uncle","pose":"shock","mood":"shock","zoom":2,"ml":"വായിച്ച് തീരുമ്പോഴേക്കും പോലീസ് പിടിക്കും!","en":"The police will catch you before you finish reading!"},
  {"who":"uncle","pose":"hold","mood":"sad","tilt":6,"look":0.5,"ml":"എന്റെ ചായയും തണുത്തു.","en":"And my chai got cold."}]},
 
-{"id":"doctor","approved":false,"theme":"Office and doctor","place":"doctor","prop":"glass","hook":"Uncle needs a doctor today","score":"3 / 10","scoreNote":"Chai was available today.","cta":"SAVE CHEYYU: 116 117",
+{"id":"doctor","approved":true,"theme":"Office and doctor","place":"doctor","prop":"glass","hook":"Uncle needs a doctor today","score":"3 / 10","scoreNote":"Chai was available today.","cta":"SAVE CHEYYU: 116 117",
  "title":"Vedana Innu, Doctor March-il?! 😂 Germany Doctor Appointment | Chai Uncle #shorts","desc":"Specialist appointments in Germany can take weeks.\nNot an emergency but can't wait? Call 116 117 (medical on-call service).\nEmergency? Call 112.","tags":["germany doctor malayalam","116117"],
  "lines":[
  {"who":"uncle","pose":"back","mood":"sad","ml":"അയ്യോ, നടുവേദന! ഡോക്ടറെ കാണണം.","en":"Ayyo, my back! I need to see the doctor."},
@@ -64,7 +64,7 @@
  {"who":"girl","pose":"hold","mood":"calm","look":0.9,"ml":"കാത്തിരിക്കാൻ പറ്റില്ലെങ്കിൽ 116 117 വിളിക്കാം.","say":"കാത്തിരിക്കാൻ പറ്റില്ലെങ്കിൽ ഒന്ന് ഒന്ന് ആറ്, ഒന്ന് ഒന്ന് ഏഴ് വിളിക്കാം.","en":"If you can't wait, call 116 117."},
  {"who":"uncle","pose":"sip","mood":"happy","ml":"അതുവരെ ചായ തന്നെ മരുന്ന്.","en":"Until then, chai is my medicine."}]},
 
-{"id":"memecoin","approved":false,"theme":"Viewer question","place":"home","prop":"glass","hook":"I lost €50 on a meme coin","score":"1 / 10","scoreNote":"The dog got the money.","cta":"SHARE with a friend who needs Uncle",
+{"id":"memecoin","approved":true,"theme":"Viewer question","place":"home","prop":"glass","hook":"I lost €50 on a meme coin","score":"1 / 10","scoreNote":"The dog got the money.","cta":"SHARE with a friend who needs Uncle",
  "title":"Meme Coin-il €50 Poyi, Uncle Paranjathu Kettu 😂 | Chai Uncle #shorts","desc":"Most meme coins lose their value quickly. Uncle prefers chai.\nJust comedy, not financial advice.","tags":["meme coin malayalam","crypto malayalam comedy"],
  "lines":[
  {"who":"girl","pose":"hold","mood":"calm","look":0.9,"ml":"അങ്കിൾ, മീം കോയിനിൽ എന്റെ അമ്പത് യൂറോ പോയി.","en":"Uncle, I lost €50 on a meme coin."},
