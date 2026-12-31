@@ -1,7 +1,3 @@
-[2026-12-15 19:45:53] made 20261215-194153-denzel-pattinson-the-take-thri (22s): TrendPulse Mystery: The Take Netflix Thriller Twist
-[2026-12-15 19:45:59] YouTube: https://youtube.com/shorts/tl3lH7tKSkM
-[2026-12-15 19:46:50] Instagram: https://www.instagram.com/reel/Dg-tGN_hQvl/
-[2026-12-15 19:48:12] TikTok: https://www.tiktok.com/@trendpulse3767/video/7719604264661699879
 [2026-12-15 19:48:12] POSTED 20261215-135552-roblox-rolls-out-preroll-video: https://youtube.com/shorts/tl3lH7tKSkM
 [2026-12-15 22:41:36] fact-check removed: ['Claim that the scientists exposed a massive tech lie', "Implication of an in-person confrontation (changed to 'challenged')", "Claim that warnings were specifically used to 'grab control' (adjusted to 'warped public perception for strategic purposes')"]
 [2026-12-15 22:42:45] made 20261215-223649-ai-scientists-call-out-altman- (23s): TrendPulse Mystery: AI Pioneers expose doomsday fearmongering
@@ -298,3 +294,7 @@
 [2026-12-31 17:37:12] Instagram: https://www.instagram.com/reel/Dhnq7RMhF0R/
 [2026-12-31 17:38:23] TikTok: https://www.tiktok.com/@trendpulse3767/video/7725508223788174625
 [2026-12-31 17:38:23] POSTED 20261229-234936-bobby-george-toe-auction: https://youtube.com/shorts/L5XtARd6h7o
+[2026-12-31 23:45:16] roblox trends: 33 items
+[2026-12-31 23:46:42] scan: 139 trend items -> 12 topics: BT Makes All Remaining UK Phone Box Calls Completely Free; IShowSpeed Officially Enters Brawl Stars; Star Wars Drops Official Ahsoka Season 2 Trailer with Massive New Stakes; Gamers Are Losing Their Minds Trying to Survive 100 Miles Down a Roblox River; The Creepy 'That's Not My Auntie' Trend Taking Over Roblox; Prabhas and Sandeep Reddy Vanga's 'Spirit' Releases Pre-Teaser
+[2026-12-31 23:48:33] fact-check removed: ["Claim that there is an unstated 'real reason' behind the decision", "Claim that 'nobody noticed when payphones vanished'", "Claim that 'keeping them active turned into an essential service'", "Claim that BT eliminated charges 'forever'"]
+[2026-12-31 23:49:51] made 20261231-234643-bt-payphone-free-calls (22s): Why UK Phone Boxes Are Now Completely Free
