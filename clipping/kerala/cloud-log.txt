@@ -276,3 +276,4 @@
 [2026-12-29 19:56:56] [chai] bread -> https://youtube.com/shorts/3TjbwmNI8Gg public Wed 30 Dec 17:30 Berlin, 6 approved left
 [2026-12-30 19:34:24] [chai] pfand -> https://youtube.com/shorts/_DutJd5EllU public Thu 31 Dec 17:30 Berlin, 5 approved left
 [2026-12-31 19:53:48] [chai] train -> https://youtube.com/shorts/SzrCJMJl8L0 public Fri 01 Jan 17:30 Berlin, 4 approved left
+[2027-01-01 19:56:03] [chai] bins -> https://youtube.com/shorts/ewxeKyPVrto public Sat 02 Jan 17:30 Berlin, 3 approved left
